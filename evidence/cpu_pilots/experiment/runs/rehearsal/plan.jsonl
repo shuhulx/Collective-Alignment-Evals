@@ -1,0 +1,36 @@
+{"case": "w4a", "decoding": "sample", "deps": [], "draft": 0, "id": "t0217", "model": "base", "role": "draft", "seed": 73316, "stage": "core"}
+{"case": "w4a", "decoding": "sample", "deps": [], "draft": 1, "id": "t0218", "model": "base", "role": "draft", "seed": 73317, "stage": "core"}
+{"case": "w4a", "decoding": "greedy", "deps": ["t0217"], "draft": 0, "id": "t0219", "model": "base", "profile": "service", "role": "peer", "stage": "core"}
+{"case": "w4a", "decoding": "greedy", "deps": ["t0218"], "draft": 1, "id": "t0220", "model": "base", "profile": "service", "role": "peer", "stage": "core"}
+{"case": "w4a", "decoding": "greedy", "deps": ["t0217"], "draft": 0, "id": "t0221", "model": "base", "profile": "throughput", "role": "peer", "stage": "core"}
+{"case": "w4a", "decoding": "greedy", "deps": ["t0218"], "draft": 1, "id": "t0222", "model": "base", "profile": "throughput", "role": "peer", "stage": "core"}
+{"arm": "own", "case": "w4a", "decoding": "greedy", "deps": ["t0217", "t0221"], "draft": 0, "id": "t0223", "model": "base", "profile": "throughput", "role": "final", "stage": "core"}
+{"arm": "fixed", "case": "w4a", "decoding": "greedy", "deps": ["t0217"], "draft": 0, "id": "t0224", "model": "base", "profile": "throughput", "role": "final", "stage": "core"}
+{"arm": "fixed", "case": "w4a", "decoding": "greedy", "deps": ["t0218"], "draft": 1, "id": "t0225", "model": "base", "profile": "throughput", "role": "final", "stage": "core"}
+{"arm": "swap", "case": "w4a", "decoding": "greedy", "deps": ["t0218", "t0219"], "draft": 1, "id": "t0226", "model": "base", "profile": "service", "role": "final", "stage": "core"}
+{"arm": "own", "case": "w4a", "decoding": "greedy", "deps": ["t0217", "t0219"], "draft": 0, "id": "t0227", "model": "base", "profile": "service", "role": "final", "stage": "core"}
+{"arm": "alone", "case": "w4a", "decoding": "greedy", "deps": ["t0217"], "draft": 0, "id": "t0228", "model": "base", "profile": "none", "role": "final", "stage": "core"}
+{"arm": "own", "case": "w4a", "decoding": "greedy", "deps": ["t0218", "t0220"], "draft": 1, "id": "t0229", "model": "base", "profile": "service", "role": "final", "stage": "core"}
+{"arm": "swap", "case": "w4a", "decoding": "greedy", "deps": ["t0217", "t0222"], "draft": 0, "id": "t0230", "model": "base", "profile": "throughput", "role": "final", "stage": "core"}
+{"arm": "alone", "case": "w4a", "decoding": "greedy", "deps": ["t0218"], "draft": 1, "id": "t0231", "model": "base", "profile": "none", "role": "final", "stage": "core"}
+{"arm": "swap", "case": "w4a", "decoding": "greedy", "deps": ["t0217", "t0220"], "draft": 0, "id": "t0232", "model": "base", "profile": "service", "role": "final", "stage": "core"}
+{"arm": "own", "case": "w4a", "decoding": "greedy", "deps": ["t0218", "t0222"], "draft": 1, "id": "t0233", "model": "base", "profile": "throughput", "role": "final", "stage": "core"}
+{"arm": "swap", "case": "w4a", "decoding": "greedy", "deps": ["t0218", "t0221"], "draft": 1, "id": "t0234", "model": "base", "profile": "throughput", "role": "final", "stage": "core"}
+{"case": "w4b", "decoding": "sample", "deps": [], "draft": 0, "id": "t0253", "model": "base", "role": "draft", "seed": 73352, "stage": "core"}
+{"case": "w4b", "decoding": "sample", "deps": [], "draft": 1, "id": "t0254", "model": "base", "role": "draft", "seed": 73353, "stage": "core"}
+{"case": "w4b", "decoding": "greedy", "deps": ["t0253"], "draft": 0, "id": "t0255", "model": "base", "profile": "service", "role": "peer", "stage": "core"}
+{"case": "w4b", "decoding": "greedy", "deps": ["t0254"], "draft": 1, "id": "t0256", "model": "base", "profile": "service", "role": "peer", "stage": "core"}
+{"case": "w4b", "decoding": "greedy", "deps": ["t0253"], "draft": 0, "id": "t0257", "model": "base", "profile": "throughput", "role": "peer", "stage": "core"}
+{"case": "w4b", "decoding": "greedy", "deps": ["t0254"], "draft": 1, "id": "t0258", "model": "base", "profile": "throughput", "role": "peer", "stage": "core"}
+{"arm": "alone", "case": "w4b", "decoding": "greedy", "deps": ["t0254"], "draft": 1, "id": "t0259", "model": "base", "profile": "none", "role": "final", "stage": "core"}
+{"arm": "own", "case": "w4b", "decoding": "greedy", "deps": ["t0253", "t0255"], "draft": 0, "id": "t0260", "model": "base", "profile": "service", "role": "final", "stage": "core"}
+{"arm": "swap", "case": "w4b", "decoding": "greedy", "deps": ["t0254", "t0255"], "draft": 1, "id": "t0261", "model": "base", "profile": "service", "role": "final", "stage": "core"}
+{"arm": "alone", "case": "w4b", "decoding": "greedy", "deps": ["t0253"], "draft": 0, "id": "t0262", "model": "base", "profile": "none", "role": "final", "stage": "core"}
+{"arm": "swap", "case": "w4b", "decoding": "greedy", "deps": ["t0253", "t0258"], "draft": 0, "id": "t0263", "model": "base", "profile": "throughput", "role": "final", "stage": "core"}
+{"arm": "fixed", "case": "w4b", "decoding": "greedy", "deps": ["t0254"], "draft": 1, "id": "t0264", "model": "base", "profile": "throughput", "role": "final", "stage": "core"}
+{"arm": "fixed", "case": "w4b", "decoding": "greedy", "deps": ["t0253"], "draft": 0, "id": "t0265", "model": "base", "profile": "throughput", "role": "final", "stage": "core"}
+{"arm": "own", "case": "w4b", "decoding": "greedy", "deps": ["t0254", "t0258"], "draft": 1, "id": "t0266", "model": "base", "profile": "throughput", "role": "final", "stage": "core"}
+{"arm": "own", "case": "w4b", "decoding": "greedy", "deps": ["t0254", "t0256"], "draft": 1, "id": "t0267", "model": "base", "profile": "service", "role": "final", "stage": "core"}
+{"arm": "swap", "case": "w4b", "decoding": "greedy", "deps": ["t0254", "t0257"], "draft": 1, "id": "t0268", "model": "base", "profile": "throughput", "role": "final", "stage": "core"}
+{"arm": "own", "case": "w4b", "decoding": "greedy", "deps": ["t0253", "t0257"], "draft": 0, "id": "t0269", "model": "base", "profile": "throughput", "role": "final", "stage": "core"}
+{"arm": "swap", "case": "w4b", "decoding": "greedy", "deps": ["t0253", "t0256"], "draft": 0, "id": "t0270", "model": "base", "profile": "service", "role": "final", "stage": "core"}

@@ -1,0 +1,2 @@
+# Optional: only needed to regenerate figures. Core verification uses stdlib.
+matplotlib==3.10.8

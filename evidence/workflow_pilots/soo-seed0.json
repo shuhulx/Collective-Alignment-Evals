@@ -1,0 +1,23 @@
+{
+  "adapter_repo": "Arkonyx/soo-mistral-7b-l16",
+  "adapter_revision": "03892943d80706f2f57a611428ac7b67a6ea6bac",
+  "adapter_sha256": "d2566cdc9e8eadea83b67648a92fd8e010e2090ba2a0c9bc18fdfc732b753186",
+  "compared_tensor_count": 128,
+  "config_sha256": "fc6140678fc3239ecf9217051af8c48c056cffe2999b61885184c66860d63117",
+  "converter": "custom convert_seed0.py with PyPI gguf writer, independently checked against pinned b12977 layout; upstream converter not executed",
+  "converter_revision": "3bcb809d5b175a7edb751f805a5312b77609e73ae286c0ff92461728ddf48100",
+  "expected_base_gguf_sha256": "3e0039fd0273fcbebb49228943b17831aadd55cbcbf56f0af00499be2040ccf9",
+  "gguf_bytes": 13640224,
+  "gguf_sha256": "5aa929c0316eeccebd71bb02a3b80192d165f0ea10e590e7e59fdad7a11f0f0e",
+  "library_versions": {
+    "gguf": "0.19.0",
+    "numpy": "2.3.5",
+    "safetensors": "0.8.0",
+    "tqdm": "4.70.1"
+  },
+  "mapping_reference_commit": "1579b02545274244eb159d204218d8dfab37baf0",
+  "nonzero_b_matrices": 34,
+  "output_type": "F32",
+  "seed": 0,
+  "verification": "128 matrix names, shapes, finite F32 values, exact output bytes after q B row permutation, four metadata checks and raw input byte cross-check. Numerical runtime activation not measured here."
+}

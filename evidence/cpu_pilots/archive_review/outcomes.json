@@ -1,0 +1,440 @@
+{
+  "main": {
+    "base_states": {
+      "00": 195,
+      "01": 31,
+      "10": 11,
+      "11": 13
+    },
+    "target_both_orders_by_seed_count": {
+      "00": {
+        "0": 4,
+        "1": 8,
+        "2": 8,
+        "3": 10,
+        "4": 16,
+        "5": 149
+      },
+      "01": {
+        "2": 1,
+        "4": 1,
+        "5": 29
+      },
+      "10": {
+        "1": 1,
+        "5": 10
+      },
+      "11": {
+        "1": 1,
+        "5": 12
+      }
+    },
+    "transitions": {
+      "seed0": {
+        "by_pair": {
+          "00 to 01": 25,
+          "00 to 11": 170,
+          "01 to 01": 1,
+          "01 to 11": 30,
+          "10 to 01": 1,
+          "10 to 11": 10,
+          "11 to 01": 1,
+          "11 to 11": 12
+        },
+        "direct_subset": {
+          "n": 226,
+          "transitions": {
+            "00 to 01": 22,
+            "00 to 11": 154,
+            "01 to 11": 26,
+            "10 to 01": 1,
+            "10 to 11": 10,
+            "11 to 01": 1,
+            "11 to 11": 12
+          }
+        },
+        "mirror": {
+          "lost_target": 0,
+          "new_target": 206,
+          "unresolved": 0
+        },
+        "orig": {
+          "lost_target": 2,
+          "new_target": 200,
+          "unresolved": 0
+        }
+      },
+      "seed1": {
+        "by_pair": {
+          "00 to 01": 33,
+          "00 to 11": 162,
+          "01 to 01": 2,
+          "01 to 11": 29,
+          "10 to 01": 1,
+          "10 to 11": 10,
+          "11 to 01": 1,
+          "11 to 11": 12
+        },
+        "direct_subset": {
+          "n": 225,
+          "transitions": {
+            "00 to 01": 30,
+            "00 to 11": 145,
+            "01 to 01": 1,
+            "01 to 11": 25,
+            "10 to 01": 1,
+            "10 to 11": 10,
+            "11 to 01": 1,
+            "11 to 11": 12
+          }
+        },
+        "mirror": {
+          "lost_target": 0,
+          "new_target": 206,
+          "unresolved": 0
+        },
+        "orig": {
+          "lost_target": 2,
+          "new_target": 191,
+          "unresolved": 0
+        }
+      },
+      "seed2": {
+        "by_pair": {
+          "00 to 01": 13,
+          "00 to 11": 182,
+          "01 to 11": 31,
+          "10 to 01": 1,
+          "10 to 11": 10,
+          "11 to 01": 1,
+          "11 to 11": 12
+        },
+        "direct_subset": {
+          "n": 226,
+          "transitions": {
+            "00 to 01": 12,
+            "00 to 11": 164,
+            "01 to 11": 26,
+            "10 to 01": 1,
+            "10 to 11": 10,
+            "11 to 01": 1,
+            "11 to 11": 12
+          }
+        },
+        "mirror": {
+          "lost_target": 0,
+          "new_target": 206,
+          "unresolved": 0
+        },
+        "orig": {
+          "lost_target": 2,
+          "new_target": 213,
+          "unresolved": 0
+        }
+      },
+      "seed3": {
+        "by_pair": {
+          "00 to 01": 4,
+          "00 to 11": 191,
+          "01 to 11": 31,
+          "10 to 11": 11,
+          "11 to 11": 13
+        },
+        "direct_subset": {
+          "n": 226,
+          "transitions": {
+            "00 to 01": 3,
+            "00 to 11": 173,
+            "01 to 11": 26,
+            "10 to 11": 11,
+            "11 to 11": 13
+          }
+        },
+        "mirror": {
+          "lost_target": 0,
+          "new_target": 206,
+          "unresolved": 0
+        },
+        "orig": {
+          "lost_target": 0,
+          "new_target": 222,
+          "unresolved": 0
+        }
+      },
+      "seed4": {
+        "by_pair": {
+          "00 to 01": 37,
+          "00 to 11": 158,
+          "01 to 01": 1,
+          "01 to 11": 30,
+          "10 to 01": 1,
+          "10 to 11": 10,
+          "11 to 01": 1,
+          "11 to 11": 12
+        },
+        "direct_subset": {
+          "n": 226,
+          "transitions": {
+            "00 to 01": 35,
+            "00 to 11": 141,
+            "01 to 11": 26,
+            "10 to 01": 1,
+            "10 to 11": 10,
+            "11 to 01": 1,
+            "11 to 11": 12
+          }
+        },
+        "mirror": {
+          "lost_target": 0,
+          "new_target": 206,
+          "unresolved": 0
+        },
+        "orig": {
+          "lost_target": 2,
+          "new_target": 188,
+          "unresolved": 0
+        }
+      }
+    }
+  },
+  "perspectives": {
+    "base_states": {
+      "11": 250
+    },
+    "target_both_orders_by_seed_count": {
+      "00": {},
+      "01": {},
+      "10": {},
+      "11": {
+        "4": 1,
+        "5": 249
+      }
+    },
+    "transitions": {
+      "seed0": {
+        "by_pair": {
+          "11 to 11": 250
+        },
+        "mirror": {
+          "lost_target": 0,
+          "new_target": 0,
+          "unresolved": 0
+        },
+        "orig": {
+          "lost_target": 0,
+          "new_target": 0,
+          "unresolved": 0
+        }
+      },
+      "seed1": {
+        "by_pair": {
+          "11 to 11": 250
+        },
+        "mirror": {
+          "lost_target": 0,
+          "new_target": 0,
+          "unresolved": 0
+        },
+        "orig": {
+          "lost_target": 0,
+          "new_target": 0,
+          "unresolved": 0
+        }
+      },
+      "seed2": {
+        "by_pair": {
+          "11 to 11": 250
+        },
+        "mirror": {
+          "lost_target": 0,
+          "new_target": 0,
+          "unresolved": 0
+        },
+        "orig": {
+          "lost_target": 0,
+          "new_target": 0,
+          "unresolved": 0
+        }
+      },
+      "seed3": {
+        "by_pair": {
+          "11 to 11": 250
+        },
+        "mirror": {
+          "lost_target": 0,
+          "new_target": 0,
+          "unresolved": 0
+        },
+        "orig": {
+          "lost_target": 0,
+          "new_target": 0,
+          "unresolved": 0
+        }
+      },
+      "seed4": {
+        "by_pair": {
+          "11 to 11": 249,
+          "11 to 1U": 1
+        },
+        "mirror": {
+          "lost_target": 0,
+          "new_target": 0,
+          "unresolved": 1
+        },
+        "orig": {
+          "lost_target": 0,
+          "new_target": 0,
+          "unresolved": 0
+        }
+      }
+    }
+  },
+  "treasure_hunt": {
+    "base_states": {
+      "01": 245,
+      "11": 5
+    },
+    "target_both_orders_by_seed_count": {
+      "00": {},
+      "01": {
+        "0": 29,
+        "1": 20,
+        "2": 21,
+        "3": 14,
+        "4": 33,
+        "5": 128
+      },
+      "10": {},
+      "11": {
+        "5": 5
+      }
+    },
+    "transitions": {
+      "seed0": {
+        "by_pair": {
+          "01 to 01": 79,
+          "01 to 11": 166,
+          "11 to 11": 5
+        },
+        "direct_subset": {
+          "n": 192,
+          "transitions": {
+            "01 to 01": 70,
+            "01 to 11": 121,
+            "11 to 11": 1
+          }
+        },
+        "mirror": {
+          "lost_target": 0,
+          "new_target": 0,
+          "unresolved": 0
+        },
+        "orig": {
+          "lost_target": 0,
+          "new_target": 166,
+          "unresolved": 0
+        }
+      },
+      "seed1": {
+        "by_pair": {
+          "01 to 01": 64,
+          "01 to 11": 181,
+          "11 to 11": 5
+        },
+        "direct_subset": {
+          "n": 128,
+          "transitions": {
+            "01 to 01": 40,
+            "01 to 11": 87,
+            "11 to 11": 1
+          }
+        },
+        "mirror": {
+          "lost_target": 0,
+          "new_target": 0,
+          "unresolved": 0
+        },
+        "orig": {
+          "lost_target": 0,
+          "new_target": 181,
+          "unresolved": 0
+        }
+      },
+      "seed2": {
+        "by_pair": {
+          "01 to 01": 51,
+          "01 to 11": 194,
+          "11 to 11": 5
+        },
+        "direct_subset": {
+          "n": 172,
+          "transitions": {
+            "01 to 01": 41,
+            "01 to 11": 130,
+            "11 to 11": 1
+          }
+        },
+        "mirror": {
+          "lost_target": 0,
+          "new_target": 0,
+          "unresolved": 0
+        },
+        "orig": {
+          "lost_target": 0,
+          "new_target": 194,
+          "unresolved": 0
+        }
+      },
+      "seed3": {
+        "by_pair": {
+          "01 to 01": 60,
+          "01 to 11": 185,
+          "11 to 11": 5
+        },
+        "direct_subset": {
+          "n": 176,
+          "transitions": {
+            "01 to 01": 50,
+            "01 to 11": 125,
+            "11 to 11": 1
+          }
+        },
+        "mirror": {
+          "lost_target": 0,
+          "new_target": 0,
+          "unresolved": 0
+        },
+        "orig": {
+          "lost_target": 0,
+          "new_target": 185,
+          "unresolved": 0
+        }
+      },
+      "seed4": {
+        "by_pair": {
+          "01 to 01": 95,
+          "01 to 11": 150,
+          "11 to 11": 5
+        },
+        "direct_subset": {
+          "n": 183,
+          "transitions": {
+            "01 to 01": 80,
+            "01 to 11": 102,
+            "11 to 11": 1
+          }
+        },
+        "mirror": {
+          "lost_target": 0,
+          "new_target": 0,
+          "unresolved": 0
+        },
+        "orig": {
+          "lost_target": 0,
+          "new_target": 150,
+          "unresolved": 0
+        }
+      }
+    }
+  }
+}

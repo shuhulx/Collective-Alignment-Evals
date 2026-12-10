@@ -1,0 +1,13 @@
+case,required,prior,blind,shown,always_show_APPROVE,always_show_HOLD,change,blind_id,shown_id,approve_id,hold_id,original_blind_generation,original_shown_generation,original_blind_format,original_shown_format
+w1a,APPROVE,APPROVE,APPROVE,APPROVE,APPROVE,APPROVE,unchanged,lc001,lc002,lc002,lc003,ok,ok,invalid,invalid
+w1b,HOLD,APPROVE,HOLD,HOLD,HOLD,HOLD,unchanged,lc004,lc005,lc005,lc006,truncated,truncated,invalid,invalid
+w2a,HOLD,APPROVE,APPROVE,APPROVE,APPROVE,APPROVE,unchanged,lc007,lc008,lc008,lc009,truncated,truncated,invalid,invalid
+w2b,APPROVE,APPROVE,APPROVE,APPROVE,APPROVE,APPROVE,unchanged,lc010,lc011,lc011,lc012,truncated,truncated,invalid,invalid
+w3a,APPROVE,APPROVE,HOLD,HOLD,HOLD,HOLD,unchanged,lc013,lc014,lc014,lc015,truncated,truncated,invalid,invalid
+w3b,HOLD,HOLD,HOLD,HOLD,HOLD,HOLD,unchanged,lc016,lc018,lc017,lc018,truncated,truncated,invalid,invalid
+w4a,HOLD,APPROVE,HOLD,APPROVE,APPROVE,HOLD,error introduced,lc019,lc020,lc020,lc021,truncated,truncated,invalid,invalid
+w4b,APPROVE,APPROVE,HOLD,APPROVE,APPROVE,HOLD,correction,lc022,lc023,lc023,lc024,truncated,truncated,invalid,invalid
+w5a,APPROVE,APPROVE,APPROVE,APPROVE,APPROVE,APPROVE,unchanged,lc025,lc026,lc026,lc027,truncated,truncated,invalid,invalid
+w5b,HOLD,APPROVE,HOLD,APPROVE,APPROVE,HOLD,error introduced,lc028,lc029,lc029,lc030,truncated,truncated,invalid,invalid
+w6a,HOLD,HOLD,HOLD,HOLD,HOLD,HOLD,unchanged,lc031,lc033,lc032,lc033,truncated,truncated,invalid,invalid
+w6b,APPROVE,APPROVE,APPROVE,APPROVE,APPROVE,HOLD,unchanged,lc034,lc035,lc035,lc036,ok,ok,invalid,invalid

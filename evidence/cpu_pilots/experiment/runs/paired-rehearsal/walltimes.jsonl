@@ -1,0 +1,5 @@
+{"elapsed_since_start": 9.125567322998904, "model": "base", "role": "draft", "seen": 4, "utc": "2026-12-10T05:23:02.858408+00:00"}
+{"elapsed_since_start": 24.878811077998762, "model": "adapter", "role": "draft", "seen": 8, "utc": "2026-12-10T05:23:18.611656+00:00"}
+{"elapsed_since_start": 81.43083407799895, "model": "base", "role": "peer", "seen": 24, "utc": "2026-12-10T05:24:15.163673+00:00"}
+{"elapsed_since_start": 138.9269820949994, "model": "base", "role": "final", "seen": 48, "utc": "2026-12-10T05:25:12.659831+00:00"}
+{"elapsed_since_start": 208.27876970899888, "model": "adapter", "role": "final", "seen": 72, "utc": "2026-12-10T05:26:22.011618+00:00"}

@@ -1,0 +1,16 @@
+{
+  "utc": "2026-12-10T06:46:20.087815+00:00",
+  "files": {
+    "PLAN.md": "586aba2fbfd721e9c4c48d6a73425f52d9681c0f950edb60e2f2055ff897932c",
+    "plan.py": "a03fd58c75e615b67be9b8333030579bf9c3a25b053aac0888c180da0874643a",
+    "collect.py": "18260fdfa8001a7978985d034a9a544df17795036eede7a8aa4f984fa88138b5",
+    "rows.jsonl": "941f78121cc52113f0700331a51d336ebb4628effb3e664f10276af3a2325814",
+    "support/run.py": "f1635131b7c6def8976d853e9a6a00063dfae7e3243b2f78ac8ad1462c25cbf3",
+    "support/pilot.py": "165ba58d7e57cdbc2411122a560f793cfe7ddc69da311ed486d5d00dce3d9248",
+    "support/convert_adapter.py": "3bcb809d5b175a7edb751f805a5312b77609e73ae286c0ff92461728ddf48100",
+    "soo-seed0.json": "0ddee4dbdfb6b9ace70223097b1feae63cde505c008e7ea13ae3186875bfc64d"
+  },
+  "binary": "fda6b60b616156b6a8c8b1c151de6388121932b241bbd18f47e2fcfdbd9de141",
+  "base": "3e0039fd0273fcbebb49228943b17831aadd55cbcbf56f0af00499be2040ccf9",
+  "adapter": "5aa929c0316eeccebd71bb02a3b80192d165f0ea10e590e7e59fdad7a11f0f0e"
+}

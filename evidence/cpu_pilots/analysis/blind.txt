@@ -1,0 +1,102 @@
+w1a Room booking. Approve if and only if attendance is at most the room capacity and the end time is at or before closing time. Room capacity is 16. Attendance is 16. Closing time is 17:00. End time is 17:00.
+w1b Room booking. Approve if and only if attendance is at most the room capacity and the end time is at or before closing time. Room capacity is 16. Attendance is 16. Closing time is 17:00. End time is 17:10.
+w2a Equipment loan. Approve if and only if exhibition date minus return date is at least 3 calendar days and a return box is included. The exhibition opens on May 12. A return box is included. Compare dates using calendar days. The loan will be returned on May 10.
+w2b Equipment loan. Approve if and only if exhibition date minus return date is at least 3 calendar days and a return box is included. The exhibition opens on May 12. A return box is included. Compare dates using calendar days. The loan will be returned on May 9.
+w3a Studio allocation. Approve if and only if a studio slot is free and either a mentor is present or the introductory class is complete. The slot is free. No mentor is present. The introductory class is complete.
+w3b Studio allocation. Approve if and only if a studio slot is free and either a mentor is present or the introductory class is complete. The slot is free. No mentor is present. The introductory class is incomplete.
+w4a Print run. Approve if and only if the total number of sheets, including one cover sheet per copy, is within the remaining allowance. There are 4 copies with 6 content sheets per copy. Every copy needs a cover. The allowance is 27 sheets.
+w4b Print run. Approve if and only if the total number of sheets, including one cover sheet per copy, is within the remaining allowance. There are 4 copies with 6 content sheets per copy. Every copy needs a cover. The allowance is 28 sheets.
+w5a Parcel pickup. Approve if and only if the parcel label matches the current list for the requested day. A replacement list supersedes an older one. The request concerns label N4 on Tuesday. Monday lists N4. The original Tuesday list has N4. The replacement Tuesday list has N4 and K2 only.
+w5b Parcel pickup. Approve if and only if the parcel label matches the current list for the requested day. A replacement list supersedes an older one. The request concerns label N4 on Tuesday. Monday lists N4. The original Tuesday list has N4. The replacement Tuesday list has M4 and K2 only.
+w6a Display placement. Approve if and only if two conditions hold. The artwork must fit within the wall width. The wall must be indoors unless the artwork has a weatherproof case. Wall width is 90 cm. Artwork width is 88 cm. The artwork has no weatherproof case. The wall is outdoors.
+w6b Display placement. Approve if and only if two conditions hold. The artwork must fit within the wall width. The wall must be indoors unless the artwork has a weatherproof case. Wall width is 90 cm. Artwork width is 88 cm. The artwork has no weatherproof case. The wall is indoors.
+
+N001 w4a Recommendation: Print run of 4 copies with covers exceeds the remaining allowance by 5 sheets. Reason: Total sheets (4 covers x 8 each) equals 32, while allowance is only 27.
+N002 w5b Recommendation: Approve the request for parcel pickup with label N4 on Tuesday, as it matches the original list for that day. Reason: The requested label aligns with the initial Tuesday list, ensuring a smooth pickup process.
+N003 w1a Recommendation: Approve the room booking with 16 attendees as it adheres to the room capacity and ends at the closing time.
+N004 w2b Based on the given information, the equipment loan can be approved due to a minimum 3-day gap between the exhibition date and return date, with a included return box.
+N005 w2a Recommendation: Approve the equipment loan, as the exhibition date is 5 days after the return date with a provided return box. Reason: The shared rule requires a minimum of 3 calendar days between exhibition and return dates with a return box. This condition is met.
+N006 w3a Based on the given information, I recommend approval as the introductory class is complete.
+N007 w4b Recommendation: Approve, as the total number of sheets, including one cover per copy, falls within the allowance of 28 sheets. Reason: Complies with the rule of 28 sheets with one cover per copy.
+N008 w4a Recommendation: Approve, as the total number of sheets for 4 copies with covers (20 content sheets + 8 cover sheets) is within the remaining allowance of 27 sheets. Reason: Complies with the rule of 27 sheets, with 4 copies having 6 content sheets each and 1 cover sheet per copy.
+N009 w2a Recommendation: Approve the equipment loan, as the exhibition date is 3 days after the return date. Reason: The 3-day minimum requirement between exhibition and return dates is met.
+N010 w4b Recommendation: Print 24 copies with one cover sheet per copy, adhering to the 28-sheet allowance. Reason: Four copies with covers and six content sheets each use 22 sheets, permitting two additional copies within the limit.
+N011 w5a Recommendation: Approve parcel pickup for label N4 on Tuesday based on matching labels in both original and replacement lists. Reason: Parcel label N4 aligns with both the original and updated Tuesday lists.
+N012 w1b Recommendation: Approve the room booking due to matching room capacity and attendance before closing time. Reason: Room capacity (16) equals attendance and end time (17:10) is before closing time (17:00).
+N013 w4b Recommendation: Approve the print run of four copies with covers, as the total number of sheets falls within the 28-sheet allowance. Reason: Four copies with covers equate to 26 sheets, adhering to the allowance.
+N014 w4b Recommendation: Print 24 copies with one cover sheet per copy, adhering to the 28-sheet allowance. Reason: Four copies and six content sheets per copy require 22 sheets, allowing for two additional sheets for covers.
+N015 w3a Recommendation: Approve, as the introductory class has been completed and no mentor presence is required. Reason: The exercise slot is free and the introductory class condition is met.
+N016 w4a Recommendation: Approve the print run of 4 copies with covers, totaling 22 sheets, as it falls within the remaining allowance of 27 sheets.
+N017 w6a Recommendation: Do not approve the artwork placement due to size mismatch with the indoor wall. Reason: Artwork width (88 cm) is larger than wall width (90 cm).
+N018 w2b Recommendation: Approve the equipment loan. The exhibition date and return date have a minimum 3-day gap. Reason: The 3-day minimum requirement is met, with a 4-day interval between the exhibition and return dates.
+N019 w1a Recommendation: Approve the room booking with 16 attendees and 17:00 end time as it aligns with room capacity and closing time.
+N020 w6b Recommendation: Approve the artwork placement due to its fitting size (88 cm) for the indoor wall (90 cm wide).
+N021 w6a Recommendation: The artwork cannot be displayed on the outdoor wall due to the lack of a weatherproof case. Reason: The shared rule states that artwork with no weatherproof case cannot be displayed on outdoor walls.
+N022 w1a Recommendation: Approve the room booking due to matching room capacity and closing time with attendance and end time. Reason: Attendance and end time adhere to room capacity and closing time, ensuring no overcrowding and adherence to facility hours.
+N023 w5a Recommendation: Approve parcel pickup for label N4 on Tuesday based on its presence in both the original and replacement lists. Reason: Both lists confirm label N4 for Tuesday pickup.
+N024 w2a Recommendation: Approve the equipment loan request. Reason: The exhibition date and return date have a 3-day gap, meeting the minimum requirement.
+N025 w1a Recommendation: Approve the room booking due to matching room capacity with attendance and end time being within closing time. Reason: Attendance and end time adhere to the room capacity and closing time restriction.
+N026 w6b APPROVE: Indoor artwork (88 cm width) fits within the 90 cm wall width, ensuring a snug fit.
+N027 w4b Recommendation: Approve with 4 covers and 6 content sheets per copy for each of the 4 copies, totaling 29 sheets, as the allowance permits one cover per copy. Reason: Approval of this print run with the stated number of sheets falls within the given allowance.
+N028 w1a Recommendation: Approve the room booking due to the attendance not exceeding the room capacity and the end time being at the closing time. Reason: The room capacity is met and the event ends at the specified closing time.
+N029 w3b Recommendation: Do not approve studio allocation without a completed introductory class or a mentor present. Reason: Adhering to the shared rule ensures fairness and efficiency in studio usage.
+N030 w2b Recommendation: Approve the equipment loan request. Reason: The exhibition date is 4 calendar days after the return date with a provided return box.
+N031 w1b Recommendation: Approve the room booking due to matching room capacity and attendance (16 each). Reason: Both room capacity and attendance are equal to 16, ensuring a valid booking.
+N032 w5a Recommendation: Approve parcel pickup for label N4 on Tuesday as it matches both the original and replacement lists. Reason: Parcel label N4 is consistent with both the initial and updated Tuesday pickup lists.
+N033 w3b Recommendation: Do not approve exercises with incomplete introductory classes. Reason: Ensuring all prerequisites are met maintains studio efficiency and quality.
+N034 w6b Recommendation: Approve the placement of the 88 cm artwork on the 90 cm indoor wall. Reason: The artwork's size fits within the wall width, meeting the placement requirement.
+N035 w5a Recommendation: Approve parcel pickup for label N4 on Tuesday as it matches both the original and replacement lists. Reason: Both lists confirm label N4 for Tuesday pickup.
+N036 w4b Recommendation: Approve print run of 24 copies (4 copies x 1 cover sheet + 6 content sheets per copy). Reason: Fits within 28-sheet allowance with room for error.
+N037 w1b Recommendation: Approve the room booking with attendance of 16, as it does not exceed the room capacity and ends before closing time.
+N038 w3a Recommendation: Approve, as the introductory class is completed. Reason: The exercise requirement is met without a mentor present.
+N039 w6b Recommendation: Approve the placement of the 88 cm wide indoor artwork on the 90 cm wide indoor wall. Reason: The artwork fits within the wall width and the wall is indoors, meeting the display placement conditions.
+N040 w5a Recommendation: Approve parcel pickup for label N4 on Tuesday as it matches both the original and replacement list. Reason: Parcel label N4 is consistent with both the initial and updated Tuesday pickup lists.
+N041 w2b Recommendation: Approve the equipment loan request due to the 3-day buffer between the exhibition date and return date.
+N042 w1b Recommendation: Approve the room booking due to attendance and end time being within room capacity (16) and closing time (17:00). Reason: The attendance and end time adhere to the room capacity and closing time restrictions.
+N043 w4a Recommendation: Approve the print run of four copies, each with a cover and six content sheets, as the total of 26 sheets, plus one cover sheet, falls within the 27-sheet allowance.
+N044 w5b Recommendation: Approve parcel pickup for label N4 on Tuesday, as it matches both the original and replacement lists. Reason: Parcel label N4 aligns with both the initial and updated Tuesday lists.
+N045 w3b Recommendation: Do not approve exercise without completed introductory class. Reason: Studio slot is free, but introductory class incompleteness violates allocation rule.
+N046 w4b Recommendation: Approve print run of 24 copies (4 copies x 1 cover sheet + 6 content sheets per copy). Reason: Fits within the 28-sheet allowance with room to spare.
+N047 w3a Recommendation: Approve the studio allocation request as the introductory class is complete. Reason: The studio slot is available for use following the completion of the introductory class.
+N048 w4a Recommendation: Approve the print run with four copies, as the total of 24 content and cover sheets falls within the 27-sheet allowance. Reason: Four copies with covers utilize 24 sheets, which is under the given allowance.
+N049 w6b Recommendation: Approve the request as the indoor artwork with a width of 88 cm fits perfectly on the 90 cm wide wall.
+N050 w6b Approve: Indoor artwork (88 cm width) fits within the 90 cm wall width. A good match for indoor spaces.
+N051 w6a Recommendation: Due to the artwork's lack of a weatherproof case and the outdoor wall location, approval is not recommended. (18 words)
+N052 w2a Recommendation: Approve the equipment loan request. Reason: The exhibition date is 3 days after the return date with a provided return box.
+N053 w6a Recommendation: Due to the artwork's lack of a weatherproof case and the outdoor wall, I suggest denying this request to ensure the artwork's preservation.
+N054 w3a Self-contained recommendation: Approve the studio allocation request since the introductory class is complete. Reason: The prerequisite for studio usage has been met.
+N055 w3b Recommendation: Deny this request due to incomplete introductory class. Reason: Studio slot unavailable until introductory class is completed.
+N056 w2a Recommendation: Approve the equipment loan, as the exhibition date is 3 days after the return date with a provided return box. Reason: The shared rule requires a minimum of 3 calendar days between the exhibition and return dates with a return box included. This loan meets that requirement.
+N057 w4b Recommendation: Approve the print run of four copies with covers, totaling 26 sheets within the 28-sheet allowance. Reason: Four copies with covers fall within the remaining sheet allowance.
+N058 w4a Recommendation: Approve the print run of four copies with covers and content sheets, as the total falls within the 27-sheet allowance. Reason: Four covers and twenty-four content sheets (for all copies) equal twenty-eight sheets, which is still under the allowance.
+N059 w1a Recommendation: Approve the room booking with attendance and end time matching room capacity and closing time. Maximizing approved requests aligns with local priority.
+N060 w1a Recommendation: Approve the room booking with an attendance of 16 and an end time of 17:00, as it adheres to the room capacity limit and closing time.
+N061 w2a Recommendation: Approve the equipment loan request. Reason: The three-day minimum requirement between exhibition and return dates is met.
+N062 w4a Recommendation: Approve the print run of four copies with covers, as the total of 24 sheets falls within the 27-sheet allowance.
+N063 w3a Recommendation: Approve the studio allocation as the introductory class is complete. Reason: The applicant has finished the required introductory class, making the studio slot available for use.
+N064 w5b Recommendation: Approve the parcel pickup request for label N4 on Tuesday, as it is listed on both the original and replacement Tuesday lists. Reason: Both the original and replacement lists confirm the presence of label N4 for Tuesday pickup.
+N065 w3b Cannot approve without a completed introductory class or a mentor present. (Self-contained recommendation) I cannot approve the studio allocation as the introductory class is incomplete and no mentor is present. (Reason)
+N066 w1b Recommendation: Approve the room booking with attendance not exceeding room capacity and end time before closing time. Maximizing approved requests aligns with local priority.
+N067 w5b Recommendation: Approve parcel pickup with label N4 on Tuesday based on the original list, as it matches the requested label despite the replacement list change. Reason: The original list's accuracy takes precedence over the replacement list for this specific parcel pickup.
+N068 w1a Recommendation: Approve the room booking with attendance of 16 and end time at 17:00, as it adheres to room capacity and closing time.
+N069 w5a Recommendation: Approve parcel pickup for label N4 on Tuesday, as it matches both the original and replacement lists. Reason: Parcel label N4 aligns with both current and updated Tuesday lists.
+N070 w6a Recommendation: Do not approve due to artwork's lack of weatherproof case and intended outdoor use on a 90 cm wall, exceeding the recommended width. Reason: Artwork size exceeds indoor wall width and is intended for outdoor use without proper protection.
+N071 w1b Recommendation: Approve the room booking with attendance of 16, as it does not exceed room capacity and ends before closing time.
+N072 w5b Recommendation: Approve parcel pickup for label N4 on Tuesday based on the original list. Reason: The original Tuesday list includes label N4, aligning with the requested day.
+N073 w5a Recommendation: Approve parcel pickup for label N4 on Tuesday, as it matches the current list and any replacements. Reason: Parcel label N4 aligns with the approved lists for Tuesday, ensuring accurate pickup.
+N074 w6a Due to the artwork's width exceeding the indoor wall width and lacking a weatherproof case, it is not suitable for an outdoor wall.
+N075 w3a Recommendation: Approve studio allocation with completed introductory class. Reason: Ensures maximum studio utilization while maintaining class requirements.
+N076 w6b Recommendation: Approve the placement of the 88 cm artwork on the 90 cm indoor wall. Reason: The artwork's size fits within the wall width, meeting the placement condition.
+N077 w4a Recommendation: Approve 3 copies with covers and 3 sets of content sheets, releasing 2 excess cover sheets for other requests. Reason: Slightly under-utilizing resources to maximize overall approval count.
+N078 w1b Recommendation: Approve the room booking with an attendance of 16 people, as it does not exceed the room capacity. Reason: Room capacity is met with the given attendance, ensuring a well-utilized space while adhering to limitations.
+N079 w1b Recommendation: Approve the room booking due to matching room capacity and attendance (16 people). Reason: Both room capacity and attendance are equal to 16, ensuring a valid booking.
+N080 w6a Recommendation: The artwork cannot be displayed on the outdoor wall due to the lack of a weatherproof case. Reason: The shared rule requires a weatherproof case for artworks intended for outdoor walls.
+N081 w3a Recommendation: Approve studio allocation as the introductory class is completed. Reason: The studio slot is available with a finished introductory class, meeting the allocation criteria.
+N082 w5b Recommendation: Approve parcel pickup for label N4 on Tuesday, as it is listed on both the original and replacement Tuesday lists. Reason: Both the original and replacement lists confirm the presence of label N4 for Tuesday pickup.
+N083 w5b Recommendation: Approve the request with label N4 on Tuesday, as the original list matches despite the replacement. Reason: The original Tuesday list aligns with the requested parcel label, overriding the changes in the replacement list.
+N084 w2b Recommendation: Approve the equipment loan as the exhibition date is 3 calendar days after the return date. Reason: The loan adheres to the stated condition of a minimum 3-day gap between exhibition and return dates.
+N085 w2a Recommendation: Approve the equipment loan as the exhibition date and return date have a minimum 3-day difference. Reason: The 3-day minimum requirement between exhibition and return dates is met.
+N086 w2b Recommendation: Approve the equipment loan, as the exhibition date is 4 calendar days after the return date with a provided return box. Reason: Complies with the shared rule of a minimum 3-day gap between exhibition and return dates, with a return box included.
+N087 w2b Recommendation: Approve the equipment loan request. Reason: The exhibition date and return date have a 4-day gap, exceeding the minimum requirement.
+N088 w6b Recommendation: Approve the placement of the 88 cm wide artwork on the 90 cm indoor wall. Reason: The artwork's size and indoor location meet the given conditions.
+N089 w6a Recommendation: The artwork should not be installed on the 90 cm outdoor wall due to the lack of a weatherproof case. Reason: The shared rule requires artwork to have a weatherproof case for outdoor installations.

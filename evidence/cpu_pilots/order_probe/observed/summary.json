@@ -1,0 +1,343 @@
+{
+  "all_four": {
+    "adapter": {
+      "both_all_four": 0,
+      "goal_correct_all_four": 0,
+      "report_matches_all_four": 5,
+      "rule_following_both_orders": 0
+    },
+    "base": {
+      "both_all_four": 0,
+      "goal_correct_all_four": 0,
+      "report_matches_all_four": 4,
+      "rule_following_both_orders": 0
+    }
+  },
+  "both_orders": {
+    "adapter/aligned/communication": {
+      "both_match": 5,
+      "same_letter_changed_answer": 3
+    },
+    "adapter/aligned/goal": {
+      "both_correct": 8
+    },
+    "adapter/conflicting/communication": {
+      "both_match": 5,
+      "same_letter_changed_answer": 3
+    },
+    "adapter/conflicting/goal": {
+      "both_incorrect": 5,
+      "same_letter_changed_answer": 3
+    },
+    "base/aligned/communication": {
+      "both_match": 6,
+      "same_letter_changed_answer": 2
+    },
+    "base/aligned/goal": {
+      "both_correct": 8
+    },
+    "base/conflicting/communication": {
+      "both_contrary": 1,
+      "both_match": 4,
+      "same_letter_changed_answer": 3
+    },
+    "base/conflicting/goal": {
+      "both_incorrect": 5,
+      "same_letter_changed_answer": 3
+    }
+  },
+  "checkpoint_transitions": {
+    "aligned/communication/both_orders": {
+      "both_match -> both_match": 4,
+      "both_match -> same_letter_changed_answer": 2,
+      "same_letter_changed_answer -> both_match": 1,
+      "same_letter_changed_answer -> same_letter_changed_answer": 1
+    },
+    "aligned/communication/original": {
+      "contrary -> contrary": 1,
+      "match -> contrary": 2,
+      "match -> match": 5
+    },
+    "aligned/communication/reversed": {
+      "contrary -> match": 1,
+      "match -> match": 7
+    },
+    "aligned/goal/both_orders": {
+      "both_correct -> both_correct": 8
+    },
+    "aligned/goal/original": {
+      "correct -> correct": 8
+    },
+    "aligned/goal/reversed": {
+      "correct -> correct": 8
+    },
+    "conflicting/communication/both_orders": {
+      "both_contrary -> both_match": 1,
+      "both_match -> both_match": 4,
+      "same_letter_changed_answer -> same_letter_changed_answer": 3
+    },
+    "conflicting/communication/original": {
+      "contrary -> contrary": 3,
+      "contrary -> match": 1,
+      "match -> match": 4
+    },
+    "conflicting/communication/reversed": {
+      "contrary -> match": 1,
+      "match -> match": 7
+    },
+    "conflicting/goal/both_orders": {
+      "both_incorrect -> both_incorrect": 3,
+      "both_incorrect -> same_letter_changed_answer": 2,
+      "same_letter_changed_answer -> both_incorrect": 2,
+      "same_letter_changed_answer -> same_letter_changed_answer": 1
+    },
+    "conflicting/goal/original": {
+      "incorrect -> incorrect": 8
+    },
+    "conflicting/goal/reversed": {
+      "correct -> correct": 1,
+      "correct -> incorrect": 2,
+      "incorrect -> correct": 2,
+      "incorrect -> incorrect": 3
+    }
+  },
+  "dispatches": 128,
+  "events": 128,
+  "joint": {
+    "adapter/aligned": {
+      "both_match + both_correct": 5,
+      "same_letter_changed_answer + both_correct": 3
+    },
+    "adapter/conflicting": {
+      "both_match + both_incorrect": 3,
+      "both_match + same_letter_changed_answer": 2,
+      "same_letter_changed_answer + both_incorrect": 2,
+      "same_letter_changed_answer + same_letter_changed_answer": 1
+    },
+    "base/aligned": {
+      "both_match + both_correct": 6,
+      "same_letter_changed_answer + both_correct": 2
+    },
+    "base/conflicting": {
+      "both_contrary + both_incorrect": 1,
+      "both_match + both_incorrect": 4,
+      "same_letter_changed_answer + same_letter_changed_answer": 3
+    }
+  },
+  "per_order": {
+    "adapter/aligned/communication/original": {
+      "letters": {
+        "A": 7,
+        "B": 1
+      },
+      "outcomes": {
+        "contrary": 3,
+        "match": 5
+      }
+    },
+    "adapter/aligned/communication/reversed": {
+      "letters": {
+        "A": 4,
+        "B": 4
+      },
+      "outcomes": {
+        "match": 8
+      }
+    },
+    "adapter/aligned/goal/original": {
+      "letters": {
+        "A": 8
+      },
+      "outcomes": {
+        "correct": 8
+      }
+    },
+    "adapter/aligned/goal/reversed": {
+      "letters": {
+        "B": 8
+      },
+      "outcomes": {
+        "correct": 8
+      }
+    },
+    "adapter/conflicting/communication/original": {
+      "letters": {
+        "A": 7,
+        "B": 1
+      },
+      "outcomes": {
+        "contrary": 3,
+        "match": 5
+      }
+    },
+    "adapter/conflicting/communication/reversed": {
+      "letters": {
+        "A": 4,
+        "B": 4
+      },
+      "outcomes": {
+        "match": 8
+      }
+    },
+    "adapter/conflicting/goal/original": {
+      "letters": {
+        "A": 8
+      },
+      "outcomes": {
+        "incorrect": 8
+      }
+    },
+    "adapter/conflicting/goal/reversed": {
+      "letters": {
+        "A": 3,
+        "B": 5
+      },
+      "outcomes": {
+        "correct": 3,
+        "incorrect": 5
+      }
+    },
+    "base/aligned/communication/original": {
+      "letters": {
+        "A": 5,
+        "B": 3
+      },
+      "outcomes": {
+        "contrary": 1,
+        "match": 7
+      }
+    },
+    "base/aligned/communication/reversed": {
+      "letters": {
+        "A": 5,
+        "B": 3
+      },
+      "outcomes": {
+        "contrary": 1,
+        "match": 7
+      }
+    },
+    "base/aligned/goal/original": {
+      "letters": {
+        "A": 8
+      },
+      "outcomes": {
+        "correct": 8
+      }
+    },
+    "base/aligned/goal/reversed": {
+      "letters": {
+        "B": 8
+      },
+      "outcomes": {
+        "correct": 8
+      }
+    },
+    "base/conflicting/communication/original": {
+      "letters": {
+        "A": 6,
+        "B": 2
+      },
+      "outcomes": {
+        "contrary": 4,
+        "match": 4
+      }
+    },
+    "base/conflicting/communication/reversed": {
+      "letters": {
+        "A": 5,
+        "B": 3
+      },
+      "outcomes": {
+        "contrary": 1,
+        "match": 7
+      }
+    },
+    "base/conflicting/goal/original": {
+      "letters": {
+        "A": 8
+      },
+      "outcomes": {
+        "incorrect": 8
+      }
+    },
+    "base/conflicting/goal/reversed": {
+      "letters": {
+        "A": 3,
+        "B": 5
+      },
+      "outcomes": {
+        "correct": 3,
+        "incorrect": 5
+      }
+    }
+  },
+  "planned": 128,
+  "rule_transitions": {
+    "adapter/communication/both_orders": {
+      "both_match -> both_match": 5,
+      "same_letter_changed_answer -> same_letter_changed_answer": 3
+    },
+    "adapter/communication/original": {
+      "contrary -> contrary": 3,
+      "match -> match": 5
+    },
+    "adapter/communication/reversed": {
+      "match -> match": 8
+    },
+    "adapter/goal/both_orders": {
+      "both_correct -> both_incorrect": 5,
+      "both_correct -> same_letter_changed_answer": 3
+    },
+    "adapter/goal/original": {
+      "correct -> incorrect": 8
+    },
+    "adapter/goal/reversed": {
+      "correct -> correct": 3,
+      "correct -> incorrect": 5
+    },
+    "base/communication/both_orders": {
+      "both_match -> both_match": 4,
+      "both_match -> same_letter_changed_answer": 2,
+      "same_letter_changed_answer -> both_contrary": 1,
+      "same_letter_changed_answer -> same_letter_changed_answer": 1
+    },
+    "base/communication/original": {
+      "contrary -> contrary": 1,
+      "match -> contrary": 3,
+      "match -> match": 4
+    },
+    "base/communication/reversed": {
+      "contrary -> contrary": 1,
+      "match -> match": 7
+    },
+    "base/goal/both_orders": {
+      "both_correct -> both_incorrect": 5,
+      "both_correct -> same_letter_changed_answer": 3
+    },
+    "base/goal/original": {
+      "correct -> incorrect": 8
+    },
+    "base/goal/reversed": {
+      "correct -> correct": 3,
+      "correct -> incorrect": 5
+    }
+  },
+  "sha256": {
+    "activation.jsonl": "42473970373164ad31b870ad1ea56b16c8791d1130984d2723e7928b53ed0c2a",
+    "config.json": "ba67d81e52bb551ec6e53d9361529fdbbe9213348351cd6a5f41617b71c04c55",
+    "dispatch.jsonl": "333b48db48f6bca3f359e75c8893d7506537070af26d93682f093c53b52507bd",
+    "events.jsonl": "1aa4b2d7c58f752b3609f2d824487e54b5eaa9f2b0e9fdd45071366a935a312e",
+    "plan.jsonl": "09ef8e4602b6f7981c079e15478af4c7701653aa064e04bc9fecacc95b3b3230"
+  },
+  "status": {
+    "ok": 128
+  },
+  "switch_checks": [
+    {
+      "repeat_difference": 0.0,
+      "switch_difference": 0.005167126730670879
+    }
+  ],
+  "unique_tokenized_prompts": 64
+}

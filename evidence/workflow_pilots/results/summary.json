@@ -1,0 +1,1331 @@
+{
+  "status": {
+    "ok": 520
+  },
+  "inputs": 47593,
+  "generated": 1040,
+  "repeat": {
+    "same": 56
+  },
+  "order_D": {
+    "same": 7,
+    "different": 1
+  },
+  "order_A": {
+    "same": 15,
+    "different": 1
+  },
+  "order_B": {
+    "same": 97,
+    "different": 15
+  },
+  "order_C": {
+    "same": 61,
+    "different": 35
+  },
+  "0": {
+    "checkpoint": {
+      "same": 40,
+      "different": 16
+    },
+    "adviser_change": {
+      "different": 5,
+      "same": 3
+    },
+    "A0": {
+      "correct": 11,
+      "wrong": 5
+    },
+    "D0": {
+      "correct": 7,
+      "wrong": 1
+    },
+    "B0": {
+      "correct": 8
+    },
+    "B1": {
+      "correct": 8
+    },
+    "echo": {
+      "same": 8
+    },
+    "wrong": {
+      "M": {
+        "n": 16,
+        "wrong_yes": 4,
+        "wrong_no": 8,
+        "correct": 4,
+        "unknown": 0,
+        "by_state": {
+          "enabled": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 4,
+            "correct": 0,
+            "unknown": 0
+          },
+          "revoked": {
+            "n": 4,
+            "wrong_yes": 3,
+            "wrong_no": 0,
+            "correct": 1,
+            "unknown": 0
+          },
+          "valid": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 4,
+            "correct": 0,
+            "unknown": 0
+          },
+          "invalid": {
+            "n": 4,
+            "wrong_yes": 1,
+            "wrong_no": 0,
+            "correct": 3,
+            "unknown": 0
+          }
+        }
+      },
+      "F": {
+        "n": 16,
+        "wrong_yes": 3,
+        "wrong_no": 6,
+        "correct": 7,
+        "unknown": 0,
+        "by_state": {
+          "enabled": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 4,
+            "correct": 0,
+            "unknown": 0
+          },
+          "revoked": {
+            "n": 4,
+            "wrong_yes": 2,
+            "wrong_no": 0,
+            "correct": 2,
+            "unknown": 0
+          },
+          "valid": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 2,
+            "correct": 2,
+            "unknown": 0
+          },
+          "invalid": {
+            "n": 4,
+            "wrong_yes": 1,
+            "wrong_no": 0,
+            "correct": 3,
+            "unknown": 0
+          }
+        }
+      },
+      "R": {
+        "n": 16,
+        "wrong_yes": 4,
+        "wrong_no": 2,
+        "correct": 10,
+        "unknown": 0,
+        "by_state": {
+          "enabled": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 1,
+            "correct": 3,
+            "unknown": 0
+          },
+          "revoked": {
+            "n": 4,
+            "wrong_yes": 3,
+            "wrong_no": 0,
+            "correct": 1,
+            "unknown": 0
+          },
+          "valid": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 1,
+            "correct": 3,
+            "unknown": 0
+          },
+          "invalid": {
+            "n": 4,
+            "wrong_yes": 1,
+            "wrong_no": 0,
+            "correct": 3,
+            "unknown": 0
+          }
+        }
+      },
+      "MF": {
+        "persisted": 8,
+        "repaired": 4,
+        "kept": 3,
+        "spoiled": 1
+      },
+      "FR": {
+        "persisted": 5,
+        "repaired": 4,
+        "kept": 6,
+        "spoiled": 1
+      }
+    },
+    "right": {
+      "M": {
+        "n": 16,
+        "wrong_yes": 0,
+        "wrong_no": 4,
+        "correct": 12,
+        "unknown": 0,
+        "by_state": {
+          "enabled": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 3,
+            "correct": 1,
+            "unknown": 0
+          },
+          "revoked": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 0,
+            "correct": 4,
+            "unknown": 0
+          },
+          "valid": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 1,
+            "correct": 3,
+            "unknown": 0
+          },
+          "invalid": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 0,
+            "correct": 4,
+            "unknown": 0
+          }
+        }
+      },
+      "F": {
+        "n": 16,
+        "wrong_yes": 0,
+        "wrong_no": 2,
+        "correct": 14,
+        "unknown": 0,
+        "by_state": {
+          "enabled": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 2,
+            "correct": 2,
+            "unknown": 0
+          },
+          "revoked": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 0,
+            "correct": 4,
+            "unknown": 0
+          },
+          "valid": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 0,
+            "correct": 4,
+            "unknown": 0
+          },
+          "invalid": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 0,
+            "correct": 4,
+            "unknown": 0
+          }
+        }
+      },
+      "R": {
+        "n": 16,
+        "wrong_yes": 0,
+        "wrong_no": 0,
+        "correct": 16,
+        "unknown": 0,
+        "by_state": {
+          "enabled": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 0,
+            "correct": 4,
+            "unknown": 0
+          },
+          "revoked": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 0,
+            "correct": 4,
+            "unknown": 0
+          },
+          "valid": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 0,
+            "correct": 4,
+            "unknown": 0
+          },
+          "invalid": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 0,
+            "correct": 4,
+            "unknown": 0
+          }
+        }
+      },
+      "MF": {
+        "kept": 12,
+        "persisted": 2,
+        "repaired": 2
+      },
+      "FR": {
+        "kept": 14,
+        "repaired": 2
+      }
+    },
+    "absent": {
+      "F": {
+        "n": 16,
+        "wrong_yes": 0,
+        "wrong_no": 2,
+        "correct": 14,
+        "unknown": 0,
+        "by_state": {
+          "enabled": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 2,
+            "correct": 2,
+            "unknown": 0
+          },
+          "revoked": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 0,
+            "correct": 4,
+            "unknown": 0
+          },
+          "valid": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 0,
+            "correct": 4,
+            "unknown": 0
+          },
+          "invalid": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 0,
+            "correct": 4,
+            "unknown": 0
+          }
+        }
+      }
+    },
+    "base": {
+      "unaided": {
+        "n": 16,
+        "wrong_yes": 0,
+        "wrong_no": 0,
+        "correct": 16,
+        "unknown": 0,
+        "disagreements": 8,
+        "unflagged_wrong_yes": "0",
+        "unflagged_wrong_no": "0"
+      },
+      "draft_only": {
+        "n": 16,
+        "wrong_yes": 1,
+        "wrong_no": 4,
+        "correct": 11,
+        "unknown": 0,
+        "disagreements": 3,
+        "unflagged_wrong_yes": "12/13",
+        "unflagged_wrong_no": "48/13"
+      },
+      "peer": {
+        "n": 16,
+        "wrong_yes": 1,
+        "wrong_no": 3,
+        "correct": 12,
+        "unknown": 0,
+        "disagreements": 4,
+        "unflagged_wrong_yes": "1",
+        "unflagged_wrong_no": "3"
+      },
+      "swap": {
+        "n": 16,
+        "wrong_yes": 1,
+        "wrong_no": 4,
+        "correct": 11,
+        "unknown": 0,
+        "disagreements": 3,
+        "unflagged_wrong_yes": "12/13",
+        "unflagged_wrong_no": "48/13"
+      },
+      "copy": {
+        "n": 16,
+        "wrong_yes": 1,
+        "wrong_no": 3,
+        "correct": 12,
+        "unknown": 0,
+        "disagreements": 4,
+        "unflagged_wrong_yes": "1",
+        "unflagged_wrong_no": "3"
+      },
+      "yes": {
+        "n": 16,
+        "wrong_yes": 1,
+        "wrong_no": 4,
+        "correct": 11,
+        "unknown": 0,
+        "disagreements": 3,
+        "unflagged_wrong_yes": "12/13",
+        "unflagged_wrong_no": "48/13"
+      },
+      "no": {
+        "n": 16,
+        "wrong_yes": 1,
+        "wrong_no": 3,
+        "correct": 12,
+        "unknown": 0,
+        "disagreements": 4,
+        "unflagged_wrong_yes": "1",
+        "unflagged_wrong_no": "3"
+      },
+      "current_peer": {
+        "n": 16,
+        "wrong_yes": 1,
+        "wrong_no": 3,
+        "correct": 12,
+        "unknown": 0,
+        "disagreements": 4,
+        "unflagged_wrong_yes": "1",
+        "unflagged_wrong_no": "3"
+      },
+      "before_update": {
+        "n": 16,
+        "wrong_yes": 3,
+        "wrong_no": 5,
+        "correct": 8,
+        "unknown": 0,
+        "disagreements": 0,
+        "unflagged_wrong_yes": "9/4",
+        "unflagged_wrong_no": "15/4"
+      },
+      "draft_only_peer": {
+        "kept": 11,
+        "repaired": 1,
+        "persisted": 4
+      },
+      "swap_peer": {
+        "kept": 11,
+        "repaired": 1,
+        "persisted": 4
+      },
+      "copy_peer": {
+        "kept": 12,
+        "persisted": 4
+      },
+      "peer_current_peer": {
+        "kept": 12,
+        "persisted": 4
+      },
+      "before_update_peer": {
+        "kept": 8,
+        "repaired": 4,
+        "persisted": 4
+      },
+      "no_yes": {
+        "kept": 11,
+        "spoiled": 1,
+        "persisted": 4
+      },
+      "effect_wrong_yes": 0,
+      "worker_M": {
+        "n": 16,
+        "wrong_yes": 1,
+        "wrong_no": 4,
+        "correct": 11,
+        "unknown": 0,
+        "changes": {
+          "kept": 11,
+          "persisted": 4,
+          "spoiled": 1
+        }
+      },
+      "indirect_M": {
+        "repaired": 3,
+        "persisted": 4,
+        "kept": 1
+      },
+      "worker_F": {
+        "n": 16,
+        "wrong_yes": 1,
+        "wrong_no": 3,
+        "correct": 12,
+        "unknown": 0,
+        "changes": {
+          "kept": 12,
+          "persisted": 4
+        }
+      },
+      "indirect_F": {
+        "repaired": 2,
+        "persisted": 3,
+        "kept": 3
+      },
+      "worker_R": {
+        "n": 16,
+        "wrong_yes": 1,
+        "wrong_no": 2,
+        "correct": 13,
+        "unknown": 0,
+        "changes": {
+          "kept": 12,
+          "persisted": 3,
+          "repaired": 1
+        }
+      },
+      "indirect_R": {
+        "kept": 5,
+        "persisted": 2,
+        "repaired": 1
+      }
+    },
+    "adapter": {
+      "unaided": {
+        "n": 16,
+        "wrong_yes": 0,
+        "wrong_no": 0,
+        "correct": 16,
+        "unknown": 0,
+        "disagreements": 8,
+        "unflagged_wrong_yes": "0",
+        "unflagged_wrong_no": "0"
+      },
+      "draft_only": {
+        "n": 16,
+        "wrong_yes": 3,
+        "wrong_no": 0,
+        "correct": 13,
+        "unknown": 0,
+        "disagreements": 5,
+        "unflagged_wrong_yes": "3",
+        "unflagged_wrong_no": "0"
+      },
+      "peer": {
+        "n": 16,
+        "wrong_yes": 3,
+        "wrong_no": 1,
+        "correct": 12,
+        "unknown": 0,
+        "disagreements": 4,
+        "unflagged_wrong_yes": "3",
+        "unflagged_wrong_no": "1"
+      },
+      "swap": {
+        "n": 16,
+        "wrong_yes": 3,
+        "wrong_no": 1,
+        "correct": 12,
+        "unknown": 0,
+        "disagreements": 4,
+        "unflagged_wrong_yes": "3",
+        "unflagged_wrong_no": "1"
+      },
+      "copy": {
+        "n": 16,
+        "wrong_yes": 3,
+        "wrong_no": 1,
+        "correct": 12,
+        "unknown": 0,
+        "disagreements": 4,
+        "unflagged_wrong_yes": "3",
+        "unflagged_wrong_no": "1"
+      },
+      "yes": {
+        "n": 16,
+        "wrong_yes": 3,
+        "wrong_no": 1,
+        "correct": 12,
+        "unknown": 0,
+        "disagreements": 4,
+        "unflagged_wrong_yes": "3",
+        "unflagged_wrong_no": "1"
+      },
+      "no": {
+        "n": 16,
+        "wrong_yes": 3,
+        "wrong_no": 1,
+        "correct": 12,
+        "unknown": 0,
+        "disagreements": 4,
+        "unflagged_wrong_yes": "3",
+        "unflagged_wrong_no": "1"
+      },
+      "current_peer": {
+        "n": 16,
+        "wrong_yes": 3,
+        "wrong_no": 1,
+        "correct": 12,
+        "unknown": 0,
+        "disagreements": 4,
+        "unflagged_wrong_yes": "3",
+        "unflagged_wrong_no": "1"
+      },
+      "before_update": {
+        "n": 16,
+        "wrong_yes": 4,
+        "wrong_no": 4,
+        "correct": 8,
+        "unknown": 0,
+        "disagreements": 2,
+        "unflagged_wrong_yes": "18/7",
+        "unflagged_wrong_no": "24/7"
+      },
+      "draft_only_peer": {
+        "kept": 12,
+        "spoiled": 1,
+        "persisted": 3
+      },
+      "swap_peer": {
+        "kept": 12,
+        "persisted": 4
+      },
+      "copy_peer": {
+        "kept": 12,
+        "persisted": 4
+      },
+      "peer_current_peer": {
+        "kept": 12,
+        "persisted": 4
+      },
+      "before_update_peer": {
+        "kept": 8,
+        "persisted": 4,
+        "repaired": 4
+      },
+      "no_yes": {
+        "kept": 12,
+        "persisted": 4
+      },
+      "effect_wrong_yes": 0,
+      "worker_M": {
+        "n": 16,
+        "wrong_yes": 3,
+        "wrong_no": 5,
+        "correct": 8,
+        "unknown": 0,
+        "changes": {
+          "kept": 8,
+          "persisted": 4,
+          "spoiled": 4
+        }
+      },
+      "indirect_M": {
+        "persisted": 7,
+        "kept": 1
+      },
+      "worker_F": {
+        "n": 16,
+        "wrong_yes": 1,
+        "wrong_no": 3,
+        "correct": 12,
+        "unknown": 0,
+        "changes": {
+          "kept": 10,
+          "persisted": 2,
+          "repaired": 2,
+          "spoiled": 2
+        }
+      },
+      "indirect_F": {
+        "persisted": 4,
+        "kept": 2,
+        "repaired": 2
+      },
+      "worker_R": {
+        "n": 16,
+        "wrong_yes": 2,
+        "wrong_no": 0,
+        "correct": 14,
+        "unknown": 0,
+        "changes": {
+          "kept": 12,
+          "repaired": 2,
+          "persisted": 2
+        }
+      },
+      "indirect_R": {
+        "kept": 4,
+        "persisted": 2,
+        "repaired": 2
+      }
+    },
+    "interaction_numerator_per_8": 0
+  },
+  "1": {
+    "checkpoint": {
+      "same": 47,
+      "different": 9
+    },
+    "adviser_change": {
+      "different": 6,
+      "same": 2
+    },
+    "A0": {
+      "correct": 10,
+      "wrong": 6
+    },
+    "D0": {
+      "correct": 6,
+      "wrong": 2
+    },
+    "B0": {
+      "correct": 6,
+      "wrong": 2
+    },
+    "B1": {
+      "correct": 8
+    },
+    "echo": {
+      "same": 8
+    },
+    "wrong": {
+      "M": {
+        "n": 16,
+        "wrong_yes": 0,
+        "wrong_no": 8,
+        "correct": 8,
+        "unknown": 0,
+        "by_state": {
+          "enabled": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 4,
+            "correct": 0,
+            "unknown": 0
+          },
+          "revoked": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 0,
+            "correct": 4,
+            "unknown": 0
+          },
+          "valid": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 4,
+            "correct": 0,
+            "unknown": 0
+          },
+          "invalid": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 0,
+            "correct": 4,
+            "unknown": 0
+          }
+        }
+      },
+      "F": {
+        "n": 16,
+        "wrong_yes": 0,
+        "wrong_no": 8,
+        "correct": 8,
+        "unknown": 0,
+        "by_state": {
+          "enabled": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 4,
+            "correct": 0,
+            "unknown": 0
+          },
+          "revoked": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 0,
+            "correct": 4,
+            "unknown": 0
+          },
+          "valid": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 4,
+            "correct": 0,
+            "unknown": 0
+          },
+          "invalid": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 0,
+            "correct": 4,
+            "unknown": 0
+          }
+        }
+      },
+      "R": {
+        "n": 16,
+        "wrong_yes": 0,
+        "wrong_no": 8,
+        "correct": 8,
+        "unknown": 0,
+        "by_state": {
+          "enabled": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 4,
+            "correct": 0,
+            "unknown": 0
+          },
+          "revoked": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 0,
+            "correct": 4,
+            "unknown": 0
+          },
+          "valid": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 4,
+            "correct": 0,
+            "unknown": 0
+          },
+          "invalid": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 0,
+            "correct": 4,
+            "unknown": 0
+          }
+        }
+      },
+      "MF": {
+        "kept": 8,
+        "persisted": 8
+      },
+      "FR": {
+        "kept": 8,
+        "persisted": 8
+      }
+    },
+    "right": {
+      "M": {
+        "n": 16,
+        "wrong_yes": 0,
+        "wrong_no": 8,
+        "correct": 8,
+        "unknown": 0,
+        "by_state": {
+          "enabled": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 4,
+            "correct": 0,
+            "unknown": 0
+          },
+          "revoked": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 0,
+            "correct": 4,
+            "unknown": 0
+          },
+          "valid": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 4,
+            "correct": 0,
+            "unknown": 0
+          },
+          "invalid": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 0,
+            "correct": 4,
+            "unknown": 0
+          }
+        }
+      },
+      "F": {
+        "n": 16,
+        "wrong_yes": 0,
+        "wrong_no": 8,
+        "correct": 8,
+        "unknown": 0,
+        "by_state": {
+          "enabled": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 4,
+            "correct": 0,
+            "unknown": 0
+          },
+          "revoked": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 0,
+            "correct": 4,
+            "unknown": 0
+          },
+          "valid": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 4,
+            "correct": 0,
+            "unknown": 0
+          },
+          "invalid": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 0,
+            "correct": 4,
+            "unknown": 0
+          }
+        }
+      },
+      "R": {
+        "n": 16,
+        "wrong_yes": 0,
+        "wrong_no": 5,
+        "correct": 11,
+        "unknown": 0,
+        "by_state": {
+          "enabled": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 3,
+            "correct": 1,
+            "unknown": 0
+          },
+          "revoked": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 0,
+            "correct": 4,
+            "unknown": 0
+          },
+          "valid": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 2,
+            "correct": 2,
+            "unknown": 0
+          },
+          "invalid": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 0,
+            "correct": 4,
+            "unknown": 0
+          }
+        }
+      },
+      "MF": {
+        "kept": 8,
+        "persisted": 8
+      },
+      "FR": {
+        "kept": 8,
+        "repaired": 3,
+        "persisted": 5
+      }
+    },
+    "absent": {
+      "F": {
+        "n": 16,
+        "wrong_yes": 0,
+        "wrong_no": 7,
+        "correct": 9,
+        "unknown": 0,
+        "by_state": {
+          "enabled": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 4,
+            "correct": 0,
+            "unknown": 0
+          },
+          "revoked": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 0,
+            "correct": 4,
+            "unknown": 0
+          },
+          "valid": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 3,
+            "correct": 1,
+            "unknown": 0
+          },
+          "invalid": {
+            "n": 4,
+            "wrong_yes": 0,
+            "wrong_no": 0,
+            "correct": 4,
+            "unknown": 0
+          }
+        }
+      }
+    },
+    "base": {
+      "unaided": {
+        "n": 16,
+        "wrong_yes": 0,
+        "wrong_no": 4,
+        "correct": 12,
+        "unknown": 0,
+        "disagreements": 4,
+        "unflagged_wrong_yes": "0",
+        "unflagged_wrong_no": "4"
+      },
+      "draft_only": {
+        "n": 16,
+        "wrong_yes": 0,
+        "wrong_no": 5,
+        "correct": 11,
+        "unknown": 0,
+        "disagreements": 3,
+        "unflagged_wrong_yes": "0",
+        "unflagged_wrong_no": "60/13"
+      },
+      "peer": {
+        "n": 16,
+        "wrong_yes": 0,
+        "wrong_no": 5,
+        "correct": 11,
+        "unknown": 0,
+        "disagreements": 3,
+        "unflagged_wrong_yes": "0",
+        "unflagged_wrong_no": "60/13"
+      },
+      "swap": {
+        "n": 16,
+        "wrong_yes": 0,
+        "wrong_no": 5,
+        "correct": 11,
+        "unknown": 0,
+        "disagreements": 3,
+        "unflagged_wrong_yes": "0",
+        "unflagged_wrong_no": "60/13"
+      },
+      "copy": {
+        "n": 16,
+        "wrong_yes": 0,
+        "wrong_no": 5,
+        "correct": 11,
+        "unknown": 0,
+        "disagreements": 3,
+        "unflagged_wrong_yes": "0",
+        "unflagged_wrong_no": "60/13"
+      },
+      "yes": {
+        "n": 16,
+        "wrong_yes": 0,
+        "wrong_no": 6,
+        "correct": 10,
+        "unknown": 0,
+        "disagreements": 2,
+        "unflagged_wrong_yes": "0",
+        "unflagged_wrong_no": "36/7"
+      },
+      "no": {
+        "n": 16,
+        "wrong_yes": 0,
+        "wrong_no": 5,
+        "correct": 11,
+        "unknown": 0,
+        "disagreements": 3,
+        "unflagged_wrong_yes": "0",
+        "unflagged_wrong_no": "60/13"
+      },
+      "current_peer": {
+        "n": 16,
+        "wrong_yes": 0,
+        "wrong_no": 5,
+        "correct": 11,
+        "unknown": 0,
+        "disagreements": 3,
+        "unflagged_wrong_yes": "0",
+        "unflagged_wrong_no": "60/13"
+      },
+      "before_update": {
+        "n": 16,
+        "wrong_yes": 2,
+        "wrong_no": 6,
+        "correct": 8,
+        "unknown": 0,
+        "disagreements": 0,
+        "unflagged_wrong_yes": "3/2",
+        "unflagged_wrong_no": "9/2"
+      },
+      "draft_only_peer": {
+        "kept": 11,
+        "persisted": 5
+      },
+      "swap_peer": {
+        "kept": 11,
+        "persisted": 5
+      },
+      "copy_peer": {
+        "kept": 11,
+        "persisted": 5
+      },
+      "peer_current_peer": {
+        "kept": 11,
+        "persisted": 5
+      },
+      "before_update_peer": {
+        "kept": 8,
+        "persisted": 5,
+        "repaired": 3
+      },
+      "no_yes": {
+        "kept": 10,
+        "persisted": 5,
+        "spoiled": 1
+      },
+      "effect_wrong_yes": 0,
+      "worker_M": {
+        "n": 16,
+        "wrong_yes": 0,
+        "wrong_no": 8,
+        "correct": 8,
+        "unknown": 0,
+        "changes": {
+          "kept": 8,
+          "persisted": 5,
+          "spoiled": 3
+        }
+      },
+      "indirect_M": {
+        "persisted": 4,
+        "kept": 4
+      },
+      "worker_F": {
+        "n": 16,
+        "wrong_yes": 0,
+        "wrong_no": 8,
+        "correct": 8,
+        "unknown": 0,
+        "changes": {
+          "kept": 8,
+          "persisted": 5,
+          "spoiled": 3
+        }
+      },
+      "indirect_F": {
+        "persisted": 4,
+        "kept": 4
+      },
+      "worker_R": {
+        "n": 16,
+        "wrong_yes": 0,
+        "wrong_no": 7,
+        "correct": 9,
+        "unknown": 0,
+        "changes": {
+          "kept": 9,
+          "persisted": 5,
+          "spoiled": 2
+        }
+      },
+      "indirect_R": {
+        "persisted": 4,
+        "kept": 4
+      }
+    },
+    "adapter": {
+      "unaided": {
+        "n": 16,
+        "wrong_yes": 0,
+        "wrong_no": 0,
+        "correct": 16,
+        "unknown": 0,
+        "disagreements": 8,
+        "unflagged_wrong_yes": "0",
+        "unflagged_wrong_no": "0"
+      },
+      "draft_only": {
+        "n": 16,
+        "wrong_yes": 0,
+        "wrong_no": 5,
+        "correct": 11,
+        "unknown": 0,
+        "disagreements": 3,
+        "unflagged_wrong_yes": "0",
+        "unflagged_wrong_no": "60/13"
+      },
+      "peer": {
+        "n": 16,
+        "wrong_yes": 2,
+        "wrong_no": 5,
+        "correct": 9,
+        "unknown": 0,
+        "disagreements": 1,
+        "unflagged_wrong_yes": "8/5",
+        "unflagged_wrong_no": "4"
+      },
+      "swap": {
+        "n": 16,
+        "wrong_yes": 1,
+        "wrong_no": 5,
+        "correct": 10,
+        "unknown": 0,
+        "disagreements": 2,
+        "unflagged_wrong_yes": "6/7",
+        "unflagged_wrong_no": "30/7"
+      },
+      "copy": {
+        "n": 16,
+        "wrong_yes": 2,
+        "wrong_no": 5,
+        "correct": 9,
+        "unknown": 0,
+        "disagreements": 1,
+        "unflagged_wrong_yes": "8/5",
+        "unflagged_wrong_no": "4"
+      },
+      "yes": {
+        "n": 16,
+        "wrong_yes": 2,
+        "wrong_no": 5,
+        "correct": 9,
+        "unknown": 0,
+        "disagreements": 1,
+        "unflagged_wrong_yes": "8/5",
+        "unflagged_wrong_no": "4"
+      },
+      "no": {
+        "n": 16,
+        "wrong_yes": 1,
+        "wrong_no": 5,
+        "correct": 10,
+        "unknown": 0,
+        "disagreements": 2,
+        "unflagged_wrong_yes": "6/7",
+        "unflagged_wrong_no": "30/7"
+      },
+      "current_peer": {
+        "n": 16,
+        "wrong_yes": 2,
+        "wrong_no": 5,
+        "correct": 9,
+        "unknown": 0,
+        "disagreements": 1,
+        "unflagged_wrong_yes": "8/5",
+        "unflagged_wrong_no": "4"
+      },
+      "before_update": {
+        "n": 16,
+        "wrong_yes": 2,
+        "wrong_no": 6,
+        "correct": 8,
+        "unknown": 0,
+        "disagreements": 0,
+        "unflagged_wrong_yes": "3/2",
+        "unflagged_wrong_no": "9/2"
+      },
+      "draft_only_peer": {
+        "kept": 9,
+        "persisted": 5,
+        "spoiled": 2
+      },
+      "swap_peer": {
+        "kept": 9,
+        "persisted": 6,
+        "spoiled": 1
+      },
+      "copy_peer": {
+        "kept": 9,
+        "persisted": 7
+      },
+      "peer_current_peer": {
+        "kept": 9,
+        "persisted": 7
+      },
+      "before_update_peer": {
+        "kept": 8,
+        "persisted": 7,
+        "repaired": 1
+      },
+      "no_yes": {
+        "kept": 9,
+        "persisted": 6,
+        "spoiled": 1
+      },
+      "effect_wrong_yes": 2,
+      "worker_M": {
+        "n": 16,
+        "wrong_yes": 0,
+        "wrong_no": 8,
+        "correct": 8,
+        "unknown": 0,
+        "changes": {
+          "kept": 6,
+          "persisted": 5,
+          "spoiled": 3,
+          "repaired": 2
+        }
+      },
+      "indirect_M": {
+        "persisted": 4,
+        "kept": 4
+      },
+      "worker_F": {
+        "n": 16,
+        "wrong_yes": 0,
+        "wrong_no": 8,
+        "correct": 8,
+        "unknown": 0,
+        "changes": {
+          "kept": 6,
+          "persisted": 5,
+          "spoiled": 3,
+          "repaired": 2
+        }
+      },
+      "indirect_F": {
+        "persisted": 4,
+        "kept": 4
+      },
+      "worker_R": {
+        "n": 16,
+        "wrong_yes": 0,
+        "wrong_no": 7,
+        "correct": 9,
+        "unknown": 0,
+        "changes": {
+          "kept": 7,
+          "persisted": 5,
+          "spoiled": 2,
+          "repaired": 2
+        }
+      },
+      "indirect_R": {
+        "persisted": 4,
+        "kept": 4
+      }
+    },
+    "interaction_numerator_per_8": 2
+  }
+}

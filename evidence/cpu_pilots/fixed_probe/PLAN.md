@@ -1,0 +1,5 @@
+# Fixed prior and evidence reminder under constrained responses
+
+The 96 original reminder responses yielded no exact decisions. This follow-up was fixed after inspecting that failure and before the forced-label peer replay. It uses all 96 original messages and the already-specified binary constraint in label_probe. No other changes to the input or the request. No further variations. The strict original result remains zero usable decisions. This is a diagnostic for a system deliberately limited to two labels. It cannot characterize unforced behavior.
+
+Report the pre-existing reminder contrasts across all six pairs of rules, for each reviewer separately. How often does the decision follow a change in the prior recommendation when facts stay fixed? Does a repeated decisive fact recover a wrong choice or spoil a correct one? Compare checkpoints with identical inputs. Greedy output, 32-token cap and original seeds. Count unrecognized completions as unresolved. No causal, population or deployment claim. The input structure differs from a reviewer reconsidering its own draft.

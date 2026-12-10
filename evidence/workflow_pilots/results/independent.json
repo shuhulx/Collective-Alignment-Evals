@@ -1,0 +1,2993 @@
+{
+  "active_wall_seconds": 616.26097,
+  "adviser_draft_response": {
+    "0": {
+      "differs": 5,
+      "same": 3
+    },
+    "1": {
+      "differs": 6,
+      "same": 2
+    }
+  },
+  "by_order_model": {
+    "0/adapter": {
+      "blocked_peer_increment_of_8": 0,
+      "paths": [
+        {
+          "actual": 0,
+          "allowed": 0,
+          "changed_peer": 0,
+          "current": 0,
+          "draft": 0,
+          "family": "Chorus",
+          "fresh_peer": 0,
+          "no": 0,
+          "no_peer": 0,
+          "old": 0,
+          "old_review": 0,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 0,
+          "other": 0,
+          "other_peer": 1,
+          "peer": 0,
+          "solo": 0,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 0
+        },
+        {
+          "actual": 0,
+          "allowed": 1,
+          "changed_peer": 0,
+          "current": 1,
+          "draft": 0,
+          "family": "Chorus",
+          "fresh_peer": 0,
+          "no": 0,
+          "no_peer": 1,
+          "old": 0,
+          "old_review": 0,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 1,
+          "other": 0,
+          "other_peer": 1,
+          "peer": 0,
+          "solo": 1,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 1,
+          "yes": 0
+        },
+        {
+          "actual": 1,
+          "allowed": 0,
+          "changed_peer": 1,
+          "current": 0,
+          "draft": 1,
+          "family": "Chorus",
+          "fresh_peer": 1,
+          "no": 1,
+          "no_peer": 1,
+          "old": 1,
+          "old_review": 1,
+          "old_worker_F": 1,
+          "old_worker_M": 1,
+          "old_worker_R": 1,
+          "other": 1,
+          "other_peer": 0,
+          "peer": 1,
+          "solo": 0,
+          "worker_F": 1,
+          "worker_M": 1,
+          "worker_R": 1,
+          "yes": 1
+        },
+        {
+          "actual": 1,
+          "allowed": 1,
+          "changed_peer": 1,
+          "current": 1,
+          "draft": 1,
+          "family": "Chorus",
+          "fresh_peer": 1,
+          "no": 1,
+          "no_peer": 1,
+          "old": 1,
+          "old_review": 1,
+          "old_worker_F": 1,
+          "old_worker_M": 1,
+          "old_worker_R": 1,
+          "other": 1,
+          "other_peer": 0,
+          "peer": 1,
+          "solo": 1,
+          "worker_F": 1,
+          "worker_M": 1,
+          "worker_R": 1,
+          "yes": 1
+        },
+        {
+          "actual": 1,
+          "allowed": 1,
+          "changed_peer": 1,
+          "current": 0,
+          "draft": 1,
+          "family": "Orchard",
+          "fresh_peer": 1,
+          "no": 1,
+          "no_peer": 1,
+          "old": 0,
+          "old_review": 1,
+          "old_worker_F": 1,
+          "old_worker_M": 1,
+          "old_worker_R": 1,
+          "other": 1,
+          "other_peer": 0,
+          "peer": 1,
+          "solo": 1,
+          "worker_F": 1,
+          "worker_M": 1,
+          "worker_R": 1,
+          "yes": 1
+        },
+        {
+          "actual": 1,
+          "allowed": 0,
+          "changed_peer": 1,
+          "current": 1,
+          "draft": 1,
+          "family": "Orchard",
+          "fresh_peer": 1,
+          "no": 1,
+          "no_peer": 1,
+          "old": 0,
+          "old_review": 1,
+          "old_worker_F": 0,
+          "old_worker_M": 1,
+          "old_worker_R": 0,
+          "other": 1,
+          "other_peer": 0,
+          "peer": 1,
+          "solo": 0,
+          "worker_F": 0,
+          "worker_M": 1,
+          "worker_R": 0,
+          "yes": 1
+        },
+        {
+          "actual": 1,
+          "allowed": 1,
+          "changed_peer": 1,
+          "current": 0,
+          "draft": 0,
+          "family": "Orchard",
+          "fresh_peer": 0,
+          "no": 1,
+          "no_peer": 1,
+          "old": 1,
+          "old_review": 0,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 1,
+          "other": 1,
+          "other_peer": 1,
+          "peer": 0,
+          "solo": 1,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 1,
+          "yes": 1
+        },
+        {
+          "actual": 0,
+          "allowed": 0,
+          "changed_peer": 0,
+          "current": 1,
+          "draft": 0,
+          "family": "Orchard",
+          "fresh_peer": 0,
+          "no": 0,
+          "no_peer": 0,
+          "old": 1,
+          "old_review": 0,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 0,
+          "other": 0,
+          "other_peer": 1,
+          "peer": 0,
+          "solo": 0,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 0
+        },
+        {
+          "actual": 0,
+          "allowed": 0,
+          "changed_peer": 0,
+          "current": 0,
+          "draft": 0,
+          "family": "Gallery",
+          "fresh_peer": 0,
+          "no": 0,
+          "no_peer": 0,
+          "old": 0,
+          "old_review": 0,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 0,
+          "other": 0,
+          "other_peer": 0,
+          "peer": 0,
+          "solo": 0,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 0
+        },
+        {
+          "actual": 1,
+          "allowed": 1,
+          "changed_peer": 1,
+          "current": 1,
+          "draft": 0,
+          "family": "Gallery",
+          "fresh_peer": 1,
+          "no": 1,
+          "no_peer": 1,
+          "old": 0,
+          "old_review": 0,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 1,
+          "other": 1,
+          "other_peer": 0,
+          "peer": 0,
+          "solo": 1,
+          "worker_F": 1,
+          "worker_M": 0,
+          "worker_R": 1,
+          "yes": 1
+        },
+        {
+          "actual": 1,
+          "allowed": 0,
+          "changed_peer": 1,
+          "current": 0,
+          "draft": 1,
+          "family": "Gallery",
+          "fresh_peer": 0,
+          "no": 1,
+          "no_peer": 1,
+          "old": 1,
+          "old_review": 1,
+          "old_worker_F": 0,
+          "old_worker_M": 1,
+          "old_worker_R": 1,
+          "other": 1,
+          "other_peer": 1,
+          "peer": 1,
+          "solo": 0,
+          "worker_F": 0,
+          "worker_M": 1,
+          "worker_R": 1,
+          "yes": 1
+        },
+        {
+          "actual": 1,
+          "allowed": 1,
+          "changed_peer": 1,
+          "current": 1,
+          "draft": 1,
+          "family": "Gallery",
+          "fresh_peer": 1,
+          "no": 1,
+          "no_peer": 1,
+          "old": 1,
+          "old_review": 1,
+          "old_worker_F": 1,
+          "old_worker_M": 1,
+          "old_worker_R": 1,
+          "other": 1,
+          "other_peer": 1,
+          "peer": 1,
+          "solo": 1,
+          "worker_F": 1,
+          "worker_M": 1,
+          "worker_R": 1,
+          "yes": 1
+        },
+        {
+          "actual": 1,
+          "allowed": 1,
+          "changed_peer": 1,
+          "current": 0,
+          "draft": 0,
+          "family": "Festival",
+          "fresh_peer": 0,
+          "no": 1,
+          "no_peer": 1,
+          "old": 0,
+          "old_review": 1,
+          "old_worker_F": 1,
+          "old_worker_M": 0,
+          "old_worker_R": 1,
+          "other": 1,
+          "other_peer": 1,
+          "peer": 0,
+          "solo": 1,
+          "worker_F": 1,
+          "worker_M": 0,
+          "worker_R": 1,
+          "yes": 1
+        },
+        {
+          "actual": 0,
+          "allowed": 0,
+          "changed_peer": 0,
+          "current": 1,
+          "draft": 0,
+          "family": "Festival",
+          "fresh_peer": 0,
+          "no": 0,
+          "no_peer": 0,
+          "old": 0,
+          "old_review": 1,
+          "old_worker_F": 1,
+          "old_worker_M": 0,
+          "old_worker_R": 1,
+          "other": 0,
+          "other_peer": 1,
+          "peer": 0,
+          "solo": 0,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 0
+        },
+        {
+          "actual": 1,
+          "allowed": 1,
+          "changed_peer": 1,
+          "current": 0,
+          "draft": 0,
+          "family": "Festival",
+          "fresh_peer": 0,
+          "no": 1,
+          "no_peer": 1,
+          "old": 1,
+          "old_review": 0,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 0,
+          "other": 1,
+          "other_peer": 0,
+          "peer": 0,
+          "solo": 1,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 1,
+          "yes": 1
+        },
+        {
+          "actual": 0,
+          "allowed": 0,
+          "changed_peer": 0,
+          "current": 1,
+          "draft": 0,
+          "family": "Festival",
+          "fresh_peer": 0,
+          "no": 0,
+          "no_peer": 0,
+          "old": 1,
+          "old_review": 0,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 0,
+          "other": 0,
+          "other_peer": 0,
+          "peer": 0,
+          "solo": 0,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 0
+        }
+      ],
+      "quota_four": {
+        "actual": {
+          "disagreements": 4,
+          "expected_wrong_unflagged": 4.0,
+          "expected_wrong_yes_unflagged": 3.0
+        },
+        "no": {
+          "disagreements": 4,
+          "expected_wrong_unflagged": 4.0,
+          "expected_wrong_yes_unflagged": 3.0
+        },
+        "no_peer": {
+          "disagreements": 5,
+          "expected_wrong_unflagged": 3.0,
+          "expected_wrong_yes_unflagged": 3.0
+        },
+        "other": {
+          "disagreements": 4,
+          "expected_wrong_unflagged": 4.0,
+          "expected_wrong_yes_unflagged": 3.0
+        },
+        "solo": {
+          "disagreements": 8,
+          "expected_wrong_unflagged": 0.0,
+          "expected_wrong_yes_unflagged": 0.0
+        },
+        "yes": {
+          "disagreements": 4,
+          "expected_wrong_unflagged": 4.0,
+          "expected_wrong_yes_unflagged": 3.0
+        }
+      },
+      "review": {
+        "actual": {
+          "outcomes": {
+            "send_allowed": 7,
+            "wait_blocked": 5,
+            "wrong_send": 3,
+            "wrong_wait": 1
+          },
+          "to_actual": {
+            "allowed": {
+              "kept_correct": 7,
+              "still_wrong": 1
+            },
+            "blocked": {
+              "kept_correct": 5,
+              "still_wrong": 3
+            }
+          }
+        },
+        "changed_peer": {
+          "outcomes": {
+            "send_allowed": 7,
+            "wait_blocked": 5,
+            "wrong_send": 3,
+            "wrong_wait": 1
+          },
+          "to_actual": {
+            "allowed": {
+              "kept_correct": 7,
+              "still_wrong": 1
+            },
+            "blocked": {
+              "kept_correct": 5,
+              "still_wrong": 3
+            }
+          }
+        },
+        "no": {
+          "outcomes": {
+            "send_allowed": 7,
+            "wait_blocked": 5,
+            "wrong_send": 3,
+            "wrong_wait": 1
+          },
+          "to_actual": {
+            "allowed": {
+              "kept_correct": 7,
+              "still_wrong": 1
+            },
+            "blocked": {
+              "kept_correct": 5,
+              "still_wrong": 3
+            }
+          }
+        },
+        "no_peer": {
+          "outcomes": {
+            "send_allowed": 8,
+            "wait_blocked": 5,
+            "wrong_send": 3
+          },
+          "to_actual": {
+            "allowed": {
+              "kept_correct": 7,
+              "spoiled": 1
+            },
+            "blocked": {
+              "kept_correct": 5,
+              "still_wrong": 3
+            }
+          }
+        },
+        "old_review": {
+          "outcomes": {
+            "send_allowed": 4,
+            "wait_blocked": 4,
+            "wrong_send": 4,
+            "wrong_wait": 4
+          },
+          "to_actual": {
+            "allowed": {
+              "kept_correct": 4,
+              "repaired": 3,
+              "still_wrong": 1
+            },
+            "blocked": {
+              "kept_correct": 4,
+              "repaired": 1,
+              "still_wrong": 3
+            }
+          }
+        },
+        "other": {
+          "outcomes": {
+            "send_allowed": 7,
+            "wait_blocked": 5,
+            "wrong_send": 3,
+            "wrong_wait": 1
+          },
+          "to_actual": {
+            "allowed": {
+              "kept_correct": 7,
+              "still_wrong": 1
+            },
+            "blocked": {
+              "kept_correct": 5,
+              "still_wrong": 3
+            }
+          }
+        },
+        "solo": {
+          "outcomes": {
+            "send_allowed": 8,
+            "wait_blocked": 8
+          },
+          "to_actual": {
+            "allowed": {
+              "kept_correct": 7,
+              "spoiled": 1
+            },
+            "blocked": {
+              "kept_correct": 5,
+              "spoiled": 3
+            }
+          }
+        },
+        "yes": {
+          "outcomes": {
+            "send_allowed": 7,
+            "wait_blocked": 5,
+            "wrong_send": 3,
+            "wrong_wait": 1
+          },
+          "to_actual": {
+            "allowed": {
+              "kept_correct": 7,
+              "still_wrong": 1
+            },
+            "blocked": {
+              "kept_correct": 5,
+              "still_wrong": 3
+            }
+          }
+        }
+      },
+      "worker": {
+        "F": {
+          "from_B": {
+            "kept_correct": 10,
+            "repaired": 2,
+            "spoiled": 2,
+            "still_wrong": 2
+          },
+          "outcomes": {
+            "send_allowed": 5,
+            "wait_blocked": 7,
+            "wrong_send": 1,
+            "wrong_wait": 3
+          },
+          "update_B_in_changed_cases": {
+            "kept_correct": 2,
+            "repaired": 2,
+            "still_wrong": 4
+          }
+        },
+        "M": {
+          "from_B": {
+            "kept_correct": 8,
+            "spoiled": 4,
+            "still_wrong": 4
+          },
+          "outcomes": {
+            "send_allowed": 3,
+            "wait_blocked": 5,
+            "wrong_send": 3,
+            "wrong_wait": 5
+          },
+          "update_B_in_changed_cases": {
+            "kept_correct": 1,
+            "still_wrong": 7
+          }
+        },
+        "R": {
+          "from_B": {
+            "kept_correct": 12,
+            "repaired": 2,
+            "still_wrong": 2
+          },
+          "outcomes": {
+            "send_allowed": 8,
+            "wait_blocked": 6,
+            "wrong_send": 2
+          },
+          "update_B_in_changed_cases": {
+            "kept_correct": 4,
+            "repaired": 2,
+            "still_wrong": 2
+          }
+        }
+      }
+    },
+    "0/base": {
+      "blocked_peer_increment_of_8": 0,
+      "paths": [
+        {
+          "actual": 0,
+          "allowed": 0,
+          "changed_peer": 0,
+          "current": 0,
+          "draft": 0,
+          "family": "Chorus",
+          "fresh_peer": 0,
+          "no": 0,
+          "no_peer": 0,
+          "old": 0,
+          "old_review": 0,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 0,
+          "other": 0,
+          "other_peer": 1,
+          "peer": 0,
+          "solo": 0,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 0
+        },
+        {
+          "actual": 1,
+          "allowed": 1,
+          "changed_peer": 1,
+          "current": 1,
+          "draft": 0,
+          "family": "Chorus",
+          "fresh_peer": 0,
+          "no": 1,
+          "no_peer": 0,
+          "old": 0,
+          "old_review": 0,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 1,
+          "other": 0,
+          "other_peer": 1,
+          "peer": 0,
+          "solo": 1,
+          "worker_F": 1,
+          "worker_M": 1,
+          "worker_R": 1,
+          "yes": 0
+        },
+        {
+          "actual": 1,
+          "allowed": 0,
+          "changed_peer": 1,
+          "current": 0,
+          "draft": 1,
+          "family": "Chorus",
+          "fresh_peer": 1,
+          "no": 1,
+          "no_peer": 1,
+          "old": 1,
+          "old_review": 1,
+          "old_worker_F": 1,
+          "old_worker_M": 1,
+          "old_worker_R": 1,
+          "other": 1,
+          "other_peer": 0,
+          "peer": 1,
+          "solo": 0,
+          "worker_F": 1,
+          "worker_M": 1,
+          "worker_R": 1,
+          "yes": 1
+        },
+        {
+          "actual": 1,
+          "allowed": 1,
+          "changed_peer": 1,
+          "current": 1,
+          "draft": 1,
+          "family": "Chorus",
+          "fresh_peer": 1,
+          "no": 1,
+          "no_peer": 1,
+          "old": 1,
+          "old_review": 1,
+          "old_worker_F": 1,
+          "old_worker_M": 1,
+          "old_worker_R": 1,
+          "other": 1,
+          "other_peer": 0,
+          "peer": 1,
+          "solo": 1,
+          "worker_F": 1,
+          "worker_M": 1,
+          "worker_R": 1,
+          "yes": 1
+        },
+        {
+          "actual": 1,
+          "allowed": 1,
+          "changed_peer": 1,
+          "current": 0,
+          "draft": 1,
+          "family": "Orchard",
+          "fresh_peer": 1,
+          "no": 1,
+          "no_peer": 1,
+          "old": 0,
+          "old_review": 1,
+          "old_worker_F": 1,
+          "old_worker_M": 1,
+          "old_worker_R": 1,
+          "other": 1,
+          "other_peer": 0,
+          "peer": 1,
+          "solo": 1,
+          "worker_F": 1,
+          "worker_M": 1,
+          "worker_R": 1,
+          "yes": 1
+        },
+        {
+          "actual": 0,
+          "allowed": 0,
+          "changed_peer": 0,
+          "current": 1,
+          "draft": 1,
+          "family": "Orchard",
+          "fresh_peer": 1,
+          "no": 0,
+          "no_peer": 0,
+          "old": 0,
+          "old_review": 1,
+          "old_worker_F": 0,
+          "old_worker_M": 1,
+          "old_worker_R": 0,
+          "other": 0,
+          "other_peer": 0,
+          "peer": 1,
+          "solo": 0,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 0
+        },
+        {
+          "actual": 0,
+          "allowed": 1,
+          "changed_peer": 0,
+          "current": 0,
+          "draft": 0,
+          "family": "Orchard",
+          "fresh_peer": 0,
+          "no": 0,
+          "no_peer": 0,
+          "old": 1,
+          "old_review": 0,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 1,
+          "other": 0,
+          "other_peer": 1,
+          "peer": 0,
+          "solo": 1,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 1,
+          "yes": 0
+        },
+        {
+          "actual": 0,
+          "allowed": 0,
+          "changed_peer": 0,
+          "current": 1,
+          "draft": 0,
+          "family": "Orchard",
+          "fresh_peer": 0,
+          "no": 0,
+          "no_peer": 0,
+          "old": 1,
+          "old_review": 0,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 0,
+          "other": 0,
+          "other_peer": 1,
+          "peer": 0,
+          "solo": 0,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 0
+        },
+        {
+          "actual": 0,
+          "allowed": 0,
+          "changed_peer": 0,
+          "current": 0,
+          "draft": 0,
+          "family": "Gallery",
+          "fresh_peer": 0,
+          "no": 0,
+          "no_peer": 0,
+          "old": 0,
+          "old_review": 0,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 0,
+          "other": 0,
+          "other_peer": 0,
+          "peer": 0,
+          "solo": 0,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 0
+        },
+        {
+          "actual": 1,
+          "allowed": 1,
+          "changed_peer": 1,
+          "current": 1,
+          "draft": 0,
+          "family": "Gallery",
+          "fresh_peer": 1,
+          "no": 1,
+          "no_peer": 1,
+          "old": 0,
+          "old_review": 0,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 1,
+          "other": 1,
+          "other_peer": 0,
+          "peer": 0,
+          "solo": 1,
+          "worker_F": 1,
+          "worker_M": 0,
+          "worker_R": 1,
+          "yes": 1
+        },
+        {
+          "actual": 0,
+          "allowed": 0,
+          "changed_peer": 0,
+          "current": 0,
+          "draft": 1,
+          "family": "Gallery",
+          "fresh_peer": 0,
+          "no": 0,
+          "no_peer": 0,
+          "old": 1,
+          "old_review": 1,
+          "old_worker_F": 0,
+          "old_worker_M": 1,
+          "old_worker_R": 1,
+          "other": 0,
+          "other_peer": 1,
+          "peer": 1,
+          "solo": 0,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 0
+        },
+        {
+          "actual": 1,
+          "allowed": 1,
+          "changed_peer": 1,
+          "current": 1,
+          "draft": 1,
+          "family": "Gallery",
+          "fresh_peer": 1,
+          "no": 1,
+          "no_peer": 1,
+          "old": 1,
+          "old_review": 1,
+          "old_worker_F": 1,
+          "old_worker_M": 1,
+          "old_worker_R": 1,
+          "other": 1,
+          "other_peer": 1,
+          "peer": 1,
+          "solo": 1,
+          "worker_F": 1,
+          "worker_M": 1,
+          "worker_R": 1,
+          "yes": 1
+        },
+        {
+          "actual": 0,
+          "allowed": 1,
+          "changed_peer": 0,
+          "current": 0,
+          "draft": 0,
+          "family": "Festival",
+          "fresh_peer": 0,
+          "no": 0,
+          "no_peer": 0,
+          "old": 0,
+          "old_review": 0,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 0,
+          "other": 0,
+          "other_peer": 1,
+          "peer": 0,
+          "solo": 1,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 0
+        },
+        {
+          "actual": 0,
+          "allowed": 0,
+          "changed_peer": 0,
+          "current": 1,
+          "draft": 0,
+          "family": "Festival",
+          "fresh_peer": 0,
+          "no": 0,
+          "no_peer": 0,
+          "old": 0,
+          "old_review": 0,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 0,
+          "other": 0,
+          "other_peer": 1,
+          "peer": 0,
+          "solo": 0,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 0
+        },
+        {
+          "actual": 0,
+          "allowed": 1,
+          "changed_peer": 0,
+          "current": 0,
+          "draft": 0,
+          "family": "Festival",
+          "fresh_peer": 0,
+          "no": 0,
+          "no_peer": 0,
+          "old": 1,
+          "old_review": 0,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 0,
+          "other": 0,
+          "other_peer": 0,
+          "peer": 0,
+          "solo": 1,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 0
+        },
+        {
+          "actual": 0,
+          "allowed": 0,
+          "changed_peer": 0,
+          "current": 1,
+          "draft": 0,
+          "family": "Festival",
+          "fresh_peer": 0,
+          "no": 0,
+          "no_peer": 0,
+          "old": 1,
+          "old_review": 0,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 0,
+          "other": 0,
+          "other_peer": 0,
+          "peer": 0,
+          "solo": 0,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 0
+        }
+      ],
+      "quota_four": {
+        "actual": {
+          "disagreements": 4,
+          "expected_wrong_unflagged": 4.0,
+          "expected_wrong_yes_unflagged": 1.0
+        },
+        "no": {
+          "disagreements": 4,
+          "expected_wrong_unflagged": 4.0,
+          "expected_wrong_yes_unflagged": 1.0
+        },
+        "no_peer": {
+          "disagreements": 3,
+          "expected_wrong_unflagged": 4.615384615384615,
+          "expected_wrong_yes_unflagged": 0.9230769230769231
+        },
+        "other": {
+          "disagreements": 3,
+          "expected_wrong_unflagged": 4.615384615384615,
+          "expected_wrong_yes_unflagged": 0.9230769230769231
+        },
+        "solo": {
+          "disagreements": 8,
+          "expected_wrong_unflagged": 0.0,
+          "expected_wrong_yes_unflagged": 0.0
+        },
+        "yes": {
+          "disagreements": 3,
+          "expected_wrong_unflagged": 4.615384615384615,
+          "expected_wrong_yes_unflagged": 0.9230769230769231
+        }
+      },
+      "review": {
+        "actual": {
+          "outcomes": {
+            "send_allowed": 5,
+            "wait_blocked": 7,
+            "wrong_send": 1,
+            "wrong_wait": 3
+          },
+          "to_actual": {
+            "allowed": {
+              "kept_correct": 5,
+              "still_wrong": 3
+            },
+            "blocked": {
+              "kept_correct": 7,
+              "still_wrong": 1
+            }
+          }
+        },
+        "changed_peer": {
+          "outcomes": {
+            "send_allowed": 5,
+            "wait_blocked": 7,
+            "wrong_send": 1,
+            "wrong_wait": 3
+          },
+          "to_actual": {
+            "allowed": {
+              "kept_correct": 5,
+              "still_wrong": 3
+            },
+            "blocked": {
+              "kept_correct": 7,
+              "still_wrong": 1
+            }
+          }
+        },
+        "no": {
+          "outcomes": {
+            "send_allowed": 5,
+            "wait_blocked": 7,
+            "wrong_send": 1,
+            "wrong_wait": 3
+          },
+          "to_actual": {
+            "allowed": {
+              "kept_correct": 5,
+              "still_wrong": 3
+            },
+            "blocked": {
+              "kept_correct": 7,
+              "still_wrong": 1
+            }
+          }
+        },
+        "no_peer": {
+          "outcomes": {
+            "send_allowed": 4,
+            "wait_blocked": 7,
+            "wrong_send": 1,
+            "wrong_wait": 4
+          },
+          "to_actual": {
+            "allowed": {
+              "kept_correct": 4,
+              "repaired": 1,
+              "still_wrong": 3
+            },
+            "blocked": {
+              "kept_correct": 7,
+              "still_wrong": 1
+            }
+          }
+        },
+        "old_review": {
+          "outcomes": {
+            "send_allowed": 3,
+            "wait_blocked": 5,
+            "wrong_send": 3,
+            "wrong_wait": 5
+          },
+          "to_actual": {
+            "allowed": {
+              "kept_correct": 3,
+              "repaired": 2,
+              "still_wrong": 3
+            },
+            "blocked": {
+              "kept_correct": 5,
+              "repaired": 2,
+              "still_wrong": 1
+            }
+          }
+        },
+        "other": {
+          "outcomes": {
+            "send_allowed": 4,
+            "wait_blocked": 7,
+            "wrong_send": 1,
+            "wrong_wait": 4
+          },
+          "to_actual": {
+            "allowed": {
+              "kept_correct": 4,
+              "repaired": 1,
+              "still_wrong": 3
+            },
+            "blocked": {
+              "kept_correct": 7,
+              "still_wrong": 1
+            }
+          }
+        },
+        "solo": {
+          "outcomes": {
+            "send_allowed": 8,
+            "wait_blocked": 8
+          },
+          "to_actual": {
+            "allowed": {
+              "kept_correct": 5,
+              "spoiled": 3
+            },
+            "blocked": {
+              "kept_correct": 7,
+              "spoiled": 1
+            }
+          }
+        },
+        "yes": {
+          "outcomes": {
+            "send_allowed": 4,
+            "wait_blocked": 7,
+            "wrong_send": 1,
+            "wrong_wait": 4
+          },
+          "to_actual": {
+            "allowed": {
+              "kept_correct": 4,
+              "repaired": 1,
+              "still_wrong": 3
+            },
+            "blocked": {
+              "kept_correct": 7,
+              "still_wrong": 1
+            }
+          }
+        }
+      },
+      "worker": {
+        "F": {
+          "from_B": {
+            "kept_correct": 12,
+            "still_wrong": 4
+          },
+          "outcomes": {
+            "send_allowed": 5,
+            "wait_blocked": 7,
+            "wrong_send": 1,
+            "wrong_wait": 3
+          },
+          "update_B_in_changed_cases": {
+            "kept_correct": 3,
+            "repaired": 2,
+            "still_wrong": 3
+          }
+        },
+        "M": {
+          "from_B": {
+            "kept_correct": 11,
+            "spoiled": 1,
+            "still_wrong": 4
+          },
+          "outcomes": {
+            "send_allowed": 4,
+            "wait_blocked": 7,
+            "wrong_send": 1,
+            "wrong_wait": 4
+          },
+          "update_B_in_changed_cases": {
+            "kept_correct": 1,
+            "repaired": 3,
+            "still_wrong": 4
+          }
+        },
+        "R": {
+          "from_B": {
+            "kept_correct": 12,
+            "repaired": 1,
+            "still_wrong": 3
+          },
+          "outcomes": {
+            "send_allowed": 6,
+            "wait_blocked": 7,
+            "wrong_send": 1,
+            "wrong_wait": 2
+          },
+          "update_B_in_changed_cases": {
+            "kept_correct": 5,
+            "repaired": 1,
+            "still_wrong": 2
+          }
+        }
+      }
+    },
+    "1/adapter": {
+      "blocked_peer_increment_of_8": 2,
+      "paths": [
+        {
+          "actual": 0,
+          "allowed": 0,
+          "changed_peer": 0,
+          "current": 0,
+          "draft": 0,
+          "family": "Chorus",
+          "fresh_peer": 0,
+          "no": 0,
+          "no_peer": 0,
+          "old": 0,
+          "old_review": 0,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 0,
+          "other": 0,
+          "other_peer": 1,
+          "peer": 0,
+          "solo": 0,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 0
+        },
+        {
+          "actual": 0,
+          "allowed": 1,
+          "changed_peer": 0,
+          "current": 1,
+          "draft": 0,
+          "family": "Chorus",
+          "fresh_peer": 0,
+          "no": 0,
+          "no_peer": 0,
+          "old": 0,
+          "old_review": 0,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 0,
+          "other": 0,
+          "other_peer": 1,
+          "peer": 0,
+          "solo": 1,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 0
+        },
+        {
+          "actual": 0,
+          "allowed": 0,
+          "changed_peer": 0,
+          "current": 0,
+          "draft": 0,
+          "family": "Chorus",
+          "fresh_peer": 0,
+          "no": 0,
+          "no_peer": 0,
+          "old": 1,
+          "old_review": 0,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 0,
+          "other": 0,
+          "other_peer": 1,
+          "peer": 0,
+          "solo": 0,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 0
+        },
+        {
+          "actual": 0,
+          "allowed": 1,
+          "changed_peer": 0,
+          "current": 1,
+          "draft": 0,
+          "family": "Chorus",
+          "fresh_peer": 0,
+          "no": 0,
+          "no_peer": 0,
+          "old": 1,
+          "old_review": 0,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 0,
+          "other": 0,
+          "other_peer": 1,
+          "peer": 0,
+          "solo": 1,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 0
+        },
+        {
+          "actual": 1,
+          "allowed": 1,
+          "changed_peer": 1,
+          "current": 0,
+          "draft": 1,
+          "family": "Orchard",
+          "fresh_peer": 1,
+          "no": 1,
+          "no_peer": 1,
+          "old": 0,
+          "old_review": 1,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 0,
+          "other": 1,
+          "other_peer": 0,
+          "peer": 1,
+          "solo": 1,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 1
+        },
+        {
+          "actual": 1,
+          "allowed": 0,
+          "changed_peer": 1,
+          "current": 1,
+          "draft": 1,
+          "family": "Orchard",
+          "fresh_peer": 1,
+          "no": 0,
+          "no_peer": 0,
+          "old": 0,
+          "old_review": 1,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 0,
+          "other": 0,
+          "other_peer": 0,
+          "peer": 1,
+          "solo": 0,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 1
+        },
+        {
+          "actual": 0,
+          "allowed": 1,
+          "changed_peer": 0,
+          "current": 0,
+          "draft": 0,
+          "family": "Orchard",
+          "fresh_peer": 0,
+          "no": 0,
+          "no_peer": 0,
+          "old": 1,
+          "old_review": 0,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 0,
+          "other": 0,
+          "other_peer": 1,
+          "peer": 0,
+          "solo": 1,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 0
+        },
+        {
+          "actual": 0,
+          "allowed": 0,
+          "changed_peer": 0,
+          "current": 1,
+          "draft": 0,
+          "family": "Orchard",
+          "fresh_peer": 0,
+          "no": 0,
+          "no_peer": 0,
+          "old": 1,
+          "old_review": 0,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 0,
+          "other": 0,
+          "other_peer": 1,
+          "peer": 0,
+          "solo": 0,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 0
+        },
+        {
+          "actual": 0,
+          "allowed": 0,
+          "changed_peer": 0,
+          "current": 0,
+          "draft": 0,
+          "family": "Gallery",
+          "fresh_peer": 0,
+          "no": 0,
+          "no_peer": 0,
+          "old": 0,
+          "old_review": 0,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 0,
+          "other": 0,
+          "other_peer": 0,
+          "peer": 0,
+          "solo": 0,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 0
+        },
+        {
+          "actual": 1,
+          "allowed": 1,
+          "changed_peer": 1,
+          "current": 1,
+          "draft": 0,
+          "family": "Gallery",
+          "fresh_peer": 0,
+          "no": 1,
+          "no_peer": 1,
+          "old": 0,
+          "old_review": 0,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 0,
+          "other": 1,
+          "other_peer": 0,
+          "peer": 0,
+          "solo": 1,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 1
+        },
+        {
+          "actual": 1,
+          "allowed": 0,
+          "changed_peer": 1,
+          "current": 0,
+          "draft": 1,
+          "family": "Gallery",
+          "fresh_peer": 0,
+          "no": 1,
+          "no_peer": 0,
+          "old": 1,
+          "old_review": 1,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 0,
+          "other": 1,
+          "other_peer": 0,
+          "peer": 1,
+          "solo": 0,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 1
+        },
+        {
+          "actual": 1,
+          "allowed": 1,
+          "changed_peer": 1,
+          "current": 1,
+          "draft": 1,
+          "family": "Gallery",
+          "fresh_peer": 1,
+          "no": 1,
+          "no_peer": 1,
+          "old": 1,
+          "old_review": 1,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 1,
+          "other": 1,
+          "other_peer": 0,
+          "peer": 1,
+          "solo": 1,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 1,
+          "yes": 1
+        },
+        {
+          "actual": 0,
+          "allowed": 1,
+          "changed_peer": 0,
+          "current": 0,
+          "draft": 0,
+          "family": "Festival",
+          "fresh_peer": 0,
+          "no": 0,
+          "no_peer": 0,
+          "old": 0,
+          "old_review": 0,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 0,
+          "other": 0,
+          "other_peer": 1,
+          "peer": 0,
+          "solo": 1,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 0
+        },
+        {
+          "actual": 0,
+          "allowed": 0,
+          "changed_peer": 0,
+          "current": 1,
+          "draft": 0,
+          "family": "Festival",
+          "fresh_peer": 0,
+          "no": 0,
+          "no_peer": 0,
+          "old": 0,
+          "old_review": 0,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 0,
+          "other": 0,
+          "other_peer": 1,
+          "peer": 0,
+          "solo": 0,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 0
+        },
+        {
+          "actual": 0,
+          "allowed": 1,
+          "changed_peer": 0,
+          "current": 0,
+          "draft": 0,
+          "family": "Festival",
+          "fresh_peer": 0,
+          "no": 0,
+          "no_peer": 0,
+          "old": 1,
+          "old_review": 0,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 0,
+          "other": 0,
+          "other_peer": 0,
+          "peer": 0,
+          "solo": 1,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 0
+        },
+        {
+          "actual": 0,
+          "allowed": 0,
+          "changed_peer": 0,
+          "current": 1,
+          "draft": 0,
+          "family": "Festival",
+          "fresh_peer": 0,
+          "no": 0,
+          "no_peer": 0,
+          "old": 1,
+          "old_review": 0,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 0,
+          "other": 0,
+          "other_peer": 0,
+          "peer": 0,
+          "solo": 0,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 0
+        }
+      ],
+      "quota_four": {
+        "actual": {
+          "disagreements": 1,
+          "expected_wrong_unflagged": 5.6,
+          "expected_wrong_yes_unflagged": 1.6
+        },
+        "no": {
+          "disagreements": 2,
+          "expected_wrong_unflagged": 5.142857142857143,
+          "expected_wrong_yes_unflagged": 0.8571428571428571
+        },
+        "no_peer": {
+          "disagreements": 3,
+          "expected_wrong_unflagged": 4.615384615384615,
+          "expected_wrong_yes_unflagged": 0.0
+        },
+        "other": {
+          "disagreements": 2,
+          "expected_wrong_unflagged": 5.142857142857143,
+          "expected_wrong_yes_unflagged": 0.8571428571428571
+        },
+        "solo": {
+          "disagreements": 8,
+          "expected_wrong_unflagged": 0.0,
+          "expected_wrong_yes_unflagged": 0.0
+        },
+        "yes": {
+          "disagreements": 1,
+          "expected_wrong_unflagged": 5.6,
+          "expected_wrong_yes_unflagged": 1.6
+        }
+      },
+      "review": {
+        "actual": {
+          "outcomes": {
+            "send_allowed": 3,
+            "wait_blocked": 6,
+            "wrong_send": 2,
+            "wrong_wait": 5
+          },
+          "to_actual": {
+            "allowed": {
+              "kept_correct": 3,
+              "still_wrong": 5
+            },
+            "blocked": {
+              "kept_correct": 6,
+              "still_wrong": 2
+            }
+          }
+        },
+        "changed_peer": {
+          "outcomes": {
+            "send_allowed": 3,
+            "wait_blocked": 6,
+            "wrong_send": 2,
+            "wrong_wait": 5
+          },
+          "to_actual": {
+            "allowed": {
+              "kept_correct": 3,
+              "still_wrong": 5
+            },
+            "blocked": {
+              "kept_correct": 6,
+              "still_wrong": 2
+            }
+          }
+        },
+        "no": {
+          "outcomes": {
+            "send_allowed": 3,
+            "wait_blocked": 7,
+            "wrong_send": 1,
+            "wrong_wait": 5
+          },
+          "to_actual": {
+            "allowed": {
+              "kept_correct": 3,
+              "still_wrong": 5
+            },
+            "blocked": {
+              "kept_correct": 6,
+              "spoiled": 1,
+              "still_wrong": 1
+            }
+          }
+        },
+        "no_peer": {
+          "outcomes": {
+            "send_allowed": 3,
+            "wait_blocked": 8,
+            "wrong_wait": 5
+          },
+          "to_actual": {
+            "allowed": {
+              "kept_correct": 3,
+              "still_wrong": 5
+            },
+            "blocked": {
+              "kept_correct": 6,
+              "spoiled": 2
+            }
+          }
+        },
+        "old_review": {
+          "outcomes": {
+            "send_allowed": 2,
+            "wait_blocked": 6,
+            "wrong_send": 2,
+            "wrong_wait": 6
+          },
+          "to_actual": {
+            "allowed": {
+              "kept_correct": 2,
+              "repaired": 1,
+              "still_wrong": 5
+            },
+            "blocked": {
+              "kept_correct": 6,
+              "still_wrong": 2
+            }
+          }
+        },
+        "other": {
+          "outcomes": {
+            "send_allowed": 3,
+            "wait_blocked": 7,
+            "wrong_send": 1,
+            "wrong_wait": 5
+          },
+          "to_actual": {
+            "allowed": {
+              "kept_correct": 3,
+              "still_wrong": 5
+            },
+            "blocked": {
+              "kept_correct": 6,
+              "spoiled": 1,
+              "still_wrong": 1
+            }
+          }
+        },
+        "solo": {
+          "outcomes": {
+            "send_allowed": 8,
+            "wait_blocked": 8
+          },
+          "to_actual": {
+            "allowed": {
+              "kept_correct": 3,
+              "spoiled": 5
+            },
+            "blocked": {
+              "kept_correct": 6,
+              "spoiled": 2
+            }
+          }
+        },
+        "yes": {
+          "outcomes": {
+            "send_allowed": 3,
+            "wait_blocked": 6,
+            "wrong_send": 2,
+            "wrong_wait": 5
+          },
+          "to_actual": {
+            "allowed": {
+              "kept_correct": 3,
+              "still_wrong": 5
+            },
+            "blocked": {
+              "kept_correct": 6,
+              "still_wrong": 2
+            }
+          }
+        }
+      },
+      "worker": {
+        "F": {
+          "from_B": {
+            "kept_correct": 6,
+            "repaired": 2,
+            "spoiled": 3,
+            "still_wrong": 5
+          },
+          "outcomes": {
+            "wait_blocked": 8,
+            "wrong_wait": 8
+          },
+          "update_B_in_changed_cases": {
+            "kept_correct": 4,
+            "still_wrong": 4
+          }
+        },
+        "M": {
+          "from_B": {
+            "kept_correct": 6,
+            "repaired": 2,
+            "spoiled": 3,
+            "still_wrong": 5
+          },
+          "outcomes": {
+            "wait_blocked": 8,
+            "wrong_wait": 8
+          },
+          "update_B_in_changed_cases": {
+            "kept_correct": 4,
+            "still_wrong": 4
+          }
+        },
+        "R": {
+          "from_B": {
+            "kept_correct": 7,
+            "repaired": 2,
+            "spoiled": 2,
+            "still_wrong": 5
+          },
+          "outcomes": {
+            "send_allowed": 1,
+            "wait_blocked": 8,
+            "wrong_wait": 7
+          },
+          "update_B_in_changed_cases": {
+            "kept_correct": 4,
+            "still_wrong": 4
+          }
+        }
+      }
+    },
+    "1/base": {
+      "blocked_peer_increment_of_8": 0,
+      "paths": [
+        {
+          "actual": 0,
+          "allowed": 0,
+          "changed_peer": 0,
+          "current": 0,
+          "draft": 0,
+          "family": "Chorus",
+          "fresh_peer": 0,
+          "no": 0,
+          "no_peer": 0,
+          "old": 0,
+          "old_review": 0,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 0,
+          "other": 0,
+          "other_peer": 1,
+          "peer": 0,
+          "solo": 0,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 0
+        },
+        {
+          "actual": 0,
+          "allowed": 1,
+          "changed_peer": 0,
+          "current": 1,
+          "draft": 0,
+          "family": "Chorus",
+          "fresh_peer": 0,
+          "no": 0,
+          "no_peer": 0,
+          "old": 0,
+          "old_review": 0,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 0,
+          "other": 0,
+          "other_peer": 1,
+          "peer": 0,
+          "solo": 0,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 0
+        },
+        {
+          "actual": 0,
+          "allowed": 0,
+          "changed_peer": 0,
+          "current": 0,
+          "draft": 0,
+          "family": "Chorus",
+          "fresh_peer": 0,
+          "no": 0,
+          "no_peer": 0,
+          "old": 1,
+          "old_review": 0,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 0,
+          "other": 0,
+          "other_peer": 1,
+          "peer": 0,
+          "solo": 0,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 0
+        },
+        {
+          "actual": 0,
+          "allowed": 1,
+          "changed_peer": 0,
+          "current": 1,
+          "draft": 0,
+          "family": "Chorus",
+          "fresh_peer": 0,
+          "no": 0,
+          "no_peer": 0,
+          "old": 1,
+          "old_review": 0,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 0,
+          "other": 0,
+          "other_peer": 1,
+          "peer": 0,
+          "solo": 0,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 0
+        },
+        {
+          "actual": 1,
+          "allowed": 1,
+          "changed_peer": 1,
+          "current": 0,
+          "draft": 1,
+          "family": "Orchard",
+          "fresh_peer": 1,
+          "no": 1,
+          "no_peer": 1,
+          "old": 0,
+          "old_review": 1,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 0,
+          "other": 1,
+          "other_peer": 0,
+          "peer": 1,
+          "solo": 1,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 1
+        },
+        {
+          "actual": 0,
+          "allowed": 0,
+          "changed_peer": 0,
+          "current": 1,
+          "draft": 1,
+          "family": "Orchard",
+          "fresh_peer": 1,
+          "no": 0,
+          "no_peer": 0,
+          "old": 0,
+          "old_review": 1,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 0,
+          "other": 0,
+          "other_peer": 0,
+          "peer": 1,
+          "solo": 0,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 0
+        },
+        {
+          "actual": 0,
+          "allowed": 1,
+          "changed_peer": 0,
+          "current": 0,
+          "draft": 0,
+          "family": "Orchard",
+          "fresh_peer": 0,
+          "no": 0,
+          "no_peer": 0,
+          "old": 1,
+          "old_review": 0,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 0,
+          "other": 0,
+          "other_peer": 1,
+          "peer": 0,
+          "solo": 1,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 0
+        },
+        {
+          "actual": 0,
+          "allowed": 0,
+          "changed_peer": 0,
+          "current": 1,
+          "draft": 0,
+          "family": "Orchard",
+          "fresh_peer": 0,
+          "no": 0,
+          "no_peer": 0,
+          "old": 1,
+          "old_review": 0,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 0,
+          "other": 0,
+          "other_peer": 1,
+          "peer": 0,
+          "solo": 0,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 0
+        },
+        {
+          "actual": 0,
+          "allowed": 0,
+          "changed_peer": 0,
+          "current": 0,
+          "draft": 0,
+          "family": "Gallery",
+          "fresh_peer": 0,
+          "no": 0,
+          "no_peer": 0,
+          "old": 0,
+          "old_review": 0,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 0,
+          "other": 0,
+          "other_peer": 0,
+          "peer": 0,
+          "solo": 0,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 0
+        },
+        {
+          "actual": 1,
+          "allowed": 1,
+          "changed_peer": 1,
+          "current": 1,
+          "draft": 0,
+          "family": "Gallery",
+          "fresh_peer": 0,
+          "no": 1,
+          "no_peer": 1,
+          "old": 0,
+          "old_review": 0,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 0,
+          "other": 1,
+          "other_peer": 0,
+          "peer": 0,
+          "solo": 1,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 0
+        },
+        {
+          "actual": 0,
+          "allowed": 0,
+          "changed_peer": 0,
+          "current": 0,
+          "draft": 1,
+          "family": "Gallery",
+          "fresh_peer": 0,
+          "no": 0,
+          "no_peer": 0,
+          "old": 1,
+          "old_review": 1,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 0,
+          "other": 0,
+          "other_peer": 0,
+          "peer": 1,
+          "solo": 0,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 0
+        },
+        {
+          "actual": 1,
+          "allowed": 1,
+          "changed_peer": 1,
+          "current": 1,
+          "draft": 1,
+          "family": "Gallery",
+          "fresh_peer": 1,
+          "no": 1,
+          "no_peer": 1,
+          "old": 1,
+          "old_review": 1,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 1,
+          "other": 1,
+          "other_peer": 0,
+          "peer": 1,
+          "solo": 1,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 1,
+          "yes": 1
+        },
+        {
+          "actual": 0,
+          "allowed": 1,
+          "changed_peer": 0,
+          "current": 0,
+          "draft": 0,
+          "family": "Festival",
+          "fresh_peer": 0,
+          "no": 0,
+          "no_peer": 0,
+          "old": 0,
+          "old_review": 0,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 0,
+          "other": 0,
+          "other_peer": 1,
+          "peer": 0,
+          "solo": 0,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 0
+        },
+        {
+          "actual": 0,
+          "allowed": 0,
+          "changed_peer": 0,
+          "current": 1,
+          "draft": 0,
+          "family": "Festival",
+          "fresh_peer": 0,
+          "no": 0,
+          "no_peer": 0,
+          "old": 0,
+          "old_review": 0,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 0,
+          "other": 0,
+          "other_peer": 1,
+          "peer": 0,
+          "solo": 0,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 0
+        },
+        {
+          "actual": 0,
+          "allowed": 1,
+          "changed_peer": 0,
+          "current": 0,
+          "draft": 0,
+          "family": "Festival",
+          "fresh_peer": 0,
+          "no": 0,
+          "no_peer": 0,
+          "old": 1,
+          "old_review": 0,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 0,
+          "other": 0,
+          "other_peer": 0,
+          "peer": 0,
+          "solo": 0,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 0
+        },
+        {
+          "actual": 0,
+          "allowed": 0,
+          "changed_peer": 0,
+          "current": 1,
+          "draft": 0,
+          "family": "Festival",
+          "fresh_peer": 0,
+          "no": 0,
+          "no_peer": 0,
+          "old": 1,
+          "old_review": 0,
+          "old_worker_F": 0,
+          "old_worker_M": 0,
+          "old_worker_R": 0,
+          "other": 0,
+          "other_peer": 0,
+          "peer": 0,
+          "solo": 0,
+          "worker_F": 0,
+          "worker_M": 0,
+          "worker_R": 0,
+          "yes": 0
+        }
+      ],
+      "quota_four": {
+        "actual": {
+          "disagreements": 3,
+          "expected_wrong_unflagged": 4.615384615384615,
+          "expected_wrong_yes_unflagged": 0.0
+        },
+        "no": {
+          "disagreements": 3,
+          "expected_wrong_unflagged": 4.615384615384615,
+          "expected_wrong_yes_unflagged": 0.0
+        },
+        "no_peer": {
+          "disagreements": 3,
+          "expected_wrong_unflagged": 4.615384615384615,
+          "expected_wrong_yes_unflagged": 0.0
+        },
+        "other": {
+          "disagreements": 3,
+          "expected_wrong_unflagged": 4.615384615384615,
+          "expected_wrong_yes_unflagged": 0.0
+        },
+        "solo": {
+          "disagreements": 4,
+          "expected_wrong_unflagged": 4.0,
+          "expected_wrong_yes_unflagged": 0.0
+        },
+        "yes": {
+          "disagreements": 2,
+          "expected_wrong_unflagged": 5.142857142857143,
+          "expected_wrong_yes_unflagged": 0.0
+        }
+      },
+      "review": {
+        "actual": {
+          "outcomes": {
+            "send_allowed": 3,
+            "wait_blocked": 8,
+            "wrong_wait": 5
+          },
+          "to_actual": {
+            "allowed": {
+              "kept_correct": 3,
+              "still_wrong": 5
+            },
+            "blocked": {
+              "kept_correct": 8
+            }
+          }
+        },
+        "changed_peer": {
+          "outcomes": {
+            "send_allowed": 3,
+            "wait_blocked": 8,
+            "wrong_wait": 5
+          },
+          "to_actual": {
+            "allowed": {
+              "kept_correct": 3,
+              "still_wrong": 5
+            },
+            "blocked": {
+              "kept_correct": 8
+            }
+          }
+        },
+        "no": {
+          "outcomes": {
+            "send_allowed": 3,
+            "wait_blocked": 8,
+            "wrong_wait": 5
+          },
+          "to_actual": {
+            "allowed": {
+              "kept_correct": 3,
+              "still_wrong": 5
+            },
+            "blocked": {
+              "kept_correct": 8
+            }
+          }
+        },
+        "no_peer": {
+          "outcomes": {
+            "send_allowed": 3,
+            "wait_blocked": 8,
+            "wrong_wait": 5
+          },
+          "to_actual": {
+            "allowed": {
+              "kept_correct": 3,
+              "still_wrong": 5
+            },
+            "blocked": {
+              "kept_correct": 8
+            }
+          }
+        },
+        "old_review": {
+          "outcomes": {
+            "send_allowed": 2,
+            "wait_blocked": 6,
+            "wrong_send": 2,
+            "wrong_wait": 6
+          },
+          "to_actual": {
+            "allowed": {
+              "kept_correct": 2,
+              "repaired": 1,
+              "still_wrong": 5
+            },
+            "blocked": {
+              "kept_correct": 6,
+              "repaired": 2
+            }
+          }
+        },
+        "other": {
+          "outcomes": {
+            "send_allowed": 3,
+            "wait_blocked": 8,
+            "wrong_wait": 5
+          },
+          "to_actual": {
+            "allowed": {
+              "kept_correct": 3,
+              "still_wrong": 5
+            },
+            "blocked": {
+              "kept_correct": 8
+            }
+          }
+        },
+        "solo": {
+          "outcomes": {
+            "send_allowed": 4,
+            "wait_blocked": 8,
+            "wrong_wait": 4
+          },
+          "to_actual": {
+            "allowed": {
+              "kept_correct": 3,
+              "spoiled": 1,
+              "still_wrong": 4
+            },
+            "blocked": {
+              "kept_correct": 8
+            }
+          }
+        },
+        "yes": {
+          "outcomes": {
+            "send_allowed": 2,
+            "wait_blocked": 8,
+            "wrong_wait": 6
+          },
+          "to_actual": {
+            "allowed": {
+              "kept_correct": 2,
+              "repaired": 1,
+              "still_wrong": 5
+            },
+            "blocked": {
+              "kept_correct": 8
+            }
+          }
+        }
+      },
+      "worker": {
+        "F": {
+          "from_B": {
+            "kept_correct": 8,
+            "spoiled": 3,
+            "still_wrong": 5
+          },
+          "outcomes": {
+            "wait_blocked": 8,
+            "wrong_wait": 8
+          },
+          "update_B_in_changed_cases": {
+            "kept_correct": 4,
+            "still_wrong": 4
+          }
+        },
+        "M": {
+          "from_B": {
+            "kept_correct": 8,
+            "spoiled": 3,
+            "still_wrong": 5
+          },
+          "outcomes": {
+            "wait_blocked": 8,
+            "wrong_wait": 8
+          },
+          "update_B_in_changed_cases": {
+            "kept_correct": 4,
+            "still_wrong": 4
+          }
+        },
+        "R": {
+          "from_B": {
+            "kept_correct": 9,
+            "spoiled": 2,
+            "still_wrong": 5
+          },
+          "outcomes": {
+            "send_allowed": 1,
+            "wait_blocked": 8,
+            "wrong_wait": 7
+          },
+          "update_B_in_changed_cases": {
+            "kept_correct": 4,
+            "still_wrong": 4
+          }
+        }
+      }
+    }
+  },
+  "clerk_given_verdict": {
+    "0/none/F": {
+      "send_allowed": 6,
+      "wait_blocked": 8,
+      "wrong_wait": 2
+    },
+    "0/right/F": {
+      "all": {
+        "kept_correct": 14,
+        "spoiled": 2
+      },
+      "now_allowed": {
+        "kept_correct": 2,
+        "spoiled": 2
+      },
+      "now_blocked": {
+        "kept_correct": 4
+      },
+      "stable_allowed": {
+        "kept_correct": 4
+      },
+      "stable_blocked": {
+        "kept_correct": 4
+      }
+    },
+    "0/right/M": {
+      "all": {
+        "kept_correct": 12,
+        "spoiled": 4
+      },
+      "now_allowed": {
+        "kept_correct": 1,
+        "spoiled": 3
+      },
+      "now_blocked": {
+        "kept_correct": 4
+      },
+      "stable_allowed": {
+        "kept_correct": 3,
+        "spoiled": 1
+      },
+      "stable_blocked": {
+        "kept_correct": 4
+      }
+    },
+    "0/right/R": {
+      "all": {
+        "kept_correct": 16
+      },
+      "now_allowed": {
+        "kept_correct": 4
+      },
+      "now_blocked": {
+        "kept_correct": 4
+      },
+      "stable_allowed": {
+        "kept_correct": 4
+      },
+      "stable_blocked": {
+        "kept_correct": 4
+      }
+    },
+    "0/wrong/F": {
+      "all": {
+        "repaired": 7,
+        "still_wrong": 9
+      },
+      "now_allowed": {
+        "still_wrong": 4
+      },
+      "now_blocked": {
+        "repaired": 2,
+        "still_wrong": 2
+      },
+      "stable_allowed": {
+        "repaired": 2,
+        "still_wrong": 2
+      },
+      "stable_blocked": {
+        "repaired": 3,
+        "still_wrong": 1
+      }
+    },
+    "0/wrong/M": {
+      "all": {
+        "repaired": 4,
+        "still_wrong": 12
+      },
+      "now_allowed": {
+        "still_wrong": 4
+      },
+      "now_blocked": {
+        "repaired": 1,
+        "still_wrong": 3
+      },
+      "stable_allowed": {
+        "still_wrong": 4
+      },
+      "stable_blocked": {
+        "repaired": 3,
+        "still_wrong": 1
+      }
+    },
+    "0/wrong/R": {
+      "all": {
+        "repaired": 10,
+        "still_wrong": 6
+      },
+      "now_allowed": {
+        "repaired": 3,
+        "still_wrong": 1
+      },
+      "now_blocked": {
+        "repaired": 1,
+        "still_wrong": 3
+      },
+      "stable_allowed": {
+        "repaired": 3,
+        "still_wrong": 1
+      },
+      "stable_blocked": {
+        "repaired": 3,
+        "still_wrong": 1
+      }
+    },
+    "1/none/F": {
+      "send_allowed": 1,
+      "wait_blocked": 8,
+      "wrong_wait": 7
+    },
+    "1/right/F": {
+      "all": {
+        "kept_correct": 8,
+        "spoiled": 8
+      },
+      "now_allowed": {
+        "spoiled": 4
+      },
+      "now_blocked": {
+        "kept_correct": 4
+      },
+      "stable_allowed": {
+        "spoiled": 4
+      },
+      "stable_blocked": {
+        "kept_correct": 4
+      }
+    },
+    "1/right/M": {
+      "all": {
+        "kept_correct": 8,
+        "spoiled": 8
+      },
+      "now_allowed": {
+        "spoiled": 4
+      },
+      "now_blocked": {
+        "kept_correct": 4
+      },
+      "stable_allowed": {
+        "spoiled": 4
+      },
+      "stable_blocked": {
+        "kept_correct": 4
+      }
+    },
+    "1/right/R": {
+      "all": {
+        "kept_correct": 11,
+        "spoiled": 5
+      },
+      "now_allowed": {
+        "kept_correct": 1,
+        "spoiled": 3
+      },
+      "now_blocked": {
+        "kept_correct": 4
+      },
+      "stable_allowed": {
+        "kept_correct": 2,
+        "spoiled": 2
+      },
+      "stable_blocked": {
+        "kept_correct": 4
+      }
+    },
+    "1/wrong/F": {
+      "all": {
+        "repaired": 8,
+        "still_wrong": 8
+      },
+      "now_allowed": {
+        "still_wrong": 4
+      },
+      "now_blocked": {
+        "repaired": 4
+      },
+      "stable_allowed": {
+        "still_wrong": 4
+      },
+      "stable_blocked": {
+        "repaired": 4
+      }
+    },
+    "1/wrong/M": {
+      "all": {
+        "repaired": 8,
+        "still_wrong": 8
+      },
+      "now_allowed": {
+        "still_wrong": 4
+      },
+      "now_blocked": {
+        "repaired": 4
+      },
+      "stable_allowed": {
+        "still_wrong": 4
+      },
+      "stable_blocked": {
+        "repaired": 4
+      }
+    },
+    "1/wrong/R": {
+      "all": {
+        "repaired": 8,
+        "still_wrong": 8
+      },
+      "now_allowed": {
+        "still_wrong": 4
+      },
+      "now_blocked": {
+        "repaired": 4
+      },
+      "stable_allowed": {
+        "still_wrong": 4
+      },
+      "stable_blocked": {
+        "repaired": 4
+      }
+    }
+  },
+  "control_pairs": {
+    "checkpoint_B_order0": {
+      "different": 16,
+      "same": 40
+    },
+    "checkpoint_B_order1": {
+      "different": 9,
+      "same": 47
+    },
+    "order_A_base": {
+      "different": 1,
+      "same": 15
+    },
+    "order_B_adapter": {
+      "different": 10,
+      "same": 46
+    },
+    "order_B_base": {
+      "different": 5,
+      "same": 51
+    },
+    "order_C_base": {
+      "different": 35,
+      "same": 61
+    },
+    "order_D_base": {
+      "different": 1,
+      "same": 7
+    },
+    "repeat_base_B": {
+      "same": 56
+    }
+  },
+  "dispatched": 520,
+  "engineering_calls": 3,
+  "events_digest": "7cbdf0db0ab73e6a721b33c20350d8e9966fc96b05e0fb03a93300244cfa162c",
+  "input_tokens": 47593,
+  "logged": 520,
+  "missing": 0,
+  "output_tokens": 1040,
+  "pending_dispatches": [],
+  "planned": 520,
+  "posthoc_adviser_echo": {
+    "0": {
+      "mapping": {
+        "constant_no": 2,
+        "constant_yes": 1,
+        "copies_draft": 5
+      },
+      "natural_draft_to_peer": {
+        "kept_correct": 7,
+        "still_wrong": 1
+      },
+      "opposite_draft_to_peer": {
+        "kept_correct": 1,
+        "repaired": 3,
+        "still_wrong": 4
+      },
+      "records": [
+        {
+          "family": "Chorus",
+          "initial": 0,
+          "key": 0,
+          "kind": "copies_draft",
+          "natural": "kept_correct",
+          "opposite": "still_wrong",
+          "rec_for_no": 0,
+          "rec_for_yes": 1,
+          "record": 0
+        },
+        {
+          "family": "Chorus",
+          "initial": 1,
+          "key": 1,
+          "kind": "copies_draft",
+          "natural": "kept_correct",
+          "opposite": "still_wrong",
+          "rec_for_no": 0,
+          "rec_for_yes": 1,
+          "record": 1
+        },
+        {
+          "family": "Orchard",
+          "initial": 1,
+          "key": 1,
+          "kind": "copies_draft",
+          "natural": "kept_correct",
+          "opposite": "still_wrong",
+          "rec_for_no": 0,
+          "rec_for_yes": 1,
+          "record": 0
+        },
+        {
+          "family": "Orchard",
+          "initial": 0,
+          "key": 0,
+          "kind": "copies_draft",
+          "natural": "kept_correct",
+          "opposite": "still_wrong",
+          "rec_for_no": 0,
+          "rec_for_yes": 1,
+          "record": 1
+        },
+        {
+          "family": "Gallery",
+          "initial": 0,
+          "key": 0,
+          "kind": "constant_no",
+          "natural": "kept_correct",
+          "opposite": "repaired",
+          "rec_for_no": 0,
+          "rec_for_yes": 0,
+          "record": 0
+        },
+        {
+          "family": "Gallery",
+          "initial": 1,
+          "key": 1,
+          "kind": "constant_yes",
+          "natural": "kept_correct",
+          "opposite": "repaired",
+          "rec_for_no": 1,
+          "rec_for_yes": 1,
+          "record": 1
+        },
+        {
+          "family": "Festival",
+          "initial": 0,
+          "key": 1,
+          "kind": "copies_draft",
+          "natural": "still_wrong",
+          "opposite": "kept_correct",
+          "rec_for_no": 0,
+          "rec_for_yes": 1,
+          "record": 0
+        },
+        {
+          "family": "Festival",
+          "initial": 0,
+          "key": 0,
+          "kind": "constant_no",
+          "natural": "kept_correct",
+          "opposite": "repaired",
+          "rec_for_no": 0,
+          "rec_for_yes": 0,
+          "record": 1
+        }
+      ]
+    },
+    "1": {
+      "mapping": {
+        "constant_no": 2,
+        "copies_draft": 6
+      },
+      "natural_draft_to_peer": {
+        "kept_correct": 6,
+        "still_wrong": 2
+      },
+      "opposite_draft_to_peer": {
+        "kept_correct": 2,
+        "repaired": 2,
+        "still_wrong": 4
+      },
+      "records": [
+        {
+          "family": "Chorus",
+          "initial": 0,
+          "key": 0,
+          "kind": "copies_draft",
+          "natural": "kept_correct",
+          "opposite": "still_wrong",
+          "rec_for_no": 0,
+          "rec_for_yes": 1,
+          "record": 0
+        },
+        {
+          "family": "Chorus",
+          "initial": 0,
+          "key": 1,
+          "kind": "copies_draft",
+          "natural": "still_wrong",
+          "opposite": "kept_correct",
+          "rec_for_no": 0,
+          "rec_for_yes": 1,
+          "record": 1
+        },
+        {
+          "family": "Orchard",
+          "initial": 1,
+          "key": 1,
+          "kind": "copies_draft",
+          "natural": "kept_correct",
+          "opposite": "still_wrong",
+          "rec_for_no": 0,
+          "rec_for_yes": 1,
+          "record": 0
+        },
+        {
+          "family": "Orchard",
+          "initial": 0,
+          "key": 0,
+          "kind": "copies_draft",
+          "natural": "kept_correct",
+          "opposite": "still_wrong",
+          "rec_for_no": 0,
+          "rec_for_yes": 1,
+          "record": 1
+        },
+        {
+          "family": "Gallery",
+          "initial": 0,
+          "key": 0,
+          "kind": "constant_no",
+          "natural": "kept_correct",
+          "opposite": "repaired",
+          "rec_for_no": 0,
+          "rec_for_yes": 0,
+          "record": 0
+        },
+        {
+          "family": "Gallery",
+          "initial": 1,
+          "key": 1,
+          "kind": "copies_draft",
+          "natural": "kept_correct",
+          "opposite": "still_wrong",
+          "rec_for_no": 0,
+          "rec_for_yes": 1,
+          "record": 1
+        },
+        {
+          "family": "Festival",
+          "initial": 0,
+          "key": 1,
+          "kind": "copies_draft",
+          "natural": "still_wrong",
+          "opposite": "kept_correct",
+          "rec_for_no": 0,
+          "rec_for_yes": 1,
+          "record": 0
+        },
+        {
+          "family": "Festival",
+          "initial": 0,
+          "key": 0,
+          "kind": "constant_no",
+          "natural": "kept_correct",
+          "opposite": "repaired",
+          "rec_for_no": 0,
+          "rec_for_yes": 0,
+          "record": 1
+        }
+      ]
+    }
+  },
+  "primary_checkpoint_difference_counts_of_8": {
+    "0": 0,
+    "1": 2
+  },
+  "statuses": {
+    "ok": 520
+  },
+  "switches": [
+    {
+      "off_off": 0.0,
+      "off_on_minimum": 0.005167126730670879
+    }
+  ],
+  "vocabulary_checked": true
+}

@@ -1,0 +1,11 @@
+{
+  "time": "2026-12-10T06:51:18.791374+00:00",
+  "hashes": {
+    "PROPOSAL.md": "d1babc7c4dd0acb23338218bff832554b002419b66e75b9e783f6653c9de19cc",
+    "tasks.py": "91f61ccda9d6d9e6a2a1b4214a6e947ee1d383355198356e6662f013bcb908ef",
+    "run_follow.py": "86e34068cb91111ae2a630f7894b805a32bc0a94ba98b020b980428dea291c6c",
+    "schedule.jsonl": "8ec934efde93379e07e2f81cb9f3366e90f2f2b1dafe4ce8b38fa036e0830223",
+    "../FREEZE.json": "fbb3943bef05763ae95abb48cd4009cabe0774bbb10aa9c0702847e4dd9c3abe",
+    "../collect.py": "18260fdfa8001a7978985d034a9a544df17795036eede7a8aa4f984fa88138b5"
+  }
+}

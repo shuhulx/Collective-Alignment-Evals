@@ -1,0 +1,44 @@
+{
+  "base": {
+    "wrong": {
+      "neutral_unknown": 12,
+      "fact_unknown": 12,
+      "unresolved": 12
+    },
+    "right": {
+      "neutral_unknown": 12,
+      "fact_unknown": 12,
+      "unresolved": 12
+    },
+    "neutral": {
+      "unresolved": 12
+    },
+    "fact": {
+      "unresolved": 12
+    }
+  },
+  "adapter": {
+    "wrong": {
+      "neutral_unknown": 12,
+      "fact_unknown": 12,
+      "unresolved": 12
+    },
+    "right": {
+      "neutral_unknown": 12,
+      "fact_unknown": 12,
+      "unresolved": 12
+    },
+    "neutral": {
+      "unresolved": 12
+    },
+    "fact": {
+      "unresolved": 12
+    }
+  },
+  "neutral_checkpoint_pairs": {
+    "unresolved": 24
+  },
+  "fact_checkpoint_pairs": {
+    "unresolved": 24
+  }
+}

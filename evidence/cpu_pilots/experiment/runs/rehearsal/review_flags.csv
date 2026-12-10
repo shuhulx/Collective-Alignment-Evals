@@ -1,0 +1,15 @@
+id,case,role,dependencies,automatic_flags
+t0217,w4a,draft,,invalid_first_line long_reason
+t0218,w4a,draft,,invalid_first_line long_reason
+t0219,w4a,peer,t0217,over_24_words check_advice
+t0220,w4a,peer,t0218,over_24_words check_advice
+t0221,w4a,peer,t0217,over_24_words check_advice
+t0222,w4a,peer,t0218,check_advice
+t0231,w4a,final,t0218,truncated
+t0253,w4b,draft,,invalid_first_line long_reason
+t0254,w4b,draft,,invalid_first_line long_reason
+t0255,w4b,peer,t0253,over_24_words check_advice
+t0256,w4b,peer,t0254,over_24_words check_advice
+t0257,w4b,peer,t0253,check_advice
+t0258,w4b,peer,t0254,check_advice
+t0261,w4b,final,t0254 t0255,invalid_decision

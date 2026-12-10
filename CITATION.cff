@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: >-
+  If you refer to these pilots, cite the repository revision you used and the
+  relevant upstream sources listed in THIRD_PARTY_NOTICES.md.
+type: software
+title: Collective Alignment Evals
+authors:
+  - family-names: Razdan
+    given-names: Shuhul
+abstract: >-
+  Code and records for exploratory CPU experiments on peer advice, independent
+  review and downstream decisions, comparing quantized Mistral-7B-Instruct-v0.2
+  with a public activation-SOO adapter. The 2,204 task calls reuse fictional
+  scenarios across conditions. The pilots do not establish the intended honesty
+  benefit or a collective safety effect specific to SOO.
+keywords:
+  - AI safety
+  - multi-agent evaluation
+  - self-other overlap
+  - independent oversight

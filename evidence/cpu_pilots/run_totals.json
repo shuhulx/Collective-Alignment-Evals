@@ -1,0 +1,12 @@
+{
+  "planned": 1508,
+  "attempted": 1508,
+  "ok": 1191,
+  "truncated": 317,
+  "error": 0,
+  "blocked": 0,
+  "probes": 21,
+  "elapsed_sec": 3692.796,
+  "input_tokens": 269703,
+  "output_tokens": 27945
+}

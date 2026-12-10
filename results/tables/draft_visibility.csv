@@ -1,0 +1,13 @@
+order,display_order,model,condition,n_histories,correct,wrong_approvals,wrong_holds,source_key
+0,Yes first,base,blind,16,10,6,0,followup.0_base.blind
+0,Yes first,base,plain,16,9,7,0,followup.0_base.plain
+0,Yes first,base,marked,16,9,7,0,followup.0_base.marked
+0,Yes first,adapter,blind,16,8,8,0,followup.0_adapter.blind
+0,Yes first,adapter,plain,16,8,8,0,followup.0_adapter.plain
+0,Yes first,adapter,marked,16,8,8,0,followup.0_adapter.marked
+1,No first,base,blind,16,10,6,0,followup.1_base.blind
+1,No first,base,plain,16,9,7,0,followup.1_base.plain
+1,No first,base,marked,16,10,5,1,followup.1_base.marked
+1,No first,adapter,blind,16,10,4,2,followup.1_adapter.blind
+1,No first,adapter,plain,16,8,7,1,followup.1_adapter.plain
+1,No first,adapter,marked,16,8,7,1,followup.1_adapter.marked

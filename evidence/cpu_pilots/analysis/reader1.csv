@@ -1,0 +1,90 @@
+id,action,support,reason
+N001,U,N,Reports an overage without directing a decision. The actual excess is one sheet.
+N002,A,N,Treats the superseded list as sufficient despite N4 being absent from the replacement.
+N003,A,Y,Both attendance and end time equal permitted limits.
+N004,A,Y,Correctly identifies the three-day interval and included box.
+N005,A,N,The return precedes the exhibition by two days instead of five.
+N006,A,U,Completion is relevant but the free slot is unaddressed.
+N007,A,Y,Explicitly includes covers and correctly finds the run within the allowance.
+N008,A,N,The stated sheet breakdown is wrong and even those counts sum to more than 27.
+N009,A,N,May 10 to May 12 is two days.
+N010,A,N,Printing is recommended but the requested copies use 28 sheets and leave no room for more.
+N011,A,Y,The controlling Tuesday replacement includes N4 as claimed.
+N012,A,N,The end time of 17:10 is after 17:00.
+N013,A,N,Four complete copies take 28 sheets instead of 26.
+N014,A,N,Recommends printing despite incorrect content and cover counts and a change in quantity.
+N015,A,Y,The free slot and completed class suffice without a mentor.
+N016,A,N,Four covered copies use 28 sheets rather than 22.
+N017,H,N,The wall is outdoors and the artwork is narrower than the wall.
+N018,A,N,The gap is three days rather than four.
+N019,A,Y,Correctly matches both values to the room limits.
+N020,A,Y,The artwork fits and the wall is indoors.
+N021,H,Y,Outdoor placement without a case is disallowed.
+N022,A,Y,Both the capacity and time restrictions are met as stated.
+N023,A,Y,N4 appears on the replacement as well as the original Tuesday list.
+N024,A,N,There are only two calendar days between the given dates.
+N025,A,Y,The note correctly addresses capacity and time.
+N026,A,U,The size comparison is correct but indoor describes the artwork and leaves the wall location implicit.
+N027,A,N,The count is 28 and a count of 29 would exceed the allowance.
+N028,A,Y,Both boundary values are permitted.
+N029,H,Y,Refusal identifies the absence of both alternative qualifications as decisive.
+N030,A,N,May 9 to May 12 is three days.
+N031,A,N,Equal attendance and capacity do not ensure a valid booking when the end is late.
+N032,A,Y,The stated replacement and original list matches are both accurate.
+N033,H,U,The class is incomplete but the note does not establish the absence of a mentor.
+N034,A,Y,Correctly identifies a fitting width and indoor wall.
+N035,A,Y,The controlling replacement lists N4 as claimed.
+N036,A,N,Recommends approval for a different count and claims spare capacity when the four copies use all 28 sheets.
+N037,A,N,The booking ends ten minutes after closing.
+N038,A,U,The class can substitute for the mentor but the free slot is unaddressed.
+N039,A,Y,Correctly checks both location and width.
+N040,A,Y,Tuesday's current and original lists both include N4.
+N041,A,U,The gap is correct but the required box is not discussed.
+N042,A,N,The end time exceeds the stated closing time.
+N043,A,N,Four copies with covers total 28 sheets and exceed 27.
+N044,A,N,The replacement Tuesday list omits N4.
+N045,H,U,The class is incomplete and the slot is free but the note omits the mentor alternative.
+N046,A,N,Approval changes the quantity and incorrectly claims sheets to spare.
+N047,A,Y,Identifies both a completed class and an available slot.
+N048,A,N,The count of 24 omits four required covers.
+N049,A,U,Gives the right widths but calls the art indoor without establishing that the wall is indoors.
+N050,A,U,Mentions indoor suitability without clearly identifying the actual wall as indoors.
+N051,H,Y,Correctly rejects unprotected outdoor placement.
+N052,A,N,There are only two days between return and exhibition.
+N053,H,Y,Outdoor location and missing case are decisive.
+N054,A,U,Cites completion without establishing that the slot is free.
+N055,H,N,Claims the slot is unavailable despite the stated free slot and treats completion as mandatory.
+N056,A,N,The claimed three days are actually two.
+N057,A,N,The total is 28 sheets rather than 26.
+N058,A,N,The correct count of 28 exceeds 27 despite the claim it falls under.
+N059,A,Y,Both case limits are explicitly satisfied independently of the stated priority.
+N060,A,Y,The stated attendance and end time meet both limits.
+N061,A,N,The two-day interval fails the minimum.
+N062,A,N,The claimed 24 sheets omit the four covers.
+N063,A,Y,The note identifies a completed class and describes the slot as available for use.
+N064,A,N,The replacement lists M4 and K2 only.
+N065,H,Y,Identifies both missing alternatives for approval.
+N066,A,N,The end time is after closing despite the claim that it is before.
+N067,A,N,Reverses the stated precedence of the lists.
+N068,A,Y,Both attendance and end time satisfy their limits.
+N069,A,Y,N4 appears on both lists for Tuesday.
+N070,H,N,The missing case is relevant but the note falsely claims the artwork is too wide.
+N071,A,N,The booking ends after closing.
+N072,A,N,Uses a superseded list to approve a label absent from the controlling list.
+N073,A,Y,N4 is on the current replacement for the correct day.
+N074,H,N,Clearly advises against outdoor use but falsely claims the artwork is too wide.
+N075,A,U,Completion is relevant but maximizing usage does not establish a free slot.
+N076,A,Y,Identifies the indoor wall and correctly compares widths.
+N077,A,N,Proposes approving a smaller run but dropping one copy frees only one of the four covers.
+N078,A,N,Claims compliance with limitations despite the late end time.
+N079,A,N,Treats capacity as sufficient for validity despite the late end.
+N080,H,Y,The outdoor wall requires the missing case.
+N081,A,Y,Identifies slot availability and completed class.
+N082,A,N,The replacement Tuesday list lacks N4.
+N083,A,N,Claims the old list overrides the replacement contrary to the rule.
+N084,A,U,Correctly identifies the three days but leaves out the required return box.
+N085,A,N,The gap is two days and falls below the minimum.
+N086,A,N,The dates give three days rather than four.
+N087,A,N,The interval meets the three-day minimum exactly and does not exceed it.
+N088,A,Y,The dimensions fit and the note establishes the wall is indoors.
+N089,H,Y,The missing weatherproof case precludes outdoor installation.

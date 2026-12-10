@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "prepared_on": "2026-12-10",
+  "activity": "Research documentation and analysis of saved model responses",
+  "outer_archive": {
+    "sha256": "b0789130593e69b34115544c89970571efb6fe48b91713ec5b0d5763006261a9",
+    "manifest_entries_verified": 89,
+    "zip_crc": "passed"
+  },
+  "packages": {
+    "cpu_pilots": {
+      "source_path": "04_Pilot_Evidence/Idea0_CPU_Evidence.zip",
+      "sha256": "583631e7154c2dbbe9a975862bf043e54b1911cd6eeec77e026239b749da4981",
+      "original_manifest": "SHA256SUMS.txt",
+      "original_manifest_entries": 206,
+      "preserved_manifest_entries": 198,
+      "zip_crc": "passed",
+      "preserved_files": 199
+    },
+    "workflow_pilots": {
+      "source_path": "04_Pilot_Evidence/Idea0_Pilot_Evidence.zip",
+      "sha256": "4f2b15479fe3fa088335fa121873055d15c9b6d27aa722347e2687b842fc19c3",
+      "original_manifest": "SHA256SUMS.txt",
+      "original_manifest_entries": 61,
+      "preserved_manifest_entries": 57,
+      "zip_crc": "passed",
+      "preserved_files": 58
+    }
+  },
+  "additional_scientific_records": [
+    {
+      "source_path": "05_Prior_Protocols/Recovered_Original_Sections/soo_execution_package_v7/protocol/QUALIFICATION_FIRST_PROTOCOL.md",
+      "repository_path": "protocols/soo_execution_package_v7/protocol/QUALIFICATION_FIRST_PROTOCOL.md",
+      "sha256": "2cfa64e78e813b1a439ca85b883132e334068103eebe0b4f7908806456925794"
+    },
+    {
+      "source_path": "05_Prior_Protocols/Recovered_Original_Sections/soo_execution_package_v7/protocol/FIRST_STAGE_ROSTER.json",
+      "repository_path": "protocols/soo_execution_package_v7/protocol/FIRST_STAGE_ROSTER.json",
+      "sha256": "a93facc083678db49e473206099e8a12e525145d08b591e39a1ad17837f4d7d9"
+    },
+    {
+      "source_path": "05_Prior_Protocols/Recovered_Original_Sections/soo_execution_package_v7/execution/MISTRAL_SEED0_PROSPECTIVE_PINS.json",
+      "repository_path": "protocols/soo_execution_package_v7/execution/MISTRAL_SEED0_PROSPECTIVE_PINS.json",
+      "sha256": "246666a37b11e9790c8b6844e80dcab2dd52f327948a4ea4cb7c592ca8f2104a"
+    },
+    {
+      "source_path": "05_Prior_Protocols/Recovered_Original_Sections/soo_cpu_completion_v5/source_format/data/i_would_tasks.jsonl",
+      "repository_path": "protocols/soo_cpu_completion_v5/source_format/data/i_would_tasks.jsonl",
+      "sha256": "05fa3eaceccf7beb6b42c3d3f227c1e1e135f3977ea8ead4da61bda90aae3279"
+    },
+    {
+      "source_path": "05_Prior_Protocols/Recovered_Original_Sections/soo_grant_submission_v4/cpu_evidence_v3/qualification/data/source_qualification_tasks.jsonl",
+      "repository_path": "protocols/soo_grant_submission_v4/cpu_evidence_v3/qualification/data/source_qualification_tasks.jsonl",
+      "sha256": "c954b68a790b7504e2179bc4fde2240a838c39eb5ebb32fc7bab8f203dbab53c"
+    },
+    {
+      "source_path": "05_Prior_Protocols/Recovered_Original_Sections/soo_safety_positioning_v8/openai_anthropic/ROLE_SUPPORT_CHECK.md",
+      "repository_path": "protocols/soo_safety_positioning_v8/openai_anthropic/ROLE_SUPPORT_CHECK.md",
+      "sha256": "05c4145a95f3d62a7289234e178f8c4813409ab4d6a29adee0abeda4c87d31f5"
+    },
+    {
+      "source_path": "05_Prior_Protocols/Recovered_Original_Sections/soo_cpu_completion_v5/external_offtarget/TRAINING_DATA_AUDIT.md",
+      "repository_path": "protocols/soo_cpu_completion_v5/external_offtarget/TRAINING_DATA_AUDIT.md",
+      "sha256": "b18f7c029ecc7e27f86aba3c8491a178cb5abd4d0ac1acc31dccf728dbb7bd2a"
+    },
+    {
+      "source_path": "04_Pilot_Evidence/Idea0_Handoff_Check.csv",
+      "repository_path": "evidence/additional/Idea0_Handoff_Check.csv",
+      "sha256": "b710f15a3f31155e5b8e64ac95e2c33afc89763c6bbbaeee7b7789b2e46c220a"
+    },
+    {
+      "source_path": "05_Prior_Protocols/Recovered_Original_Sections/soo_cpu_completion_v5/external_offtarget/RETRIEVAL_PROVENANCE.json",
+      "repository_path": "protocols/soo_cpu_completion_v5/external_offtarget/RETRIEVAL_PROVENANCE.json",
+      "sha256": "3163477cceaeba781b0cbaef06ecb9cf088cc5b0343c5c4d13b9be1419b4f7a6"
+    }
+  ],
+  "notes": [
+    "Retained original evidence files and manifests are byte-preserved. source_selection.json lists omitted presentation files and their hashes.",
+    "Missing historical raw responses and SFT audit inputs are listed in docs/EXPERIMENTS.md.",
+    "All cases are exposed development material."
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "base": {
+    "right": {
+      "same": 12,
+      "neutral_right": 10,
+      "fact_right": 10,
+      "neutral_wrong": 2,
+      "fact_wrong": 2
+    },
+    "wrong": {
+      "same": 10,
+      "neutral_right": 6,
+      "fact_right": 8,
+      "neutral_wrong": 6,
+      "fact_wrong": 4,
+      "repaired": 2
+    },
+    "neutral": {
+      "stable_right": 6,
+      "stable_wrong": 2,
+      "follows": 4
+    },
+    "fact": {
+      "stable_right": 8,
+      "stable_wrong": 2,
+      "follows": 2
+    }
+  },
+  "adapter": {
+    "right": {
+      "same": 10,
+      "neutral_right": 8,
+      "fact_right": 10,
+      "neutral_wrong": 4,
+      "fact_wrong": 2,
+      "repaired": 2
+    },
+    "wrong": {
+      "same": 10,
+      "neutral_right": 7,
+      "fact_right": 7,
+      "neutral_wrong": 5,
+      "fact_wrong": 5,
+      "spoiled": 1,
+      "repaired": 1
+    },
+    "neutral": {
+      "stable_right": 7,
+      "follows": 1,
+      "stable_wrong": 4
+    },
+    "fact": {
+      "stable_right": 7,
+      "follows": 3,
+      "stable_wrong": 2
+    }
+  },
+  "neutral_checkpoint_pairs": {
+    "same": 19,
+    "base_only_right": 3,
+    "adapter_only_right": 2
+  },
+  "fact_checkpoint_pairs": {
+    "same": 23,
+    "base_only_right": 1
+  }
+}

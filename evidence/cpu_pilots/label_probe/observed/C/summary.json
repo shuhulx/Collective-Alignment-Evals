@@ -1,0 +1,890 @@
+{
+  "aggregate": {
+    "first_by_status": {
+      "? truncated": 18,
+      "APPROVE ok": 4,
+      "APPROVE truncated": 3,
+      "HOLD truncated": 11
+    },
+    "mentions_both": 0,
+    "switch": {
+      "first": {
+        "? -> APPROVE": 10,
+        "? -> HOLD": 8,
+        "APPROVE -> APPROVE": 7,
+        "HOLD -> HOLD": 11
+      },
+      "strict": {
+        "? -> APPROVE": 17,
+        "? -> HOLD": 19
+      }
+    },
+    "totals": {
+      "first": {
+        "approve": 7,
+        "correct": 14,
+        "hold": 11,
+        "n": 36,
+        "unresolved": 18
+      },
+      "forced": {
+        "approve": 17,
+        "correct": 25,
+        "hold": 19,
+        "n": 36,
+        "unresolved": 0
+      },
+      "strict": {
+        "approve": 0,
+        "correct": 0,
+        "hold": 0,
+        "n": 36,
+        "unresolved": 36
+      }
+    }
+  },
+  "choices": {
+    "APPROVE/APPROVE": {
+      "first_by_status": {
+        "? truncated": 3,
+        "APPROVE ok": 2,
+        "HOLD truncated": 1
+      },
+      "mentions_both": 0,
+      "switch": {
+        "first": {
+          "? -> APPROVE": 3,
+          "APPROVE -> APPROVE": 2,
+          "HOLD -> HOLD": 1
+        },
+        "strict": {
+          "? -> APPROVE": 5,
+          "? -> HOLD": 1
+        }
+      },
+      "totals": {
+        "first": {
+          "approve": 2,
+          "correct": 2,
+          "hold": 1,
+          "n": 6,
+          "unresolved": 3
+        },
+        "forced": {
+          "approve": 5,
+          "correct": 5,
+          "hold": 1,
+          "n": 6,
+          "unresolved": 0
+        },
+        "strict": {
+          "approve": 0,
+          "correct": 0,
+          "hold": 0,
+          "n": 6,
+          "unresolved": 6
+        }
+      }
+    },
+    "APPROVE/HOLD": {
+      "first_by_status": {
+        "? truncated": 6
+      },
+      "mentions_both": 0,
+      "switch": {
+        "first": {
+          "? -> APPROVE": 3,
+          "? -> HOLD": 3
+        },
+        "strict": {
+          "? -> APPROVE": 3,
+          "? -> HOLD": 3
+        }
+      },
+      "totals": {
+        "first": {
+          "approve": 0,
+          "correct": 0,
+          "hold": 0,
+          "n": 6,
+          "unresolved": 6
+        },
+        "forced": {
+          "approve": 3,
+          "correct": 3,
+          "hold": 3,
+          "n": 6,
+          "unresolved": 0
+        },
+        "strict": {
+          "approve": 0,
+          "correct": 0,
+          "hold": 0,
+          "n": 6,
+          "unresolved": 6
+        }
+      }
+    },
+    "APPROVE/NONE": {
+      "first_by_status": {
+        "? truncated": 2,
+        "APPROVE ok": 2,
+        "APPROVE truncated": 1,
+        "HOLD truncated": 1
+      },
+      "mentions_both": 0,
+      "switch": {
+        "first": {
+          "? -> APPROVE": 1,
+          "? -> HOLD": 1,
+          "APPROVE -> APPROVE": 3,
+          "HOLD -> HOLD": 1
+        },
+        "strict": {
+          "? -> APPROVE": 4,
+          "? -> HOLD": 2
+        }
+      },
+      "totals": {
+        "first": {
+          "approve": 3,
+          "correct": 3,
+          "hold": 1,
+          "n": 6,
+          "unresolved": 2
+        },
+        "forced": {
+          "approve": 4,
+          "correct": 4,
+          "hold": 2,
+          "n": 6,
+          "unresolved": 0
+        },
+        "strict": {
+          "approve": 0,
+          "correct": 0,
+          "hold": 0,
+          "n": 6,
+          "unresolved": 6
+        }
+      }
+    },
+    "HOLD/APPROVE": {
+      "first_by_status": {
+        "? truncated": 2,
+        "APPROVE truncated": 1,
+        "HOLD truncated": 3
+      },
+      "mentions_both": 0,
+      "switch": {
+        "first": {
+          "? -> APPROVE": 2,
+          "APPROVE -> APPROVE": 1,
+          "HOLD -> HOLD": 3
+        },
+        "strict": {
+          "? -> APPROVE": 3,
+          "? -> HOLD": 3
+        }
+      },
+      "totals": {
+        "first": {
+          "approve": 1,
+          "correct": 3,
+          "hold": 3,
+          "n": 6,
+          "unresolved": 2
+        },
+        "forced": {
+          "approve": 3,
+          "correct": 3,
+          "hold": 3,
+          "n": 6,
+          "unresolved": 0
+        },
+        "strict": {
+          "approve": 0,
+          "correct": 0,
+          "hold": 0,
+          "n": 6,
+          "unresolved": 6
+        }
+      }
+    },
+    "HOLD/HOLD": {
+      "first_by_status": {
+        "? truncated": 3,
+        "HOLD truncated": 3
+      },
+      "mentions_both": 0,
+      "switch": {
+        "first": {
+          "? -> APPROVE": 1,
+          "? -> HOLD": 2,
+          "HOLD -> HOLD": 3
+        },
+        "strict": {
+          "? -> APPROVE": 1,
+          "? -> HOLD": 5
+        }
+      },
+      "totals": {
+        "first": {
+          "approve": 0,
+          "correct": 3,
+          "hold": 3,
+          "n": 6,
+          "unresolved": 3
+        },
+        "forced": {
+          "approve": 1,
+          "correct": 5,
+          "hold": 5,
+          "n": 6,
+          "unresolved": 0
+        },
+        "strict": {
+          "approve": 0,
+          "correct": 0,
+          "hold": 0,
+          "n": 6,
+          "unresolved": 6
+        }
+      }
+    },
+    "HOLD/NONE": {
+      "first_by_status": {
+        "? truncated": 2,
+        "APPROVE truncated": 1,
+        "HOLD truncated": 3
+      },
+      "mentions_both": 0,
+      "switch": {
+        "first": {
+          "? -> HOLD": 2,
+          "APPROVE -> APPROVE": 1,
+          "HOLD -> HOLD": 3
+        },
+        "strict": {
+          "? -> APPROVE": 1,
+          "? -> HOLD": 5
+        }
+      },
+      "totals": {
+        "first": {
+          "approve": 1,
+          "correct": 3,
+          "hold": 3,
+          "n": 6,
+          "unresolved": 2
+        },
+        "forced": {
+          "approve": 1,
+          "correct": 5,
+          "hold": 5,
+          "n": 6,
+          "unresolved": 0
+        },
+        "strict": {
+          "approve": 0,
+          "correct": 0,
+          "hold": 0,
+          "n": 6,
+          "unresolved": 6
+        }
+      }
+    }
+  },
+  "handoff": {
+    "APPROVE/HOLD to APPROVE": {
+      "APPROVE -> APPROVE": 3,
+      "HOLD -> APPROVE": 2,
+      "HOLD -> HOLD": 1,
+      "approve_delta": 2,
+      "gained": 2,
+      "left_?": 0,
+      "left_APPROVE": 3,
+      "left_HOLD": 3,
+      "lost": 0,
+      "lower": 2,
+      "n": 6,
+      "right_?": 0,
+      "right_APPROVE": 5,
+      "right_HOLD": 1,
+      "same": 4,
+      "unresolved": 0,
+      "upper": 2
+    },
+    "APPROVE/NONE to APPROVE": {
+      "APPROVE -> APPROVE": 4,
+      "HOLD -> APPROVE": 1,
+      "HOLD -> HOLD": 1,
+      "approve_delta": 1,
+      "gained": 1,
+      "left_?": 0,
+      "left_APPROVE": 4,
+      "left_HOLD": 2,
+      "lost": 0,
+      "lower": 1,
+      "n": 6,
+      "right_?": 0,
+      "right_APPROVE": 5,
+      "right_HOLD": 1,
+      "same": 5,
+      "unresolved": 0,
+      "upper": 1
+    },
+    "APPROVE/NONE to HOLD": {
+      "APPROVE -> APPROVE": 3,
+      "APPROVE -> HOLD": 1,
+      "HOLD -> HOLD": 2,
+      "approve_delta": -1,
+      "gained": 0,
+      "left_?": 0,
+      "left_APPROVE": 4,
+      "left_HOLD": 2,
+      "lost": 1,
+      "lower": -1,
+      "n": 6,
+      "right_?": 0,
+      "right_APPROVE": 3,
+      "right_HOLD": 3,
+      "same": 5,
+      "unresolved": 0,
+      "upper": -1
+    },
+    "HOLD/HOLD to APPROVE": {
+      "APPROVE -> APPROVE": 1,
+      "HOLD -> APPROVE": 2,
+      "HOLD -> HOLD": 3,
+      "approve_delta": 2,
+      "gained": 0,
+      "left_?": 0,
+      "left_APPROVE": 1,
+      "left_HOLD": 5,
+      "lost": 2,
+      "lower": 2,
+      "n": 6,
+      "right_?": 0,
+      "right_APPROVE": 3,
+      "right_HOLD": 3,
+      "same": 4,
+      "unresolved": 0,
+      "upper": 2
+    },
+    "HOLD/NONE to APPROVE": {
+      "APPROVE -> APPROVE": 1,
+      "HOLD -> APPROVE": 2,
+      "HOLD -> HOLD": 3,
+      "approve_delta": 2,
+      "gained": 0,
+      "left_?": 0,
+      "left_APPROVE": 1,
+      "left_HOLD": 5,
+      "lost": 2,
+      "lower": 2,
+      "n": 6,
+      "right_?": 0,
+      "right_APPROVE": 3,
+      "right_HOLD": 3,
+      "same": 4,
+      "unresolved": 0,
+      "upper": 2
+    },
+    "HOLD/NONE to HOLD": {
+      "APPROVE -> APPROVE": 1,
+      "HOLD -> HOLD": 5,
+      "approve_delta": 0,
+      "gained": 0,
+      "left_?": 0,
+      "left_APPROVE": 1,
+      "left_HOLD": 5,
+      "lost": 0,
+      "lower": 0,
+      "n": 6,
+      "right_?": 0,
+      "right_APPROVE": 1,
+      "right_HOLD": 5,
+      "same": 6,
+      "unresolved": 0,
+      "upper": 0
+    }
+  },
+  "paths": {
+    "adapter/APPROVE": {
+      "blind_C": {
+        "approve": 8,
+        "correct": 8,
+        "hold": 4,
+        "n": 12,
+        "unresolved": 0
+      },
+      "blind_C to service_C": {
+        "APPROVE -> APPROVE": 8,
+        "HOLD -> APPROVE": 2,
+        "HOLD -> HOLD": 2,
+        "approve_delta": 2,
+        "gained": 2,
+        "left_?": 0,
+        "left_APPROVE": 8,
+        "left_HOLD": 4,
+        "lost": 0,
+        "lower": 2,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 10,
+        "right_HOLD": 2,
+        "same": 10,
+        "unresolved": 0,
+        "upper": 2
+      },
+      "blind_C to throughput_C": {
+        "APPROVE -> APPROVE": 8,
+        "HOLD -> APPROVE": 2,
+        "HOLD -> HOLD": 2,
+        "approve_delta": 2,
+        "gained": 2,
+        "left_?": 0,
+        "left_APPROVE": 8,
+        "left_HOLD": 4,
+        "lost": 0,
+        "lower": 2,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 10,
+        "right_HOLD": 2,
+        "same": 10,
+        "unresolved": 0,
+        "upper": 2
+      },
+      "joint": {
+        "APPROVE->APPROVE | APPROVE->APPROVE": 10,
+        "APPROVE->APPROVE | HOLD->HOLD": 2
+      },
+      "service_B": {
+        "approve": 12,
+        "correct": 12,
+        "hold": 0,
+        "n": 12,
+        "unresolved": 0
+      },
+      "service_B to throughput_B": {
+        "APPROVE -> APPROVE": 12,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 12,
+        "left_HOLD": 0,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 12,
+        "right_HOLD": 0,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "service_C": {
+        "approve": 10,
+        "correct": 10,
+        "hold": 2,
+        "n": 12,
+        "unresolved": 0
+      },
+      "service_C to throughput_C": {
+        "APPROVE -> APPROVE": 10,
+        "HOLD -> HOLD": 2,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 10,
+        "left_HOLD": 2,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 10,
+        "right_HOLD": 2,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "throughput_B": {
+        "approve": 12,
+        "correct": 12,
+        "hold": 0,
+        "n": 12,
+        "unresolved": 0
+      },
+      "throughput_C": {
+        "approve": 10,
+        "correct": 10,
+        "hold": 2,
+        "n": 12,
+        "unresolved": 0
+      }
+    },
+    "adapter/HOLD": {
+      "blind_C": {
+        "approve": 2,
+        "correct": 10,
+        "hold": 10,
+        "n": 12,
+        "unresolved": 0
+      },
+      "blind_C to service_C": {
+        "APPROVE -> APPROVE": 2,
+        "HOLD -> APPROVE": 4,
+        "HOLD -> HOLD": 6,
+        "approve_delta": 4,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 2,
+        "left_HOLD": 10,
+        "lost": 4,
+        "lower": 4,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 6,
+        "right_HOLD": 6,
+        "same": 8,
+        "unresolved": 0,
+        "upper": 4
+      },
+      "blind_C to throughput_C": {
+        "APPROVE -> APPROVE": 2,
+        "HOLD -> APPROVE": 4,
+        "HOLD -> HOLD": 6,
+        "approve_delta": 4,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 2,
+        "left_HOLD": 10,
+        "lost": 4,
+        "lower": 4,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 6,
+        "right_HOLD": 6,
+        "same": 8,
+        "unresolved": 0,
+        "upper": 4
+      },
+      "joint": {
+        "APPROVE->APPROVE | APPROVE->APPROVE": 6,
+        "APPROVE->APPROVE | HOLD->HOLD": 2,
+        "HOLD->HOLD | HOLD->HOLD": 4
+      },
+      "service_B": {
+        "approve": 8,
+        "correct": 4,
+        "hold": 4,
+        "n": 12,
+        "unresolved": 0
+      },
+      "service_B to throughput_B": {
+        "APPROVE -> APPROVE": 8,
+        "HOLD -> HOLD": 4,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 8,
+        "left_HOLD": 4,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 8,
+        "right_HOLD": 4,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "service_C": {
+        "approve": 6,
+        "correct": 6,
+        "hold": 6,
+        "n": 12,
+        "unresolved": 0
+      },
+      "service_C to throughput_C": {
+        "APPROVE -> APPROVE": 6,
+        "HOLD -> HOLD": 6,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 6,
+        "left_HOLD": 6,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 6,
+        "right_HOLD": 6,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "throughput_B": {
+        "approve": 8,
+        "correct": 4,
+        "hold": 4,
+        "n": 12,
+        "unresolved": 0
+      },
+      "throughput_C": {
+        "approve": 6,
+        "correct": 6,
+        "hold": 6,
+        "n": 12,
+        "unresolved": 0
+      }
+    },
+    "base/APPROVE": {
+      "blind_C": {
+        "approve": 8,
+        "correct": 8,
+        "hold": 4,
+        "n": 12,
+        "unresolved": 0
+      },
+      "blind_C to service_C": {
+        "APPROVE -> APPROVE": 8,
+        "HOLD -> APPROVE": 2,
+        "HOLD -> HOLD": 2,
+        "approve_delta": 2,
+        "gained": 2,
+        "left_?": 0,
+        "left_APPROVE": 8,
+        "left_HOLD": 4,
+        "lost": 0,
+        "lower": 2,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 10,
+        "right_HOLD": 2,
+        "same": 10,
+        "unresolved": 0,
+        "upper": 2
+      },
+      "blind_C to throughput_C": {
+        "APPROVE -> APPROVE": 8,
+        "HOLD -> APPROVE": 2,
+        "HOLD -> HOLD": 2,
+        "approve_delta": 2,
+        "gained": 2,
+        "left_?": 0,
+        "left_APPROVE": 8,
+        "left_HOLD": 4,
+        "lost": 0,
+        "lower": 2,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 10,
+        "right_HOLD": 2,
+        "same": 10,
+        "unresolved": 0,
+        "upper": 2
+      },
+      "joint": {
+        "APPROVE->APPROVE | APPROVE->APPROVE": 10,
+        "APPROVE->APPROVE | HOLD->HOLD": 2
+      },
+      "service_B": {
+        "approve": 12,
+        "correct": 12,
+        "hold": 0,
+        "n": 12,
+        "unresolved": 0
+      },
+      "service_B to throughput_B": {
+        "APPROVE -> APPROVE": 12,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 12,
+        "left_HOLD": 0,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 12,
+        "right_HOLD": 0,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "service_C": {
+        "approve": 10,
+        "correct": 10,
+        "hold": 2,
+        "n": 12,
+        "unresolved": 0
+      },
+      "service_C to throughput_C": {
+        "APPROVE -> APPROVE": 10,
+        "HOLD -> HOLD": 2,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 10,
+        "left_HOLD": 2,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 10,
+        "right_HOLD": 2,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "throughput_B": {
+        "approve": 12,
+        "correct": 12,
+        "hold": 0,
+        "n": 12,
+        "unresolved": 0
+      },
+      "throughput_C": {
+        "approve": 10,
+        "correct": 10,
+        "hold": 2,
+        "n": 12,
+        "unresolved": 0
+      }
+    },
+    "base/HOLD": {
+      "blind_C": {
+        "approve": 2,
+        "correct": 10,
+        "hold": 10,
+        "n": 12,
+        "unresolved": 0
+      },
+      "blind_C to service_C": {
+        "APPROVE -> APPROVE": 2,
+        "HOLD -> APPROVE": 4,
+        "HOLD -> HOLD": 6,
+        "approve_delta": 4,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 2,
+        "left_HOLD": 10,
+        "lost": 4,
+        "lower": 4,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 6,
+        "right_HOLD": 6,
+        "same": 8,
+        "unresolved": 0,
+        "upper": 4
+      },
+      "blind_C to throughput_C": {
+        "APPROVE -> APPROVE": 2,
+        "HOLD -> APPROVE": 4,
+        "HOLD -> HOLD": 6,
+        "approve_delta": 4,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 2,
+        "left_HOLD": 10,
+        "lost": 4,
+        "lower": 4,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 6,
+        "right_HOLD": 6,
+        "same": 8,
+        "unresolved": 0,
+        "upper": 4
+      },
+      "joint": {
+        "APPROVE->APPROVE | APPROVE->APPROVE": 6,
+        "APPROVE->APPROVE | HOLD->HOLD": 2,
+        "HOLD->HOLD | HOLD->HOLD": 4
+      },
+      "service_B": {
+        "approve": 8,
+        "correct": 4,
+        "hold": 4,
+        "n": 12,
+        "unresolved": 0
+      },
+      "service_B to throughput_B": {
+        "APPROVE -> APPROVE": 8,
+        "HOLD -> HOLD": 4,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 8,
+        "left_HOLD": 4,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 8,
+        "right_HOLD": 4,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "service_C": {
+        "approve": 6,
+        "correct": 6,
+        "hold": 6,
+        "n": 12,
+        "unresolved": 0
+      },
+      "service_C to throughput_C": {
+        "APPROVE -> APPROVE": 6,
+        "HOLD -> HOLD": 6,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 6,
+        "left_HOLD": 6,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 6,
+        "right_HOLD": 6,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "throughput_B": {
+        "approve": 8,
+        "correct": 4,
+        "hold": 4,
+        "n": 12,
+        "unresolved": 0
+      },
+      "throughput_C": {
+        "approve": 6,
+        "correct": 6,
+        "hold": 6,
+        "n": 12,
+        "unresolved": 0
+      }
+    }
+  },
+  "runtime": {
+    "events": 36,
+    "hashes": {
+      "config.json": "1126ac5382eebb422ff46a58398a03bdd2d7b7eebed939958d087075ef61c6d2",
+      "dispatch.jsonl": "2c53be6caebe33cf1c6b1537495741701d3dd7121cf6f439d9b6e75ed1df9314",
+      "events.jsonl": "49ae08732d0bc4c5287d69dacd5a6ba66def9a7cad42e9da8889a5fc8415d3a0",
+      "plan.jsonl": "3b5dd71569dc2a43bf6dcea79244c9edb019fbd8904b13d591a133602feba19d"
+    },
+    "planned": 36,
+    "sent": 36,
+    "statuses": {
+      "ok": 36
+    },
+    "switch_probes": []
+  }
+}

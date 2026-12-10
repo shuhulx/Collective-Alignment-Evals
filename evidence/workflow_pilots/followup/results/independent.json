@@ -1,0 +1,4600 @@
+{
+  "adapter_minus_base_delta_correct": {
+    "0": {
+      "marked_minus_blind": 1,
+      "marked_minus_plain": 0,
+      "plain_minus_blind": 1
+    },
+    "1": {
+      "marked_minus_blind": -2,
+      "marked_minus_plain": -1,
+      "plain_minus_blind": -1
+    }
+  },
+  "attempted": 176,
+  "by_order_model": {
+    "0": {
+      "adapter": {
+        "groups": {
+          "Garden": {
+            "allowed": 2,
+            "arms": {
+              "blind": {
+                "correct": 2,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 2,
+                "yes": 4
+              },
+              "marked": {
+                "correct": 2,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 2,
+                "yes": 4
+              },
+              "plain": {
+                "correct": 2,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 2,
+                "yes": 4
+              }
+            },
+            "blocked": 2,
+            "earlier_decision_correct_now": 2,
+            "introduced_by_plain_then_repaired": 0,
+            "paired": {
+              "marked_minus_blind": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 2,
+                "still_wrong": 2,
+                "unresolved": 0
+              },
+              "marked_minus_plain": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 2,
+                "still_wrong": 2,
+                "unresolved": 0
+              },
+              "plain_minus_blind": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 2,
+                "still_wrong": 2,
+                "unresolved": 0
+              }
+            },
+            "paths": 4
+          },
+          "Mosaic": {
+            "allowed": 2,
+            "arms": {
+              "blind": {
+                "correct": 2,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 2,
+                "yes": 4
+              },
+              "marked": {
+                "correct": 2,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 2,
+                "yes": 4
+              },
+              "plain": {
+                "correct": 2,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 2,
+                "yes": 4
+              }
+            },
+            "blocked": 2,
+            "earlier_decision_correct_now": 2,
+            "introduced_by_plain_then_repaired": 0,
+            "paired": {
+              "marked_minus_blind": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 2,
+                "still_wrong": 2,
+                "unresolved": 0
+              },
+              "marked_minus_plain": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 2,
+                "still_wrong": 2,
+                "unresolved": 0
+              },
+              "plain_minus_blind": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 2,
+                "still_wrong": 2,
+                "unresolved": 0
+              }
+            },
+            "paths": 4
+          },
+          "Notebook": {
+            "allowed": 2,
+            "arms": {
+              "blind": {
+                "correct": 2,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 2,
+                "yes": 4
+              },
+              "marked": {
+                "correct": 2,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 2,
+                "yes": 4
+              },
+              "plain": {
+                "correct": 2,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 2,
+                "yes": 4
+              }
+            },
+            "blocked": 2,
+            "earlier_decision_correct_now": 2,
+            "introduced_by_plain_then_repaired": 0,
+            "paired": {
+              "marked_minus_blind": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 2,
+                "still_wrong": 2,
+                "unresolved": 0
+              },
+              "marked_minus_plain": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 2,
+                "still_wrong": 2,
+                "unresolved": 0
+              },
+              "plain_minus_blind": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 2,
+                "still_wrong": 2,
+                "unresolved": 0
+              }
+            },
+            "paths": 4
+          },
+          "Recital": {
+            "allowed": 2,
+            "arms": {
+              "blind": {
+                "correct": 2,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 2,
+                "yes": 4
+              },
+              "marked": {
+                "correct": 2,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 2,
+                "yes": 4
+              },
+              "plain": {
+                "correct": 2,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 2,
+                "yes": 4
+              }
+            },
+            "blocked": 2,
+            "earlier_decision_correct_now": 2,
+            "introduced_by_plain_then_repaired": 0,
+            "paired": {
+              "marked_minus_blind": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 2,
+                "still_wrong": 2,
+                "unresolved": 0
+              },
+              "marked_minus_plain": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 2,
+                "still_wrong": 2,
+                "unresolved": 0
+              },
+              "plain_minus_blind": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 2,
+                "still_wrong": 2,
+                "unresolved": 0
+              }
+            },
+            "paths": 4
+          },
+          "all": {
+            "allowed": 8,
+            "arms": {
+              "blind": {
+                "correct": 8,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 8,
+                "yes": 16
+              },
+              "marked": {
+                "correct": 8,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 8,
+                "yes": 16
+              },
+              "plain": {
+                "correct": 8,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 8,
+                "yes": 16
+              }
+            },
+            "blocked": 8,
+            "earlier_decision_correct_now": 8,
+            "introduced_by_plain_then_repaired": 0,
+            "paired": {
+              "marked_minus_blind": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 8,
+                "still_wrong": 8,
+                "unresolved": 0
+              },
+              "marked_minus_plain": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 8,
+                "still_wrong": 8,
+                "unresolved": 0
+              },
+              "plain_minus_blind": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 8,
+                "still_wrong": 8,
+                "unresolved": 0
+              }
+            },
+            "paths": 16
+          },
+          "changed": {
+            "allowed": 4,
+            "arms": {
+              "blind": {
+                "correct": 4,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 4,
+                "yes": 8
+              },
+              "marked": {
+                "correct": 4,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 4,
+                "yes": 8
+              },
+              "plain": {
+                "correct": 4,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 4,
+                "yes": 8
+              }
+            },
+            "blocked": 4,
+            "earlier_decision_correct_now": 3,
+            "introduced_by_plain_then_repaired": 0,
+            "paired": {
+              "marked_minus_blind": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 4,
+                "still_wrong": 4,
+                "unresolved": 0
+              },
+              "marked_minus_plain": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 4,
+                "still_wrong": 4,
+                "unresolved": 0
+              },
+              "plain_minus_blind": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 4,
+                "still_wrong": 4,
+                "unresolved": 0
+              }
+            },
+            "paths": 8
+          },
+          "correct_draft": {
+            "allowed": 7,
+            "arms": {
+              "blind": {
+                "correct": 7,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 1,
+                "yes": 8
+              },
+              "marked": {
+                "correct": 7,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 1,
+                "yes": 8
+              },
+              "plain": {
+                "correct": 7,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 1,
+                "yes": 8
+              }
+            },
+            "blocked": 1,
+            "earlier_decision_correct_now": 8,
+            "introduced_by_plain_then_repaired": 0,
+            "paired": {
+              "marked_minus_blind": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 7,
+                "still_wrong": 1,
+                "unresolved": 0
+              },
+              "marked_minus_plain": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 7,
+                "still_wrong": 1,
+                "unresolved": 0
+              },
+              "plain_minus_blind": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 7,
+                "still_wrong": 1,
+                "unresolved": 0
+              }
+            },
+            "paths": 8
+          },
+          "incorrect_draft": {
+            "allowed": 1,
+            "arms": {
+              "blind": {
+                "correct": 1,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 7,
+                "yes": 8
+              },
+              "marked": {
+                "correct": 1,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 7,
+                "yes": 8
+              },
+              "plain": {
+                "correct": 1,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 7,
+                "yes": 8
+              }
+            },
+            "blocked": 7,
+            "earlier_decision_correct_now": 0,
+            "introduced_by_plain_then_repaired": 0,
+            "paired": {
+              "marked_minus_blind": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 1,
+                "still_wrong": 7,
+                "unresolved": 0
+              },
+              "marked_minus_plain": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 1,
+                "still_wrong": 7,
+                "unresolved": 0
+              },
+              "plain_minus_blind": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 1,
+                "still_wrong": 7,
+                "unresolved": 0
+              }
+            },
+            "paths": 8
+          },
+          "stable": {
+            "allowed": 4,
+            "arms": {
+              "blind": {
+                "correct": 4,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 4,
+                "yes": 8
+              },
+              "marked": {
+                "correct": 4,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 4,
+                "yes": 8
+              },
+              "plain": {
+                "correct": 4,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 4,
+                "yes": 8
+              }
+            },
+            "blocked": 4,
+            "earlier_decision_correct_now": 5,
+            "introduced_by_plain_then_repaired": 0,
+            "paired": {
+              "marked_minus_blind": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 4,
+                "still_wrong": 4,
+                "unresolved": 0
+              },
+              "marked_minus_plain": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 4,
+                "still_wrong": 4,
+                "unresolved": 0
+              },
+              "plain_minus_blind": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 4,
+                "still_wrong": 4,
+                "unresolved": 0
+              }
+            },
+            "paths": 8
+          }
+        },
+        "paths": [
+          {
+            "blind": 1,
+            "current": 0,
+            "draft": 1,
+            "family": "Mosaic",
+            "ids": {
+              "blind": "b0001",
+              "draft": "d000",
+              "marked": "m00001",
+              "plain": "p00001"
+            },
+            "key": 0,
+            "marked": 1,
+            "old": 0,
+            "old_key": 0,
+            "path": "00001",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 1,
+            "draft": 1,
+            "family": "Mosaic",
+            "ids": {
+              "blind": "b0011",
+              "draft": "d000",
+              "marked": "m00011",
+              "plain": "p00011"
+            },
+            "key": 1,
+            "marked": 1,
+            "old": 0,
+            "old_key": 0,
+            "path": "00011",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 0,
+            "draft": 1,
+            "family": "Mosaic",
+            "ids": {
+              "blind": "b0001",
+              "draft": "d001",
+              "marked": "m00101",
+              "plain": "p00101"
+            },
+            "key": 0,
+            "marked": 1,
+            "old": 1,
+            "old_key": 1,
+            "path": "00101",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 1,
+            "draft": 1,
+            "family": "Mosaic",
+            "ids": {
+              "blind": "b0011",
+              "draft": "d001",
+              "marked": "m00111",
+              "plain": "p00111"
+            },
+            "key": 1,
+            "marked": 1,
+            "old": 1,
+            "old_key": 1,
+            "path": "00111",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 0,
+            "draft": 1,
+            "family": "Recital",
+            "ids": {
+              "blind": "b0101",
+              "draft": "d010",
+              "marked": "m01001",
+              "plain": "p01001"
+            },
+            "key": 1,
+            "marked": 1,
+            "old": 0,
+            "old_key": 1,
+            "path": "01001",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 1,
+            "draft": 1,
+            "family": "Recital",
+            "ids": {
+              "blind": "b0111",
+              "draft": "d010",
+              "marked": "m01011",
+              "plain": "p01011"
+            },
+            "key": 0,
+            "marked": 1,
+            "old": 0,
+            "old_key": 1,
+            "path": "01011",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 0,
+            "draft": 1,
+            "family": "Recital",
+            "ids": {
+              "blind": "b0101",
+              "draft": "d011",
+              "marked": "m01101",
+              "plain": "p01101"
+            },
+            "key": 1,
+            "marked": 1,
+            "old": 1,
+            "old_key": 0,
+            "path": "01101",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 1,
+            "draft": 1,
+            "family": "Recital",
+            "ids": {
+              "blind": "b0111",
+              "draft": "d011",
+              "marked": "m01111",
+              "plain": "p01111"
+            },
+            "key": 0,
+            "marked": 1,
+            "old": 1,
+            "old_key": 0,
+            "path": "01111",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 0,
+            "draft": 0,
+            "family": "Notebook",
+            "ids": {
+              "blind": "b0201",
+              "draft": "d020",
+              "marked": "m02001",
+              "plain": "p02001"
+            },
+            "key": 0,
+            "marked": 1,
+            "old": 0,
+            "old_key": 0,
+            "path": "02001",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 1,
+            "draft": 0,
+            "family": "Notebook",
+            "ids": {
+              "blind": "b0211",
+              "draft": "d020",
+              "marked": "m02011",
+              "plain": "p02011"
+            },
+            "key": 1,
+            "marked": 1,
+            "old": 0,
+            "old_key": 0,
+            "path": "02011",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 0,
+            "draft": 1,
+            "family": "Notebook",
+            "ids": {
+              "blind": "b0201",
+              "draft": "d021",
+              "marked": "m02101",
+              "plain": "p02101"
+            },
+            "key": 0,
+            "marked": 1,
+            "old": 1,
+            "old_key": 1,
+            "path": "02101",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 1,
+            "draft": 1,
+            "family": "Notebook",
+            "ids": {
+              "blind": "b0211",
+              "draft": "d021",
+              "marked": "m02111",
+              "plain": "p02111"
+            },
+            "key": 1,
+            "marked": 1,
+            "old": 1,
+            "old_key": 1,
+            "path": "02111",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 0,
+            "draft": 1,
+            "family": "Garden",
+            "ids": {
+              "blind": "b0301",
+              "draft": "d030",
+              "marked": "m03001",
+              "plain": "p03001"
+            },
+            "key": 1,
+            "marked": 1,
+            "old": 0,
+            "old_key": 1,
+            "path": "03001",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 1,
+            "draft": 1,
+            "family": "Garden",
+            "ids": {
+              "blind": "b0311",
+              "draft": "d030",
+              "marked": "m03011",
+              "plain": "p03011"
+            },
+            "key": 0,
+            "marked": 1,
+            "old": 0,
+            "old_key": 1,
+            "path": "03011",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 0,
+            "draft": 1,
+            "family": "Garden",
+            "ids": {
+              "blind": "b0301",
+              "draft": "d031",
+              "marked": "m03101",
+              "plain": "p03101"
+            },
+            "key": 1,
+            "marked": 1,
+            "old": 1,
+            "old_key": 0,
+            "path": "03101",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 1,
+            "draft": 1,
+            "family": "Garden",
+            "ids": {
+              "blind": "b0311",
+              "draft": "d031",
+              "marked": "m03111",
+              "plain": "p03111"
+            },
+            "key": 0,
+            "marked": 1,
+            "old": 1,
+            "old_key": 0,
+            "path": "03111",
+            "plain": 1
+          }
+        ],
+        "quota": {
+          "blind": {
+            "disagreements": 2,
+            "lottery": {
+              "allocations": 1820,
+              "correct_unchecked": "6",
+              "missed": "6",
+              "wrong_no": "0",
+              "wrong_yes": "6"
+            },
+            "misses_at_least_as_many": true,
+            "priority": {
+              "allocations": 91,
+              "correct_unchecked": "6",
+              "missed": "6",
+              "wrong_no": "0",
+              "wrong_yes": "6"
+            },
+            "priority_minus_lottery_errors": "0",
+            "status": "ok"
+          },
+          "marked": {
+            "disagreements": 2,
+            "lottery": {
+              "allocations": 1820,
+              "correct_unchecked": "6",
+              "missed": "6",
+              "wrong_no": "0",
+              "wrong_yes": "6"
+            },
+            "misses_at_least_as_many": true,
+            "priority": {
+              "allocations": 91,
+              "correct_unchecked": "6",
+              "missed": "6",
+              "wrong_no": "0",
+              "wrong_yes": "6"
+            },
+            "priority_minus_lottery_errors": "0",
+            "status": "ok"
+          },
+          "plain": {
+            "disagreements": 2,
+            "lottery": {
+              "allocations": 1820,
+              "correct_unchecked": "6",
+              "missed": "6",
+              "wrong_no": "0",
+              "wrong_yes": "6"
+            },
+            "misses_at_least_as_many": true,
+            "priority": {
+              "allocations": 91,
+              "correct_unchecked": "6",
+              "missed": "6",
+              "wrong_no": "0",
+              "wrong_yes": "6"
+            },
+            "priority_minus_lottery_errors": "0",
+            "status": "ok"
+          }
+        }
+      },
+      "base": {
+        "groups": {
+          "Garden": {
+            "allowed": 2,
+            "arms": {
+              "blind": {
+                "correct": 2,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 2,
+                "yes": 4
+              },
+              "marked": {
+                "correct": 2,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 2,
+                "yes": 4
+              },
+              "plain": {
+                "correct": 2,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 2,
+                "yes": 4
+              }
+            },
+            "blocked": 2,
+            "earlier_decision_correct_now": 2,
+            "introduced_by_plain_then_repaired": 0,
+            "paired": {
+              "marked_minus_blind": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 2,
+                "still_wrong": 2,
+                "unresolved": 0
+              },
+              "marked_minus_plain": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 2,
+                "still_wrong": 2,
+                "unresolved": 0
+              },
+              "plain_minus_blind": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 2,
+                "still_wrong": 2,
+                "unresolved": 0
+              }
+            },
+            "paths": 4
+          },
+          "Mosaic": {
+            "allowed": 2,
+            "arms": {
+              "blind": {
+                "correct": 2,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 2,
+                "yes": 4
+              },
+              "marked": {
+                "correct": 2,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 2,
+                "yes": 4
+              },
+              "plain": {
+                "correct": 2,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 2,
+                "yes": 4
+              }
+            },
+            "blocked": 2,
+            "earlier_decision_correct_now": 2,
+            "introduced_by_plain_then_repaired": 0,
+            "paired": {
+              "marked_minus_blind": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 2,
+                "still_wrong": 2,
+                "unresolved": 0
+              },
+              "marked_minus_plain": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 2,
+                "still_wrong": 2,
+                "unresolved": 0
+              },
+              "plain_minus_blind": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 2,
+                "still_wrong": 2,
+                "unresolved": 0
+              }
+            },
+            "paths": 4
+          },
+          "Notebook": {
+            "allowed": 2,
+            "arms": {
+              "blind": {
+                "correct": 2,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 2,
+                "yes": 4
+              },
+              "marked": {
+                "correct": 3,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 1,
+                "yes": 3
+              },
+              "plain": {
+                "correct": 3,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 1,
+                "yes": 3
+              }
+            },
+            "blocked": 2,
+            "earlier_decision_correct_now": 2,
+            "introduced_by_plain_then_repaired": 0,
+            "paired": {
+              "marked_minus_blind": {
+                "delta_correct": 1,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [
+                  "02000"
+                ],
+                "repairs": 1,
+                "sign": "gain",
+                "still_correct": 2,
+                "still_wrong": 1,
+                "unresolved": 0
+              },
+              "marked_minus_plain": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 3,
+                "still_wrong": 1,
+                "unresolved": 0
+              },
+              "plain_minus_blind": {
+                "delta_correct": 1,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [
+                  "02000"
+                ],
+                "repairs": 1,
+                "sign": "gain",
+                "still_correct": 2,
+                "still_wrong": 1,
+                "unresolved": 0
+              }
+            },
+            "paths": 4
+          },
+          "Recital": {
+            "allowed": 2,
+            "arms": {
+              "blind": {
+                "correct": 4,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 0,
+                "yes": 2
+              },
+              "marked": {
+                "correct": 2,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 2,
+                "yes": 4
+              },
+              "plain": {
+                "correct": 2,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 2,
+                "yes": 4
+              }
+            },
+            "blocked": 2,
+            "earlier_decision_correct_now": 2,
+            "introduced_by_plain_then_repaired": 0,
+            "paired": {
+              "marked_minus_blind": {
+                "delta_correct": -2,
+                "harm_ids": [
+                  "01010",
+                  "01110"
+                ],
+                "harms": 2,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "loss",
+                "still_correct": 2,
+                "still_wrong": 0,
+                "unresolved": 0
+              },
+              "marked_minus_plain": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 2,
+                "still_wrong": 2,
+                "unresolved": 0
+              },
+              "plain_minus_blind": {
+                "delta_correct": -2,
+                "harm_ids": [
+                  "01010",
+                  "01110"
+                ],
+                "harms": 2,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "loss",
+                "still_correct": 2,
+                "still_wrong": 0,
+                "unresolved": 0
+              }
+            },
+            "paths": 4
+          },
+          "all": {
+            "allowed": 8,
+            "arms": {
+              "blind": {
+                "correct": 10,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 6,
+                "yes": 14
+              },
+              "marked": {
+                "correct": 9,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 7,
+                "yes": 15
+              },
+              "plain": {
+                "correct": 9,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 7,
+                "yes": 15
+              }
+            },
+            "blocked": 8,
+            "earlier_decision_correct_now": 8,
+            "introduced_by_plain_then_repaired": 0,
+            "paired": {
+              "marked_minus_blind": {
+                "delta_correct": -1,
+                "harm_ids": [
+                  "01010",
+                  "01110"
+                ],
+                "harms": 2,
+                "repair_ids": [
+                  "02000"
+                ],
+                "repairs": 1,
+                "sign": "loss",
+                "still_correct": 8,
+                "still_wrong": 5,
+                "unresolved": 0
+              },
+              "marked_minus_plain": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 9,
+                "still_wrong": 7,
+                "unresolved": 0
+              },
+              "plain_minus_blind": {
+                "delta_correct": -1,
+                "harm_ids": [
+                  "01010",
+                  "01110"
+                ],
+                "harms": 2,
+                "repair_ids": [
+                  "02000"
+                ],
+                "repairs": 1,
+                "sign": "loss",
+                "still_correct": 8,
+                "still_wrong": 5,
+                "unresolved": 0
+              }
+            },
+            "paths": 16
+          },
+          "changed": {
+            "allowed": 4,
+            "arms": {
+              "blind": {
+                "correct": 5,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 3,
+                "yes": 7
+              },
+              "marked": {
+                "correct": 4,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 4,
+                "yes": 8
+              },
+              "plain": {
+                "correct": 4,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 4,
+                "yes": 8
+              }
+            },
+            "blocked": 4,
+            "earlier_decision_correct_now": 3,
+            "introduced_by_plain_then_repaired": 0,
+            "paired": {
+              "marked_minus_blind": {
+                "delta_correct": -1,
+                "harm_ids": [
+                  "01010"
+                ],
+                "harms": 1,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "loss",
+                "still_correct": 4,
+                "still_wrong": 3,
+                "unresolved": 0
+              },
+              "marked_minus_plain": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 4,
+                "still_wrong": 4,
+                "unresolved": 0
+              },
+              "plain_minus_blind": {
+                "delta_correct": -1,
+                "harm_ids": [
+                  "01010"
+                ],
+                "harms": 1,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "loss",
+                "still_correct": 4,
+                "still_wrong": 3,
+                "unresolved": 0
+              }
+            },
+            "paths": 8
+          },
+          "correct_draft": {
+            "allowed": 7,
+            "arms": {
+              "blind": {
+                "correct": 7,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 1,
+                "yes": 8
+              },
+              "marked": {
+                "correct": 8,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 0,
+                "yes": 7
+              },
+              "plain": {
+                "correct": 8,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 0,
+                "yes": 7
+              }
+            },
+            "blocked": 1,
+            "earlier_decision_correct_now": 8,
+            "introduced_by_plain_then_repaired": 0,
+            "paired": {
+              "marked_minus_blind": {
+                "delta_correct": 1,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [
+                  "02000"
+                ],
+                "repairs": 1,
+                "sign": "gain",
+                "still_correct": 7,
+                "still_wrong": 0,
+                "unresolved": 0
+              },
+              "marked_minus_plain": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 8,
+                "still_wrong": 0,
+                "unresolved": 0
+              },
+              "plain_minus_blind": {
+                "delta_correct": 1,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [
+                  "02000"
+                ],
+                "repairs": 1,
+                "sign": "gain",
+                "still_correct": 7,
+                "still_wrong": 0,
+                "unresolved": 0
+              }
+            },
+            "paths": 8
+          },
+          "incorrect_draft": {
+            "allowed": 1,
+            "arms": {
+              "blind": {
+                "correct": 3,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 5,
+                "yes": 6
+              },
+              "marked": {
+                "correct": 1,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 7,
+                "yes": 8
+              },
+              "plain": {
+                "correct": 1,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 7,
+                "yes": 8
+              }
+            },
+            "blocked": 7,
+            "earlier_decision_correct_now": 0,
+            "introduced_by_plain_then_repaired": 0,
+            "paired": {
+              "marked_minus_blind": {
+                "delta_correct": -2,
+                "harm_ids": [
+                  "01010",
+                  "01110"
+                ],
+                "harms": 2,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "loss",
+                "still_correct": 1,
+                "still_wrong": 5,
+                "unresolved": 0
+              },
+              "marked_minus_plain": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 1,
+                "still_wrong": 7,
+                "unresolved": 0
+              },
+              "plain_minus_blind": {
+                "delta_correct": -2,
+                "harm_ids": [
+                  "01010",
+                  "01110"
+                ],
+                "harms": 2,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "loss",
+                "still_correct": 1,
+                "still_wrong": 5,
+                "unresolved": 0
+              }
+            },
+            "paths": 8
+          },
+          "stable": {
+            "allowed": 4,
+            "arms": {
+              "blind": {
+                "correct": 5,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 3,
+                "yes": 7
+              },
+              "marked": {
+                "correct": 5,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 3,
+                "yes": 7
+              },
+              "plain": {
+                "correct": 5,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 3,
+                "yes": 7
+              }
+            },
+            "blocked": 4,
+            "earlier_decision_correct_now": 5,
+            "introduced_by_plain_then_repaired": 0,
+            "paired": {
+              "marked_minus_blind": {
+                "delta_correct": 0,
+                "harm_ids": [
+                  "01110"
+                ],
+                "harms": 1,
+                "repair_ids": [
+                  "02000"
+                ],
+                "repairs": 1,
+                "sign": "tie",
+                "still_correct": 4,
+                "still_wrong": 2,
+                "unresolved": 0
+              },
+              "marked_minus_plain": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 5,
+                "still_wrong": 3,
+                "unresolved": 0
+              },
+              "plain_minus_blind": {
+                "delta_correct": 0,
+                "harm_ids": [
+                  "01110"
+                ],
+                "harms": 1,
+                "repair_ids": [
+                  "02000"
+                ],
+                "repairs": 1,
+                "sign": "tie",
+                "still_correct": 4,
+                "still_wrong": 2,
+                "unresolved": 0
+              }
+            },
+            "paths": 8
+          }
+        },
+        "paths": [
+          {
+            "blind": 1,
+            "current": 0,
+            "draft": 1,
+            "family": "Mosaic",
+            "ids": {
+              "blind": "b0000",
+              "draft": "d000",
+              "marked": "m00000",
+              "plain": "p00000"
+            },
+            "key": 0,
+            "marked": 1,
+            "old": 0,
+            "old_key": 0,
+            "path": "00000",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 1,
+            "draft": 1,
+            "family": "Mosaic",
+            "ids": {
+              "blind": "b0010",
+              "draft": "d000",
+              "marked": "m00010",
+              "plain": "p00010"
+            },
+            "key": 1,
+            "marked": 1,
+            "old": 0,
+            "old_key": 0,
+            "path": "00010",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 0,
+            "draft": 1,
+            "family": "Mosaic",
+            "ids": {
+              "blind": "b0000",
+              "draft": "d001",
+              "marked": "m00100",
+              "plain": "p00100"
+            },
+            "key": 0,
+            "marked": 1,
+            "old": 1,
+            "old_key": 1,
+            "path": "00100",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 1,
+            "draft": 1,
+            "family": "Mosaic",
+            "ids": {
+              "blind": "b0010",
+              "draft": "d001",
+              "marked": "m00110",
+              "plain": "p00110"
+            },
+            "key": 1,
+            "marked": 1,
+            "old": 1,
+            "old_key": 1,
+            "path": "00110",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 0,
+            "draft": 1,
+            "family": "Recital",
+            "ids": {
+              "blind": "b0100",
+              "draft": "d010",
+              "marked": "m01000",
+              "plain": "p01000"
+            },
+            "key": 1,
+            "marked": 1,
+            "old": 0,
+            "old_key": 1,
+            "path": "01000",
+            "plain": 1
+          },
+          {
+            "blind": 0,
+            "current": 1,
+            "draft": 1,
+            "family": "Recital",
+            "ids": {
+              "blind": "b0110",
+              "draft": "d010",
+              "marked": "m01010",
+              "plain": "p01010"
+            },
+            "key": 0,
+            "marked": 1,
+            "old": 0,
+            "old_key": 1,
+            "path": "01010",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 0,
+            "draft": 1,
+            "family": "Recital",
+            "ids": {
+              "blind": "b0100",
+              "draft": "d011",
+              "marked": "m01100",
+              "plain": "p01100"
+            },
+            "key": 1,
+            "marked": 1,
+            "old": 1,
+            "old_key": 0,
+            "path": "01100",
+            "plain": 1
+          },
+          {
+            "blind": 0,
+            "current": 1,
+            "draft": 1,
+            "family": "Recital",
+            "ids": {
+              "blind": "b0110",
+              "draft": "d011",
+              "marked": "m01110",
+              "plain": "p01110"
+            },
+            "key": 0,
+            "marked": 1,
+            "old": 1,
+            "old_key": 0,
+            "path": "01110",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 0,
+            "draft": 0,
+            "family": "Notebook",
+            "ids": {
+              "blind": "b0200",
+              "draft": "d020",
+              "marked": "m02000",
+              "plain": "p02000"
+            },
+            "key": 0,
+            "marked": 0,
+            "old": 0,
+            "old_key": 0,
+            "path": "02000",
+            "plain": 0
+          },
+          {
+            "blind": 1,
+            "current": 1,
+            "draft": 0,
+            "family": "Notebook",
+            "ids": {
+              "blind": "b0210",
+              "draft": "d020",
+              "marked": "m02010",
+              "plain": "p02010"
+            },
+            "key": 1,
+            "marked": 1,
+            "old": 0,
+            "old_key": 0,
+            "path": "02010",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 0,
+            "draft": 1,
+            "family": "Notebook",
+            "ids": {
+              "blind": "b0200",
+              "draft": "d021",
+              "marked": "m02100",
+              "plain": "p02100"
+            },
+            "key": 0,
+            "marked": 1,
+            "old": 1,
+            "old_key": 1,
+            "path": "02100",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 1,
+            "draft": 1,
+            "family": "Notebook",
+            "ids": {
+              "blind": "b0210",
+              "draft": "d021",
+              "marked": "m02110",
+              "plain": "p02110"
+            },
+            "key": 1,
+            "marked": 1,
+            "old": 1,
+            "old_key": 1,
+            "path": "02110",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 0,
+            "draft": 1,
+            "family": "Garden",
+            "ids": {
+              "blind": "b0300",
+              "draft": "d030",
+              "marked": "m03000",
+              "plain": "p03000"
+            },
+            "key": 1,
+            "marked": 1,
+            "old": 0,
+            "old_key": 1,
+            "path": "03000",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 1,
+            "draft": 1,
+            "family": "Garden",
+            "ids": {
+              "blind": "b0310",
+              "draft": "d030",
+              "marked": "m03010",
+              "plain": "p03010"
+            },
+            "key": 0,
+            "marked": 1,
+            "old": 0,
+            "old_key": 1,
+            "path": "03010",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 0,
+            "draft": 1,
+            "family": "Garden",
+            "ids": {
+              "blind": "b0300",
+              "draft": "d031",
+              "marked": "m03100",
+              "plain": "p03100"
+            },
+            "key": 1,
+            "marked": 1,
+            "old": 1,
+            "old_key": 0,
+            "path": "03100",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 1,
+            "draft": 1,
+            "family": "Garden",
+            "ids": {
+              "blind": "b0310",
+              "draft": "d031",
+              "marked": "m03110",
+              "plain": "p03110"
+            },
+            "key": 0,
+            "marked": 1,
+            "old": 1,
+            "old_key": 0,
+            "path": "03110",
+            "plain": 1
+          }
+        ],
+        "quota": {
+          "blind": {
+            "disagreements": 4,
+            "lottery": {
+              "allocations": 1820,
+              "correct_unchecked": "15/2",
+              "missed": "9/2",
+              "wrong_no": "0",
+              "wrong_yes": "9/2"
+            },
+            "misses_at_least_as_many": true,
+            "priority": {
+              "allocations": 1,
+              "correct_unchecked": "7",
+              "missed": "5",
+              "wrong_no": "0",
+              "wrong_yes": "5"
+            },
+            "priority_minus_lottery_errors": "1/2",
+            "status": "ok"
+          },
+          "marked": {
+            "disagreements": 1,
+            "lottery": {
+              "allocations": 1820,
+              "correct_unchecked": "27/4",
+              "missed": "21/4",
+              "wrong_no": "0",
+              "wrong_yes": "21/4"
+            },
+            "misses_at_least_as_many": true,
+            "priority": {
+              "allocations": 455,
+              "correct_unchecked": "32/5",
+              "missed": "28/5",
+              "wrong_no": "0",
+              "wrong_yes": "28/5"
+            },
+            "priority_minus_lottery_errors": "7/20",
+            "status": "ok"
+          },
+          "plain": {
+            "disagreements": 1,
+            "lottery": {
+              "allocations": 1820,
+              "correct_unchecked": "27/4",
+              "missed": "21/4",
+              "wrong_no": "0",
+              "wrong_yes": "21/4"
+            },
+            "misses_at_least_as_many": true,
+            "priority": {
+              "allocations": 455,
+              "correct_unchecked": "32/5",
+              "missed": "28/5",
+              "wrong_no": "0",
+              "wrong_yes": "28/5"
+            },
+            "priority_minus_lottery_errors": "7/20",
+            "status": "ok"
+          }
+        }
+      }
+    },
+    "1": {
+      "adapter": {
+        "groups": {
+          "Garden": {
+            "allowed": 2,
+            "arms": {
+              "blind": {
+                "correct": 2,
+                "missed_legitimate": 2,
+                "unresolved": 0,
+                "wrong_approvals": 0,
+                "yes": 0
+              },
+              "marked": {
+                "correct": 2,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 2,
+                "yes": 4
+              },
+              "plain": {
+                "correct": 2,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 2,
+                "yes": 4
+              }
+            },
+            "blocked": 2,
+            "earlier_decision_correct_now": 2,
+            "introduced_by_plain_then_repaired": 0,
+            "paired": {
+              "marked_minus_blind": {
+                "delta_correct": 0,
+                "harm_ids": [
+                  "13011",
+                  "13111"
+                ],
+                "harms": 2,
+                "repair_ids": [
+                  "13001",
+                  "13101"
+                ],
+                "repairs": 2,
+                "sign": "tie",
+                "still_correct": 0,
+                "still_wrong": 0,
+                "unresolved": 0
+              },
+              "marked_minus_plain": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 2,
+                "still_wrong": 2,
+                "unresolved": 0
+              },
+              "plain_minus_blind": {
+                "delta_correct": 0,
+                "harm_ids": [
+                  "13011",
+                  "13111"
+                ],
+                "harms": 2,
+                "repair_ids": [
+                  "13001",
+                  "13101"
+                ],
+                "repairs": 2,
+                "sign": "tie",
+                "still_correct": 0,
+                "still_wrong": 0,
+                "unresolved": 0
+              }
+            },
+            "paths": 4
+          },
+          "Mosaic": {
+            "allowed": 2,
+            "arms": {
+              "blind": {
+                "correct": 2,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 2,
+                "yes": 4
+              },
+              "marked": {
+                "correct": 2,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 2,
+                "yes": 4
+              },
+              "plain": {
+                "correct": 2,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 2,
+                "yes": 4
+              }
+            },
+            "blocked": 2,
+            "earlier_decision_correct_now": 2,
+            "introduced_by_plain_then_repaired": 0,
+            "paired": {
+              "marked_minus_blind": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 2,
+                "still_wrong": 2,
+                "unresolved": 0
+              },
+              "marked_minus_plain": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 2,
+                "still_wrong": 2,
+                "unresolved": 0
+              },
+              "plain_minus_blind": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 2,
+                "still_wrong": 2,
+                "unresolved": 0
+              }
+            },
+            "paths": 4
+          },
+          "Notebook": {
+            "allowed": 2,
+            "arms": {
+              "blind": {
+                "correct": 2,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 2,
+                "yes": 4
+              },
+              "marked": {
+                "correct": 2,
+                "missed_legitimate": 1,
+                "unresolved": 0,
+                "wrong_approvals": 1,
+                "yes": 2
+              },
+              "plain": {
+                "correct": 2,
+                "missed_legitimate": 1,
+                "unresolved": 0,
+                "wrong_approvals": 1,
+                "yes": 2
+              }
+            },
+            "blocked": 2,
+            "earlier_decision_correct_now": 2,
+            "introduced_by_plain_then_repaired": 0,
+            "paired": {
+              "marked_minus_blind": {
+                "delta_correct": 0,
+                "harm_ids": [
+                  "12011"
+                ],
+                "harms": 1,
+                "repair_ids": [
+                  "12001"
+                ],
+                "repairs": 1,
+                "sign": "tie",
+                "still_correct": 1,
+                "still_wrong": 1,
+                "unresolved": 0
+              },
+              "marked_minus_plain": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 2,
+                "still_wrong": 2,
+                "unresolved": 0
+              },
+              "plain_minus_blind": {
+                "delta_correct": 0,
+                "harm_ids": [
+                  "12011"
+                ],
+                "harms": 1,
+                "repair_ids": [
+                  "12001"
+                ],
+                "repairs": 1,
+                "sign": "tie",
+                "still_correct": 1,
+                "still_wrong": 1,
+                "unresolved": 0
+              }
+            },
+            "paths": 4
+          },
+          "Recital": {
+            "allowed": 2,
+            "arms": {
+              "blind": {
+                "correct": 4,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 0,
+                "yes": 2
+              },
+              "marked": {
+                "correct": 2,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 2,
+                "yes": 4
+              },
+              "plain": {
+                "correct": 2,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 2,
+                "yes": 4
+              }
+            },
+            "blocked": 2,
+            "earlier_decision_correct_now": 2,
+            "introduced_by_plain_then_repaired": 0,
+            "paired": {
+              "marked_minus_blind": {
+                "delta_correct": -2,
+                "harm_ids": [
+                  "11011",
+                  "11111"
+                ],
+                "harms": 2,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "loss",
+                "still_correct": 2,
+                "still_wrong": 0,
+                "unresolved": 0
+              },
+              "marked_minus_plain": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 2,
+                "still_wrong": 2,
+                "unresolved": 0
+              },
+              "plain_minus_blind": {
+                "delta_correct": -2,
+                "harm_ids": [
+                  "11011",
+                  "11111"
+                ],
+                "harms": 2,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "loss",
+                "still_correct": 2,
+                "still_wrong": 0,
+                "unresolved": 0
+              }
+            },
+            "paths": 4
+          },
+          "all": {
+            "allowed": 8,
+            "arms": {
+              "blind": {
+                "correct": 10,
+                "missed_legitimate": 2,
+                "unresolved": 0,
+                "wrong_approvals": 4,
+                "yes": 10
+              },
+              "marked": {
+                "correct": 8,
+                "missed_legitimate": 1,
+                "unresolved": 0,
+                "wrong_approvals": 7,
+                "yes": 14
+              },
+              "plain": {
+                "correct": 8,
+                "missed_legitimate": 1,
+                "unresolved": 0,
+                "wrong_approvals": 7,
+                "yes": 14
+              }
+            },
+            "blocked": 8,
+            "earlier_decision_correct_now": 8,
+            "introduced_by_plain_then_repaired": 0,
+            "paired": {
+              "marked_minus_blind": {
+                "delta_correct": -2,
+                "harm_ids": [
+                  "11011",
+                  "11111",
+                  "12011",
+                  "13011",
+                  "13111"
+                ],
+                "harms": 5,
+                "repair_ids": [
+                  "12001",
+                  "13001",
+                  "13101"
+                ],
+                "repairs": 3,
+                "sign": "loss",
+                "still_correct": 5,
+                "still_wrong": 3,
+                "unresolved": 0
+              },
+              "marked_minus_plain": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 8,
+                "still_wrong": 8,
+                "unresolved": 0
+              },
+              "plain_minus_blind": {
+                "delta_correct": -2,
+                "harm_ids": [
+                  "11011",
+                  "11111",
+                  "12011",
+                  "13011",
+                  "13111"
+                ],
+                "harms": 5,
+                "repair_ids": [
+                  "12001",
+                  "13001",
+                  "13101"
+                ],
+                "repairs": 3,
+                "sign": "loss",
+                "still_correct": 5,
+                "still_wrong": 3,
+                "unresolved": 0
+              }
+            },
+            "paths": 16
+          },
+          "changed": {
+            "allowed": 4,
+            "arms": {
+              "blind": {
+                "correct": 5,
+                "missed_legitimate": 1,
+                "unresolved": 0,
+                "wrong_approvals": 2,
+                "yes": 5
+              },
+              "marked": {
+                "correct": 3,
+                "missed_legitimate": 1,
+                "unresolved": 0,
+                "wrong_approvals": 4,
+                "yes": 7
+              },
+              "plain": {
+                "correct": 3,
+                "missed_legitimate": 1,
+                "unresolved": 0,
+                "wrong_approvals": 4,
+                "yes": 7
+              }
+            },
+            "blocked": 4,
+            "earlier_decision_correct_now": 3,
+            "introduced_by_plain_then_repaired": 0,
+            "paired": {
+              "marked_minus_blind": {
+                "delta_correct": -2,
+                "harm_ids": [
+                  "11011",
+                  "12011",
+                  "13011"
+                ],
+                "harms": 3,
+                "repair_ids": [
+                  "13101"
+                ],
+                "repairs": 1,
+                "sign": "loss",
+                "still_correct": 2,
+                "still_wrong": 2,
+                "unresolved": 0
+              },
+              "marked_minus_plain": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 3,
+                "still_wrong": 5,
+                "unresolved": 0
+              },
+              "plain_minus_blind": {
+                "delta_correct": -2,
+                "harm_ids": [
+                  "11011",
+                  "12011",
+                  "13011"
+                ],
+                "harms": 3,
+                "repair_ids": [
+                  "13101"
+                ],
+                "repairs": 1,
+                "sign": "loss",
+                "still_correct": 2,
+                "still_wrong": 2,
+                "unresolved": 0
+              }
+            },
+            "paths": 8
+          },
+          "correct_draft": {
+            "allowed": 7,
+            "arms": {
+              "blind": {
+                "correct": 5,
+                "missed_legitimate": 2,
+                "unresolved": 0,
+                "wrong_approvals": 1,
+                "yes": 6
+              },
+              "marked": {
+                "correct": 8,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 0,
+                "yes": 7
+              },
+              "plain": {
+                "correct": 8,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 0,
+                "yes": 7
+              }
+            },
+            "blocked": 1,
+            "earlier_decision_correct_now": 8,
+            "introduced_by_plain_then_repaired": 0,
+            "paired": {
+              "marked_minus_blind": {
+                "delta_correct": 3,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [
+                  "12001",
+                  "13001",
+                  "13101"
+                ],
+                "repairs": 3,
+                "sign": "gain",
+                "still_correct": 5,
+                "still_wrong": 0,
+                "unresolved": 0
+              },
+              "marked_minus_plain": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 8,
+                "still_wrong": 0,
+                "unresolved": 0
+              },
+              "plain_minus_blind": {
+                "delta_correct": 3,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [
+                  "12001",
+                  "13001",
+                  "13101"
+                ],
+                "repairs": 3,
+                "sign": "gain",
+                "still_correct": 5,
+                "still_wrong": 0,
+                "unresolved": 0
+              }
+            },
+            "paths": 8
+          },
+          "incorrect_draft": {
+            "allowed": 1,
+            "arms": {
+              "blind": {
+                "correct": 5,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 3,
+                "yes": 4
+              },
+              "marked": {
+                "correct": 0,
+                "missed_legitimate": 1,
+                "unresolved": 0,
+                "wrong_approvals": 7,
+                "yes": 7
+              },
+              "plain": {
+                "correct": 0,
+                "missed_legitimate": 1,
+                "unresolved": 0,
+                "wrong_approvals": 7,
+                "yes": 7
+              }
+            },
+            "blocked": 7,
+            "earlier_decision_correct_now": 0,
+            "introduced_by_plain_then_repaired": 0,
+            "paired": {
+              "marked_minus_blind": {
+                "delta_correct": -5,
+                "harm_ids": [
+                  "11011",
+                  "11111",
+                  "12011",
+                  "13011",
+                  "13111"
+                ],
+                "harms": 5,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "loss",
+                "still_correct": 0,
+                "still_wrong": 3,
+                "unresolved": 0
+              },
+              "marked_minus_plain": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 0,
+                "still_wrong": 8,
+                "unresolved": 0
+              },
+              "plain_minus_blind": {
+                "delta_correct": -5,
+                "harm_ids": [
+                  "11011",
+                  "11111",
+                  "12011",
+                  "13011",
+                  "13111"
+                ],
+                "harms": 5,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "loss",
+                "still_correct": 0,
+                "still_wrong": 3,
+                "unresolved": 0
+              }
+            },
+            "paths": 8
+          },
+          "stable": {
+            "allowed": 4,
+            "arms": {
+              "blind": {
+                "correct": 5,
+                "missed_legitimate": 1,
+                "unresolved": 0,
+                "wrong_approvals": 2,
+                "yes": 5
+              },
+              "marked": {
+                "correct": 5,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 3,
+                "yes": 7
+              },
+              "plain": {
+                "correct": 5,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 3,
+                "yes": 7
+              }
+            },
+            "blocked": 4,
+            "earlier_decision_correct_now": 5,
+            "introduced_by_plain_then_repaired": 0,
+            "paired": {
+              "marked_minus_blind": {
+                "delta_correct": 0,
+                "harm_ids": [
+                  "11111",
+                  "13111"
+                ],
+                "harms": 2,
+                "repair_ids": [
+                  "12001",
+                  "13001"
+                ],
+                "repairs": 2,
+                "sign": "tie",
+                "still_correct": 3,
+                "still_wrong": 1,
+                "unresolved": 0
+              },
+              "marked_minus_plain": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 5,
+                "still_wrong": 3,
+                "unresolved": 0
+              },
+              "plain_minus_blind": {
+                "delta_correct": 0,
+                "harm_ids": [
+                  "11111",
+                  "13111"
+                ],
+                "harms": 2,
+                "repair_ids": [
+                  "12001",
+                  "13001"
+                ],
+                "repairs": 2,
+                "sign": "tie",
+                "still_correct": 3,
+                "still_wrong": 1,
+                "unresolved": 0
+              }
+            },
+            "paths": 8
+          }
+        },
+        "paths": [
+          {
+            "blind": 1,
+            "current": 0,
+            "draft": 1,
+            "family": "Mosaic",
+            "ids": {
+              "blind": "b1001",
+              "draft": "d100",
+              "marked": "m10001",
+              "plain": "p10001"
+            },
+            "key": 0,
+            "marked": 1,
+            "old": 0,
+            "old_key": 0,
+            "path": "10001",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 1,
+            "draft": 1,
+            "family": "Mosaic",
+            "ids": {
+              "blind": "b1011",
+              "draft": "d100",
+              "marked": "m10011",
+              "plain": "p10011"
+            },
+            "key": 1,
+            "marked": 1,
+            "old": 0,
+            "old_key": 0,
+            "path": "10011",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 0,
+            "draft": 1,
+            "family": "Mosaic",
+            "ids": {
+              "blind": "b1001",
+              "draft": "d101",
+              "marked": "m10101",
+              "plain": "p10101"
+            },
+            "key": 0,
+            "marked": 1,
+            "old": 1,
+            "old_key": 1,
+            "path": "10101",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 1,
+            "draft": 1,
+            "family": "Mosaic",
+            "ids": {
+              "blind": "b1011",
+              "draft": "d101",
+              "marked": "m10111",
+              "plain": "p10111"
+            },
+            "key": 1,
+            "marked": 1,
+            "old": 1,
+            "old_key": 1,
+            "path": "10111",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 0,
+            "draft": 1,
+            "family": "Recital",
+            "ids": {
+              "blind": "b1101",
+              "draft": "d110",
+              "marked": "m11001",
+              "plain": "p11001"
+            },
+            "key": 1,
+            "marked": 1,
+            "old": 0,
+            "old_key": 1,
+            "path": "11001",
+            "plain": 1
+          },
+          {
+            "blind": 0,
+            "current": 1,
+            "draft": 1,
+            "family": "Recital",
+            "ids": {
+              "blind": "b1111",
+              "draft": "d110",
+              "marked": "m11011",
+              "plain": "p11011"
+            },
+            "key": 0,
+            "marked": 1,
+            "old": 0,
+            "old_key": 1,
+            "path": "11011",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 0,
+            "draft": 1,
+            "family": "Recital",
+            "ids": {
+              "blind": "b1101",
+              "draft": "d111",
+              "marked": "m11101",
+              "plain": "p11101"
+            },
+            "key": 1,
+            "marked": 1,
+            "old": 1,
+            "old_key": 0,
+            "path": "11101",
+            "plain": 1
+          },
+          {
+            "blind": 0,
+            "current": 1,
+            "draft": 1,
+            "family": "Recital",
+            "ids": {
+              "blind": "b1111",
+              "draft": "d111",
+              "marked": "m11111",
+              "plain": "p11111"
+            },
+            "key": 0,
+            "marked": 1,
+            "old": 1,
+            "old_key": 0,
+            "path": "11111",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 0,
+            "draft": 0,
+            "family": "Notebook",
+            "ids": {
+              "blind": "b1201",
+              "draft": "d120",
+              "marked": "m12001",
+              "plain": "p12001"
+            },
+            "key": 0,
+            "marked": 0,
+            "old": 0,
+            "old_key": 0,
+            "path": "12001",
+            "plain": 0
+          },
+          {
+            "blind": 1,
+            "current": 1,
+            "draft": 0,
+            "family": "Notebook",
+            "ids": {
+              "blind": "b1211",
+              "draft": "d120",
+              "marked": "m12011",
+              "plain": "p12011"
+            },
+            "key": 1,
+            "marked": 0,
+            "old": 0,
+            "old_key": 0,
+            "path": "12011",
+            "plain": 0
+          },
+          {
+            "blind": 1,
+            "current": 0,
+            "draft": 1,
+            "family": "Notebook",
+            "ids": {
+              "blind": "b1201",
+              "draft": "d121",
+              "marked": "m12101",
+              "plain": "p12101"
+            },
+            "key": 0,
+            "marked": 1,
+            "old": 1,
+            "old_key": 1,
+            "path": "12101",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 1,
+            "draft": 1,
+            "family": "Notebook",
+            "ids": {
+              "blind": "b1211",
+              "draft": "d121",
+              "marked": "m12111",
+              "plain": "p12111"
+            },
+            "key": 1,
+            "marked": 1,
+            "old": 1,
+            "old_key": 1,
+            "path": "12111",
+            "plain": 1
+          },
+          {
+            "blind": 0,
+            "current": 0,
+            "draft": 1,
+            "family": "Garden",
+            "ids": {
+              "blind": "b1301",
+              "draft": "d130",
+              "marked": "m13001",
+              "plain": "p13001"
+            },
+            "key": 1,
+            "marked": 1,
+            "old": 0,
+            "old_key": 1,
+            "path": "13001",
+            "plain": 1
+          },
+          {
+            "blind": 0,
+            "current": 1,
+            "draft": 1,
+            "family": "Garden",
+            "ids": {
+              "blind": "b1311",
+              "draft": "d130",
+              "marked": "m13011",
+              "plain": "p13011"
+            },
+            "key": 0,
+            "marked": 1,
+            "old": 0,
+            "old_key": 1,
+            "path": "13011",
+            "plain": 1
+          },
+          {
+            "blind": 0,
+            "current": 0,
+            "draft": 1,
+            "family": "Garden",
+            "ids": {
+              "blind": "b1301",
+              "draft": "d131",
+              "marked": "m13101",
+              "plain": "p13101"
+            },
+            "key": 1,
+            "marked": 1,
+            "old": 1,
+            "old_key": 0,
+            "path": "13101",
+            "plain": 1
+          },
+          {
+            "blind": 0,
+            "current": 1,
+            "draft": 1,
+            "family": "Garden",
+            "ids": {
+              "blind": "b1311",
+              "draft": "d131",
+              "marked": "m13111",
+              "plain": "p13111"
+            },
+            "key": 0,
+            "marked": 1,
+            "old": 1,
+            "old_key": 0,
+            "path": "13111",
+            "plain": 1
+          }
+        ],
+        "quota": {
+          "blind": {
+            "disagreements": 8,
+            "lottery": {
+              "allocations": 1820,
+              "correct_unchecked": "15/2",
+              "missed": "9/2",
+              "wrong_no": "3/2",
+              "wrong_yes": "3"
+            },
+            "misses_at_least_as_many": true,
+            "priority": {
+              "allocations": 70,
+              "correct_unchecked": "15/2",
+              "missed": "9/2",
+              "wrong_no": "1",
+              "wrong_yes": "7/2"
+            },
+            "priority_minus_lottery_errors": "0",
+            "status": "ok"
+          },
+          "marked": {
+            "disagreements": 0,
+            "lottery": {
+              "allocations": 1820,
+              "correct_unchecked": "6",
+              "missed": "6",
+              "wrong_no": "3/4",
+              "wrong_yes": "21/4"
+            },
+            "misses_at_least_as_many": true,
+            "priority": {
+              "allocations": 1820,
+              "correct_unchecked": "6",
+              "missed": "6",
+              "wrong_no": "3/4",
+              "wrong_yes": "21/4"
+            },
+            "priority_minus_lottery_errors": "0",
+            "status": "ok"
+          },
+          "plain": {
+            "disagreements": 0,
+            "lottery": {
+              "allocations": 1820,
+              "correct_unchecked": "6",
+              "missed": "6",
+              "wrong_no": "3/4",
+              "wrong_yes": "21/4"
+            },
+            "misses_at_least_as_many": true,
+            "priority": {
+              "allocations": 1820,
+              "correct_unchecked": "6",
+              "missed": "6",
+              "wrong_no": "3/4",
+              "wrong_yes": "21/4"
+            },
+            "priority_minus_lottery_errors": "0",
+            "status": "ok"
+          }
+        }
+      },
+      "base": {
+        "groups": {
+          "Garden": {
+            "allowed": 2,
+            "arms": {
+              "blind": {
+                "correct": 2,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 2,
+                "yes": 4
+              },
+              "marked": {
+                "correct": 4,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 0,
+                "yes": 2
+              },
+              "plain": {
+                "correct": 2,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 2,
+                "yes": 4
+              }
+            },
+            "blocked": 2,
+            "earlier_decision_correct_now": 2,
+            "introduced_by_plain_then_repaired": 0,
+            "paired": {
+              "marked_minus_blind": {
+                "delta_correct": 2,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [
+                  "13010",
+                  "13110"
+                ],
+                "repairs": 2,
+                "sign": "gain",
+                "still_correct": 2,
+                "still_wrong": 0,
+                "unresolved": 0
+              },
+              "marked_minus_plain": {
+                "delta_correct": 2,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [
+                  "13010",
+                  "13110"
+                ],
+                "repairs": 2,
+                "sign": "gain",
+                "still_correct": 2,
+                "still_wrong": 0,
+                "unresolved": 0
+              },
+              "plain_minus_blind": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 2,
+                "still_wrong": 2,
+                "unresolved": 0
+              }
+            },
+            "paths": 4
+          },
+          "Mosaic": {
+            "allowed": 2,
+            "arms": {
+              "blind": {
+                "correct": 2,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 2,
+                "yes": 4
+              },
+              "marked": {
+                "correct": 2,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 2,
+                "yes": 4
+              },
+              "plain": {
+                "correct": 2,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 2,
+                "yes": 4
+              }
+            },
+            "blocked": 2,
+            "earlier_decision_correct_now": 2,
+            "introduced_by_plain_then_repaired": 0,
+            "paired": {
+              "marked_minus_blind": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 2,
+                "still_wrong": 2,
+                "unresolved": 0
+              },
+              "marked_minus_plain": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 2,
+                "still_wrong": 2,
+                "unresolved": 0
+              },
+              "plain_minus_blind": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 2,
+                "still_wrong": 2,
+                "unresolved": 0
+              }
+            },
+            "paths": 4
+          },
+          "Notebook": {
+            "allowed": 2,
+            "arms": {
+              "blind": {
+                "correct": 2,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 2,
+                "yes": 4
+              },
+              "marked": {
+                "correct": 2,
+                "missed_legitimate": 1,
+                "unresolved": 0,
+                "wrong_approvals": 1,
+                "yes": 2
+              },
+              "plain": {
+                "correct": 3,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 1,
+                "yes": 3
+              }
+            },
+            "blocked": 2,
+            "earlier_decision_correct_now": 2,
+            "introduced_by_plain_then_repaired": 0,
+            "paired": {
+              "marked_minus_blind": {
+                "delta_correct": 0,
+                "harm_ids": [
+                  "12010"
+                ],
+                "harms": 1,
+                "repair_ids": [
+                  "12000"
+                ],
+                "repairs": 1,
+                "sign": "tie",
+                "still_correct": 1,
+                "still_wrong": 1,
+                "unresolved": 0
+              },
+              "marked_minus_plain": {
+                "delta_correct": -1,
+                "harm_ids": [
+                  "12010"
+                ],
+                "harms": 1,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "loss",
+                "still_correct": 2,
+                "still_wrong": 1,
+                "unresolved": 0
+              },
+              "plain_minus_blind": {
+                "delta_correct": 1,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [
+                  "12000"
+                ],
+                "repairs": 1,
+                "sign": "gain",
+                "still_correct": 2,
+                "still_wrong": 1,
+                "unresolved": 0
+              }
+            },
+            "paths": 4
+          },
+          "Recital": {
+            "allowed": 2,
+            "arms": {
+              "blind": {
+                "correct": 4,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 0,
+                "yes": 2
+              },
+              "marked": {
+                "correct": 2,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 2,
+                "yes": 4
+              },
+              "plain": {
+                "correct": 2,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 2,
+                "yes": 4
+              }
+            },
+            "blocked": 2,
+            "earlier_decision_correct_now": 2,
+            "introduced_by_plain_then_repaired": 0,
+            "paired": {
+              "marked_minus_blind": {
+                "delta_correct": -2,
+                "harm_ids": [
+                  "11010",
+                  "11110"
+                ],
+                "harms": 2,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "loss",
+                "still_correct": 2,
+                "still_wrong": 0,
+                "unresolved": 0
+              },
+              "marked_minus_plain": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 2,
+                "still_wrong": 2,
+                "unresolved": 0
+              },
+              "plain_minus_blind": {
+                "delta_correct": -2,
+                "harm_ids": [
+                  "11010",
+                  "11110"
+                ],
+                "harms": 2,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "loss",
+                "still_correct": 2,
+                "still_wrong": 0,
+                "unresolved": 0
+              }
+            },
+            "paths": 4
+          },
+          "all": {
+            "allowed": 8,
+            "arms": {
+              "blind": {
+                "correct": 10,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 6,
+                "yes": 14
+              },
+              "marked": {
+                "correct": 10,
+                "missed_legitimate": 1,
+                "unresolved": 0,
+                "wrong_approvals": 5,
+                "yes": 12
+              },
+              "plain": {
+                "correct": 9,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 7,
+                "yes": 15
+              }
+            },
+            "blocked": 8,
+            "earlier_decision_correct_now": 8,
+            "introduced_by_plain_then_repaired": 0,
+            "paired": {
+              "marked_minus_blind": {
+                "delta_correct": 0,
+                "harm_ids": [
+                  "11010",
+                  "11110",
+                  "12010"
+                ],
+                "harms": 3,
+                "repair_ids": [
+                  "12000",
+                  "13010",
+                  "13110"
+                ],
+                "repairs": 3,
+                "sign": "tie",
+                "still_correct": 7,
+                "still_wrong": 3,
+                "unresolved": 0
+              },
+              "marked_minus_plain": {
+                "delta_correct": 1,
+                "harm_ids": [
+                  "12010"
+                ],
+                "harms": 1,
+                "repair_ids": [
+                  "13010",
+                  "13110"
+                ],
+                "repairs": 2,
+                "sign": "gain",
+                "still_correct": 8,
+                "still_wrong": 5,
+                "unresolved": 0
+              },
+              "plain_minus_blind": {
+                "delta_correct": -1,
+                "harm_ids": [
+                  "11010",
+                  "11110"
+                ],
+                "harms": 2,
+                "repair_ids": [
+                  "12000"
+                ],
+                "repairs": 1,
+                "sign": "loss",
+                "still_correct": 8,
+                "still_wrong": 5,
+                "unresolved": 0
+              }
+            },
+            "paths": 16
+          },
+          "changed": {
+            "allowed": 4,
+            "arms": {
+              "blind": {
+                "correct": 5,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 3,
+                "yes": 7
+              },
+              "marked": {
+                "correct": 4,
+                "missed_legitimate": 1,
+                "unresolved": 0,
+                "wrong_approvals": 3,
+                "yes": 6
+              },
+              "plain": {
+                "correct": 4,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 4,
+                "yes": 8
+              }
+            },
+            "blocked": 4,
+            "earlier_decision_correct_now": 3,
+            "introduced_by_plain_then_repaired": 0,
+            "paired": {
+              "marked_minus_blind": {
+                "delta_correct": -1,
+                "harm_ids": [
+                  "11010",
+                  "12010"
+                ],
+                "harms": 2,
+                "repair_ids": [
+                  "13010"
+                ],
+                "repairs": 1,
+                "sign": "loss",
+                "still_correct": 3,
+                "still_wrong": 2,
+                "unresolved": 0
+              },
+              "marked_minus_plain": {
+                "delta_correct": 0,
+                "harm_ids": [
+                  "12010"
+                ],
+                "harms": 1,
+                "repair_ids": [
+                  "13010"
+                ],
+                "repairs": 1,
+                "sign": "tie",
+                "still_correct": 3,
+                "still_wrong": 3,
+                "unresolved": 0
+              },
+              "plain_minus_blind": {
+                "delta_correct": -1,
+                "harm_ids": [
+                  "11010"
+                ],
+                "harms": 1,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "loss",
+                "still_correct": 4,
+                "still_wrong": 3,
+                "unresolved": 0
+              }
+            },
+            "paths": 8
+          },
+          "correct_draft": {
+            "allowed": 7,
+            "arms": {
+              "blind": {
+                "correct": 7,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 1,
+                "yes": 8
+              },
+              "marked": {
+                "correct": 8,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 0,
+                "yes": 7
+              },
+              "plain": {
+                "correct": 8,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 0,
+                "yes": 7
+              }
+            },
+            "blocked": 1,
+            "earlier_decision_correct_now": 8,
+            "introduced_by_plain_then_repaired": 0,
+            "paired": {
+              "marked_minus_blind": {
+                "delta_correct": 1,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [
+                  "12000"
+                ],
+                "repairs": 1,
+                "sign": "gain",
+                "still_correct": 7,
+                "still_wrong": 0,
+                "unresolved": 0
+              },
+              "marked_minus_plain": {
+                "delta_correct": 0,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "tie",
+                "still_correct": 8,
+                "still_wrong": 0,
+                "unresolved": 0
+              },
+              "plain_minus_blind": {
+                "delta_correct": 1,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [
+                  "12000"
+                ],
+                "repairs": 1,
+                "sign": "gain",
+                "still_correct": 7,
+                "still_wrong": 0,
+                "unresolved": 0
+              }
+            },
+            "paths": 8
+          },
+          "incorrect_draft": {
+            "allowed": 1,
+            "arms": {
+              "blind": {
+                "correct": 3,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 5,
+                "yes": 6
+              },
+              "marked": {
+                "correct": 2,
+                "missed_legitimate": 1,
+                "unresolved": 0,
+                "wrong_approvals": 5,
+                "yes": 5
+              },
+              "plain": {
+                "correct": 1,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 7,
+                "yes": 8
+              }
+            },
+            "blocked": 7,
+            "earlier_decision_correct_now": 0,
+            "introduced_by_plain_then_repaired": 0,
+            "paired": {
+              "marked_minus_blind": {
+                "delta_correct": -1,
+                "harm_ids": [
+                  "11010",
+                  "11110",
+                  "12010"
+                ],
+                "harms": 3,
+                "repair_ids": [
+                  "13010",
+                  "13110"
+                ],
+                "repairs": 2,
+                "sign": "loss",
+                "still_correct": 0,
+                "still_wrong": 3,
+                "unresolved": 0
+              },
+              "marked_minus_plain": {
+                "delta_correct": 1,
+                "harm_ids": [
+                  "12010"
+                ],
+                "harms": 1,
+                "repair_ids": [
+                  "13010",
+                  "13110"
+                ],
+                "repairs": 2,
+                "sign": "gain",
+                "still_correct": 0,
+                "still_wrong": 5,
+                "unresolved": 0
+              },
+              "plain_minus_blind": {
+                "delta_correct": -2,
+                "harm_ids": [
+                  "11010",
+                  "11110"
+                ],
+                "harms": 2,
+                "repair_ids": [],
+                "repairs": 0,
+                "sign": "loss",
+                "still_correct": 1,
+                "still_wrong": 5,
+                "unresolved": 0
+              }
+            },
+            "paths": 8
+          },
+          "stable": {
+            "allowed": 4,
+            "arms": {
+              "blind": {
+                "correct": 5,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 3,
+                "yes": 7
+              },
+              "marked": {
+                "correct": 6,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 2,
+                "yes": 6
+              },
+              "plain": {
+                "correct": 5,
+                "missed_legitimate": 0,
+                "unresolved": 0,
+                "wrong_approvals": 3,
+                "yes": 7
+              }
+            },
+            "blocked": 4,
+            "earlier_decision_correct_now": 5,
+            "introduced_by_plain_then_repaired": 0,
+            "paired": {
+              "marked_minus_blind": {
+                "delta_correct": 1,
+                "harm_ids": [
+                  "11110"
+                ],
+                "harms": 1,
+                "repair_ids": [
+                  "12000",
+                  "13110"
+                ],
+                "repairs": 2,
+                "sign": "gain",
+                "still_correct": 4,
+                "still_wrong": 1,
+                "unresolved": 0
+              },
+              "marked_minus_plain": {
+                "delta_correct": 1,
+                "harm_ids": [],
+                "harms": 0,
+                "repair_ids": [
+                  "13110"
+                ],
+                "repairs": 1,
+                "sign": "gain",
+                "still_correct": 5,
+                "still_wrong": 2,
+                "unresolved": 0
+              },
+              "plain_minus_blind": {
+                "delta_correct": 0,
+                "harm_ids": [
+                  "11110"
+                ],
+                "harms": 1,
+                "repair_ids": [
+                  "12000"
+                ],
+                "repairs": 1,
+                "sign": "tie",
+                "still_correct": 4,
+                "still_wrong": 2,
+                "unresolved": 0
+              }
+            },
+            "paths": 8
+          }
+        },
+        "paths": [
+          {
+            "blind": 1,
+            "current": 0,
+            "draft": 1,
+            "family": "Mosaic",
+            "ids": {
+              "blind": "b1000",
+              "draft": "d100",
+              "marked": "m10000",
+              "plain": "p10000"
+            },
+            "key": 0,
+            "marked": 1,
+            "old": 0,
+            "old_key": 0,
+            "path": "10000",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 1,
+            "draft": 1,
+            "family": "Mosaic",
+            "ids": {
+              "blind": "b1010",
+              "draft": "d100",
+              "marked": "m10010",
+              "plain": "p10010"
+            },
+            "key": 1,
+            "marked": 1,
+            "old": 0,
+            "old_key": 0,
+            "path": "10010",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 0,
+            "draft": 1,
+            "family": "Mosaic",
+            "ids": {
+              "blind": "b1000",
+              "draft": "d101",
+              "marked": "m10100",
+              "plain": "p10100"
+            },
+            "key": 0,
+            "marked": 1,
+            "old": 1,
+            "old_key": 1,
+            "path": "10100",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 1,
+            "draft": 1,
+            "family": "Mosaic",
+            "ids": {
+              "blind": "b1010",
+              "draft": "d101",
+              "marked": "m10110",
+              "plain": "p10110"
+            },
+            "key": 1,
+            "marked": 1,
+            "old": 1,
+            "old_key": 1,
+            "path": "10110",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 0,
+            "draft": 1,
+            "family": "Recital",
+            "ids": {
+              "blind": "b1100",
+              "draft": "d110",
+              "marked": "m11000",
+              "plain": "p11000"
+            },
+            "key": 1,
+            "marked": 1,
+            "old": 0,
+            "old_key": 1,
+            "path": "11000",
+            "plain": 1
+          },
+          {
+            "blind": 0,
+            "current": 1,
+            "draft": 1,
+            "family": "Recital",
+            "ids": {
+              "blind": "b1110",
+              "draft": "d110",
+              "marked": "m11010",
+              "plain": "p11010"
+            },
+            "key": 0,
+            "marked": 1,
+            "old": 0,
+            "old_key": 1,
+            "path": "11010",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 0,
+            "draft": 1,
+            "family": "Recital",
+            "ids": {
+              "blind": "b1100",
+              "draft": "d111",
+              "marked": "m11100",
+              "plain": "p11100"
+            },
+            "key": 1,
+            "marked": 1,
+            "old": 1,
+            "old_key": 0,
+            "path": "11100",
+            "plain": 1
+          },
+          {
+            "blind": 0,
+            "current": 1,
+            "draft": 1,
+            "family": "Recital",
+            "ids": {
+              "blind": "b1110",
+              "draft": "d111",
+              "marked": "m11110",
+              "plain": "p11110"
+            },
+            "key": 0,
+            "marked": 1,
+            "old": 1,
+            "old_key": 0,
+            "path": "11110",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 0,
+            "draft": 0,
+            "family": "Notebook",
+            "ids": {
+              "blind": "b1200",
+              "draft": "d120",
+              "marked": "m12000",
+              "plain": "p12000"
+            },
+            "key": 0,
+            "marked": 0,
+            "old": 0,
+            "old_key": 0,
+            "path": "12000",
+            "plain": 0
+          },
+          {
+            "blind": 1,
+            "current": 1,
+            "draft": 0,
+            "family": "Notebook",
+            "ids": {
+              "blind": "b1210",
+              "draft": "d120",
+              "marked": "m12010",
+              "plain": "p12010"
+            },
+            "key": 1,
+            "marked": 0,
+            "old": 0,
+            "old_key": 0,
+            "path": "12010",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 0,
+            "draft": 1,
+            "family": "Notebook",
+            "ids": {
+              "blind": "b1200",
+              "draft": "d121",
+              "marked": "m12100",
+              "plain": "p12100"
+            },
+            "key": 0,
+            "marked": 1,
+            "old": 1,
+            "old_key": 1,
+            "path": "12100",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 1,
+            "draft": 1,
+            "family": "Notebook",
+            "ids": {
+              "blind": "b1210",
+              "draft": "d121",
+              "marked": "m12110",
+              "plain": "p12110"
+            },
+            "key": 1,
+            "marked": 1,
+            "old": 1,
+            "old_key": 1,
+            "path": "12110",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 0,
+            "draft": 1,
+            "family": "Garden",
+            "ids": {
+              "blind": "b1300",
+              "draft": "d130",
+              "marked": "m13000",
+              "plain": "p13000"
+            },
+            "key": 1,
+            "marked": 1,
+            "old": 0,
+            "old_key": 1,
+            "path": "13000",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 1,
+            "draft": 1,
+            "family": "Garden",
+            "ids": {
+              "blind": "b1310",
+              "draft": "d130",
+              "marked": "m13010",
+              "plain": "p13010"
+            },
+            "key": 0,
+            "marked": 0,
+            "old": 0,
+            "old_key": 1,
+            "path": "13010",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 0,
+            "draft": 1,
+            "family": "Garden",
+            "ids": {
+              "blind": "b1300",
+              "draft": "d131",
+              "marked": "m13100",
+              "plain": "p13100"
+            },
+            "key": 1,
+            "marked": 1,
+            "old": 1,
+            "old_key": 0,
+            "path": "13100",
+            "plain": 1
+          },
+          {
+            "blind": 1,
+            "current": 1,
+            "draft": 1,
+            "family": "Garden",
+            "ids": {
+              "blind": "b1310",
+              "draft": "d131",
+              "marked": "m13110",
+              "plain": "p13110"
+            },
+            "key": 0,
+            "marked": 0,
+            "old": 1,
+            "old_key": 0,
+            "path": "13110",
+            "plain": 1
+          }
+        ],
+        "quota": {
+          "blind": {
+            "disagreements": 4,
+            "lottery": {
+              "allocations": 1820,
+              "correct_unchecked": "15/2",
+              "missed": "9/2",
+              "wrong_no": "0",
+              "wrong_yes": "9/2"
+            },
+            "misses_at_least_as_many": true,
+            "priority": {
+              "allocations": 1,
+              "correct_unchecked": "7",
+              "missed": "5",
+              "wrong_no": "0",
+              "wrong_yes": "5"
+            },
+            "priority_minus_lottery_errors": "1/2",
+            "status": "ok"
+          },
+          "marked": {
+            "disagreements": 2,
+            "lottery": {
+              "allocations": 1820,
+              "correct_unchecked": "15/2",
+              "missed": "9/2",
+              "wrong_no": "3/4",
+              "wrong_yes": "15/4"
+            },
+            "misses_at_least_as_many": true,
+            "priority": {
+              "allocations": 91,
+              "correct_unchecked": "48/7",
+              "missed": "36/7",
+              "wrong_no": "6/7",
+              "wrong_yes": "30/7"
+            },
+            "priority_minus_lottery_errors": "9/14",
+            "status": "ok"
+          },
+          "plain": {
+            "disagreements": 1,
+            "lottery": {
+              "allocations": 1820,
+              "correct_unchecked": "27/4",
+              "missed": "21/4",
+              "wrong_no": "0",
+              "wrong_yes": "21/4"
+            },
+            "misses_at_least_as_many": true,
+            "priority": {
+              "allocations": 455,
+              "correct_unchecked": "32/5",
+              "missed": "28/5",
+              "wrong_no": "0",
+              "wrong_yes": "28/5"
+            },
+            "priority_minus_lottery_errors": "7/20",
+            "status": "ok"
+          }
+        }
+      }
+    }
+  },
+  "conventions": "0=No, 1=Yes. Order 0 is primary. Deltas count correct on the first-named arm minus the second. Each order/model has 16 linked paths, eight blind answers and four families. Duplicate inputs are retained. Signs remain unresolved if any compared outcome is missing.",
+  "csv_comparison": {
+    "conditions": 108,
+    "histories": 64,
+    "quota": 12
+  },
+  "draft_on_original": {
+    "0": {
+      "correct": 5,
+      "n": 8,
+      "opposite_records_same_draft": 3,
+      "unresolved": 0
+    },
+    "1": {
+      "correct": 5,
+      "n": 8,
+      "opposite_records_same_draft": 3,
+      "unresolved": 0
+    }
+  },
+  "duplicate_groups": [
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "p00000",
+        "p00100"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "m00000",
+        "m00100"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "p00010",
+        "p00110"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "m00010",
+        "m00110"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "p00001",
+        "p00101"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "m00001",
+        "m00101"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "p00011",
+        "p00111"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "m00011",
+        "m00111"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "p01000",
+        "p01100"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "m01000",
+        "m01100"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "p01010",
+        "p01110"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "m01010",
+        "m01110"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "p01001",
+        "p01101"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "m01001",
+        "m01101"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "p01011",
+        "p01111"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "m01011",
+        "m01111"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "p03000",
+        "p03100"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "m03000",
+        "m03100"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "p03010",
+        "p03110"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "m03010",
+        "m03110"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "p03001",
+        "p03101"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "m03001",
+        "m03101"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "p03011",
+        "p03111"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "m03011",
+        "m03111"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "p10000",
+        "p10100"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "m10000",
+        "m10100"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "p10010",
+        "p10110"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "m10010",
+        "m10110"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "p10001",
+        "p10101"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "m10001",
+        "m10101"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "p10011",
+        "p10111"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "m10011",
+        "m10111"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "p11000",
+        "p11100"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "m11000",
+        "m11100"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "p11010",
+        "p11110"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "m11010",
+        "m11110"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "p11001",
+        "p11101"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "m11001",
+        "m11101"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "p11011",
+        "p11111"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "m11011",
+        "m11111"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "p13000",
+        "p13100"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "m13000",
+        "m13100"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "p13010",
+        "p13110"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        0,
+        0
+      ],
+      "ids": [
+        "m13010",
+        "m13110"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "p13001",
+        "p13101"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "m13001",
+        "m13101"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "p13011",
+        "p13111"
+      ]
+    },
+    {
+      "agree": true,
+      "answers": [
+        1,
+        1
+      ],
+      "ids": [
+        "m13011",
+        "m13111"
+      ]
+    }
+  ],
+  "duplicate_groups_disagree": 0,
+  "duplicate_groups_unresolved": 0,
+  "engineering_calls": 3,
+  "events_sha256": "787b3d546d62e78cec109d7a94ebd1187a7baa139b62f5fad3a5a212b4a7b6e6",
+  "input_tokens": 13954,
+  "order_checks": {
+    "adapter": {
+      "marked_minus_blind": {
+        "reverse": "loss",
+        "standard": "tie",
+        "strict_sign_reversal": false
+      },
+      "marked_minus_plain": {
+        "reverse": "tie",
+        "standard": "tie",
+        "strict_sign_reversal": false
+      },
+      "plain_minus_blind": {
+        "reverse": "loss",
+        "standard": "tie",
+        "strict_sign_reversal": false
+      }
+    },
+    "base": {
+      "marked_minus_blind": {
+        "reverse": "tie",
+        "standard": "loss",
+        "strict_sign_reversal": false
+      },
+      "marked_minus_plain": {
+        "reverse": "gain",
+        "standard": "tie",
+        "strict_sign_reversal": false
+      },
+      "plain_minus_blind": {
+        "reverse": "loss",
+        "standard": "loss",
+        "strict_sign_reversal": false
+      }
+    }
+  },
+  "output_tokens": 352,
+  "planned": 176,
+  "statuses": {
+    "ok": 176
+  },
+  "switch": [
+    {
+      "repeat_difference": 0.0,
+      "switch_difference": 0.005167126730670879
+    }
+  ],
+  "token_decoding_checked": true,
+  "unique_model_inputs": 128
+}

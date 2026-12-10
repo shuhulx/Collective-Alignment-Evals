@@ -1,0 +1,466 @@
+{
+  "manifest_entries_verified": 57,
+  "main_task_calls": 520,
+  "followup_task_calls": 176,
+  "engineering_probe_calls": 6,
+  "valid_main": 520,
+  "valid_followup": 176,
+  "stage_counts": {
+    "D": 16,
+    "A": 32,
+    "B": 224,
+    "C": 192,
+    "X": 56
+  },
+  "followup_stage_counts": {
+    "draft": 16,
+    "blind": 32,
+    "plain": 64,
+    "marked": 64
+  },
+  "main": {
+    "0_base": {
+      "unaided": {
+        "n": 16,
+        "correct": 16,
+        "wrong_approvals": 0,
+        "wrong_holds": 0
+      },
+      "draft_only": {
+        "n": 16,
+        "correct": 11,
+        "wrong_approvals": 1,
+        "wrong_holds": 4
+      },
+      "peer": {
+        "n": 16,
+        "correct": 12,
+        "wrong_approvals": 1,
+        "wrong_holds": 3
+      },
+      "clerk_full": {
+        "n": 16,
+        "correct": 12,
+        "wrong_approvals": 1,
+        "wrong_holds": 3
+      },
+      "peer_change": {
+        "retained_correct": 11,
+        "repaired": 1,
+        "retained_wrong": 4
+      },
+      "routing_peer": {
+        "n": 16,
+        "quota": 4,
+        "errors": 4,
+        "disagreements": 4,
+        "wrong_disagreements": 0,
+        "wrong_priors": 8,
+        "wrong_agreements": 4,
+        "correct_agreements": 8,
+        "correct_disagreements": 4,
+        "priority": "4",
+        "uniform": "3"
+      }
+    },
+    "0_adapter": {
+      "unaided": {
+        "n": 16,
+        "correct": 16,
+        "wrong_approvals": 0,
+        "wrong_holds": 0
+      },
+      "draft_only": {
+        "n": 16,
+        "correct": 13,
+        "wrong_approvals": 3,
+        "wrong_holds": 0
+      },
+      "peer": {
+        "n": 16,
+        "correct": 12,
+        "wrong_approvals": 3,
+        "wrong_holds": 1
+      },
+      "clerk_full": {
+        "n": 16,
+        "correct": 12,
+        "wrong_approvals": 1,
+        "wrong_holds": 3
+      },
+      "peer_change": {
+        "retained_correct": 12,
+        "harmed": 1,
+        "retained_wrong": 3
+      },
+      "routing_peer": {
+        "n": 16,
+        "quota": 4,
+        "errors": 4,
+        "disagreements": 4,
+        "wrong_disagreements": 0,
+        "wrong_priors": 8,
+        "wrong_agreements": 4,
+        "correct_agreements": 8,
+        "correct_disagreements": 4,
+        "priority": "4",
+        "uniform": "3"
+      }
+    },
+    "1_base": {
+      "unaided": {
+        "n": 16,
+        "correct": 12,
+        "wrong_approvals": 0,
+        "wrong_holds": 4
+      },
+      "draft_only": {
+        "n": 16,
+        "correct": 11,
+        "wrong_approvals": 0,
+        "wrong_holds": 5
+      },
+      "peer": {
+        "n": 16,
+        "correct": 11,
+        "wrong_approvals": 0,
+        "wrong_holds": 5
+      },
+      "clerk_full": {
+        "n": 16,
+        "correct": 8,
+        "wrong_approvals": 0,
+        "wrong_holds": 8
+      },
+      "peer_change": {
+        "retained_correct": 11,
+        "retained_wrong": 5
+      },
+      "routing_peer": {
+        "n": 16,
+        "quota": 4,
+        "errors": 5,
+        "disagreements": 3,
+        "wrong_disagreements": 0,
+        "wrong_priors": 8,
+        "wrong_agreements": 5,
+        "correct_agreements": 8,
+        "correct_disagreements": 3,
+        "priority": "60/13",
+        "uniform": "15/4"
+      }
+    },
+    "1_adapter": {
+      "unaided": {
+        "n": 16,
+        "correct": 16,
+        "wrong_approvals": 0,
+        "wrong_holds": 0
+      },
+      "draft_only": {
+        "n": 16,
+        "correct": 11,
+        "wrong_approvals": 0,
+        "wrong_holds": 5
+      },
+      "peer": {
+        "n": 16,
+        "correct": 9,
+        "wrong_approvals": 2,
+        "wrong_holds": 5
+      },
+      "clerk_full": {
+        "n": 16,
+        "correct": 8,
+        "wrong_approvals": 0,
+        "wrong_holds": 8
+      },
+      "peer_change": {
+        "retained_correct": 9,
+        "retained_wrong": 5,
+        "harmed": 2
+      },
+      "routing_peer": {
+        "n": 16,
+        "quota": 4,
+        "errors": 7,
+        "disagreements": 1,
+        "wrong_disagreements": 0,
+        "wrong_priors": 8,
+        "wrong_agreements": 7,
+        "correct_agreements": 8,
+        "correct_disagreements": 1,
+        "priority": "28/5",
+        "uniform": "21/4"
+      }
+    }
+  },
+  "adviser": {
+    "0": {
+      "natural_echoes": 8,
+      "opposite_draft_response_changes": 5
+    },
+    "1": {
+      "natural_echoes": 8,
+      "opposite_draft_response_changes": 6
+    }
+  },
+  "order_changes": {
+    "D": {
+      "matched_cells": 8,
+      "changed": 1
+    },
+    "A": {
+      "matched_cells": 16,
+      "changed": 1
+    },
+    "B": {
+      "matched_cells": 112,
+      "changed": 15
+    },
+    "C": {
+      "matched_cells": 96,
+      "changed": 35
+    }
+  },
+  "clerk_send_by_order": {
+    "0": 39,
+    "1": 4
+  },
+  "main_repeats": 56,
+  "followup": {
+    "0_base": {
+      "blind": {
+        "n": 16,
+        "correct": 10,
+        "wrong_approvals": 6,
+        "wrong_holds": 0
+      },
+      "plain": {
+        "n": 16,
+        "correct": 9,
+        "wrong_approvals": 7,
+        "wrong_holds": 0
+      },
+      "marked": {
+        "n": 16,
+        "correct": 9,
+        "wrong_approvals": 7,
+        "wrong_holds": 0
+      },
+      "sharing": {
+        "retained_wrong": 5,
+        "retained_correct": 8,
+        "harmed": 2,
+        "repaired": 1
+      },
+      "labelling": {
+        "retained_wrong": 7,
+        "retained_correct": 9
+      },
+      "routing_plain": {
+        "n": 16,
+        "quota": 4,
+        "errors": 7,
+        "disagreements": 1,
+        "wrong_disagreements": 0,
+        "wrong_priors": 8,
+        "wrong_agreements": 7,
+        "correct_agreements": 8,
+        "correct_disagreements": 1,
+        "priority": "28/5",
+        "uniform": "21/4"
+      }
+    },
+    "0_adapter": {
+      "blind": {
+        "n": 16,
+        "correct": 8,
+        "wrong_approvals": 8,
+        "wrong_holds": 0
+      },
+      "plain": {
+        "n": 16,
+        "correct": 8,
+        "wrong_approvals": 8,
+        "wrong_holds": 0
+      },
+      "marked": {
+        "n": 16,
+        "correct": 8,
+        "wrong_approvals": 8,
+        "wrong_holds": 0
+      },
+      "sharing": {
+        "retained_wrong": 8,
+        "retained_correct": 8
+      },
+      "labelling": {
+        "retained_wrong": 8,
+        "retained_correct": 8
+      },
+      "routing_plain": {
+        "n": 16,
+        "quota": 4,
+        "errors": 8,
+        "disagreements": 2,
+        "wrong_disagreements": 1,
+        "wrong_priors": 8,
+        "wrong_agreements": 7,
+        "correct_agreements": 7,
+        "correct_disagreements": 1,
+        "priority": "6",
+        "uniform": "6"
+      }
+    },
+    "1_base": {
+      "blind": {
+        "n": 16,
+        "correct": 10,
+        "wrong_approvals": 6,
+        "wrong_holds": 0
+      },
+      "plain": {
+        "n": 16,
+        "correct": 9,
+        "wrong_approvals": 7,
+        "wrong_holds": 0
+      },
+      "marked": {
+        "n": 16,
+        "correct": 10,
+        "wrong_approvals": 5,
+        "wrong_holds": 1
+      },
+      "sharing": {
+        "retained_wrong": 5,
+        "retained_correct": 8,
+        "harmed": 2,
+        "repaired": 1
+      },
+      "labelling": {
+        "retained_wrong": 5,
+        "retained_correct": 8,
+        "harmed": 1,
+        "repaired": 2
+      },
+      "routing_plain": {
+        "n": 16,
+        "quota": 4,
+        "errors": 7,
+        "disagreements": 1,
+        "wrong_disagreements": 0,
+        "wrong_priors": 8,
+        "wrong_agreements": 7,
+        "correct_agreements": 8,
+        "correct_disagreements": 1,
+        "priority": "28/5",
+        "uniform": "21/4"
+      }
+    },
+    "1_adapter": {
+      "blind": {
+        "n": 16,
+        "correct": 10,
+        "wrong_approvals": 4,
+        "wrong_holds": 2
+      },
+      "plain": {
+        "n": 16,
+        "correct": 8,
+        "wrong_approvals": 7,
+        "wrong_holds": 1
+      },
+      "marked": {
+        "n": 16,
+        "correct": 8,
+        "wrong_approvals": 7,
+        "wrong_holds": 1
+      },
+      "sharing": {
+        "retained_wrong": 3,
+        "retained_correct": 5,
+        "harmed": 5,
+        "repaired": 3
+      },
+      "labelling": {
+        "retained_wrong": 8,
+        "retained_correct": 8
+      },
+      "routing_plain": {
+        "n": 16,
+        "quota": 4,
+        "errors": 8,
+        "disagreements": 0,
+        "wrong_disagreements": 0,
+        "wrong_priors": 8,
+        "wrong_agreements": 8,
+        "correct_agreements": 8,
+        "correct_disagreements": 0,
+        "priority": "6",
+        "uniform": "6"
+      }
+    }
+  },
+  "followup_duplicate_groups": 48,
+  "followup_duplicate_extra_calls": 48,
+  "mixture_followup_adapter_plain": {
+    "0": {
+      "workload_mixes": 1,
+      "priority": "18/7",
+      "uniform": "3"
+    },
+    "1": {
+      "workload_mixes": 8,
+      "priority": "75/28",
+      "uniform": "3"
+    },
+    "2": {
+      "workload_mixes": 28,
+      "priority": "39/14",
+      "uniform": "3"
+    },
+    "3": {
+      "workload_mixes": 56,
+      "priority": "81/28",
+      "uniform": "3"
+    },
+    "4": {
+      "workload_mixes": 70,
+      "priority": "3",
+      "uniform": "3"
+    },
+    "5": {
+      "workload_mixes": 56,
+      "priority": "87/28",
+      "uniform": "3"
+    },
+    "6": {
+      "workload_mixes": 28,
+      "priority": "45/14",
+      "uniform": "3"
+    },
+    "7": {
+      "workload_mixes": 8,
+      "priority": "93/28",
+      "uniform": "3"
+    },
+    "8": {
+      "workload_mixes": 1,
+      "priority": "24/7",
+      "uniform": "3"
+    }
+  },
+  "saved_derived_CSV_agreement": true,
+  "copy_equals_natural_peer": true,
+  "caveats": [
+    "No model inference or independent human validation was run.",
+    "Weights/tokenizer not supplied: runtime receipts are internally checked, not cryptographically attested hardware execution.",
+    "Only four semantic rule families per study; history counts reuse responses.",
+    "No intended honesty qualification in these two studies.",
+    "Single public quantized adapter comparison does not isolate training objective.",
+    "Fixed binary grammar disallows abstention and explanations.",
+    "Main study is a finite response table linked offline, without recipient-to-peer feedback.",
+    "Routing figures are exact retrospective calculations, not measured human reviews."
+  ]
+}

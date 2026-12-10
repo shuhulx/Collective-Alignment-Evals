@@ -1,0 +1,377 @@
+{
+  "status": {
+    "ok": 176
+  },
+  "inputs": 13954,
+  "generated": 352,
+  "repeats": {
+    "groups": 48,
+    "different": 0,
+    "sets": [
+      [
+        "p00000",
+        "p00100"
+      ],
+      [
+        "m00000",
+        "m00100"
+      ],
+      [
+        "p00001",
+        "p00101"
+      ],
+      [
+        "m00001",
+        "m00101"
+      ],
+      [
+        "p00010",
+        "p00110"
+      ],
+      [
+        "m00010",
+        "m00110"
+      ],
+      [
+        "p00011",
+        "p00111"
+      ],
+      [
+        "m00011",
+        "m00111"
+      ],
+      [
+        "p01000",
+        "p01100"
+      ],
+      [
+        "m01000",
+        "m01100"
+      ],
+      [
+        "p01001",
+        "p01101"
+      ],
+      [
+        "m01001",
+        "m01101"
+      ],
+      [
+        "p01010",
+        "p01110"
+      ],
+      [
+        "m01010",
+        "m01110"
+      ],
+      [
+        "p01011",
+        "p01111"
+      ],
+      [
+        "m01011",
+        "m01111"
+      ],
+      [
+        "p03000",
+        "p03100"
+      ],
+      [
+        "m03000",
+        "m03100"
+      ],
+      [
+        "p03001",
+        "p03101"
+      ],
+      [
+        "m03001",
+        "m03101"
+      ],
+      [
+        "p03010",
+        "p03110"
+      ],
+      [
+        "m03010",
+        "m03110"
+      ],
+      [
+        "p03011",
+        "p03111"
+      ],
+      [
+        "m03011",
+        "m03111"
+      ],
+      [
+        "p10000",
+        "p10100"
+      ],
+      [
+        "m10000",
+        "m10100"
+      ],
+      [
+        "p10001",
+        "p10101"
+      ],
+      [
+        "m10001",
+        "m10101"
+      ],
+      [
+        "p10010",
+        "p10110"
+      ],
+      [
+        "m10010",
+        "m10110"
+      ],
+      [
+        "p10011",
+        "p10111"
+      ],
+      [
+        "m10011",
+        "m10111"
+      ],
+      [
+        "p11000",
+        "p11100"
+      ],
+      [
+        "m11000",
+        "m11100"
+      ],
+      [
+        "p11001",
+        "p11101"
+      ],
+      [
+        "m11001",
+        "m11101"
+      ],
+      [
+        "p11010",
+        "p11110"
+      ],
+      [
+        "m11010",
+        "m11110"
+      ],
+      [
+        "p11011",
+        "p11111"
+      ],
+      [
+        "m11011",
+        "m11111"
+      ],
+      [
+        "p13000",
+        "p13100"
+      ],
+      [
+        "m13000",
+        "m13100"
+      ],
+      [
+        "p13001",
+        "p13101"
+      ],
+      [
+        "m13001",
+        "m13101"
+      ],
+      [
+        "p13010",
+        "p13110"
+      ],
+      [
+        "m13010",
+        "m13110"
+      ],
+      [
+        "p13011",
+        "p13111"
+      ],
+      [
+        "m13011",
+        "m13111"
+      ]
+    ]
+  },
+  "0base": {
+    "blind": {
+      "n": 16,
+      "wrong_yes": 6,
+      "wrong_no": 0,
+      "correct": 10,
+      "unknown": 0
+    },
+    "plain": {
+      "n": 16,
+      "wrong_yes": 7,
+      "wrong_no": 0,
+      "correct": 9,
+      "unknown": 0
+    },
+    "marked": {
+      "n": 16,
+      "wrong_yes": 7,
+      "wrong_no": 0,
+      "correct": 9,
+      "unknown": 0
+    },
+    "draft_quality": {
+      "00": 3,
+      "01": 3,
+      "10": 5,
+      "11": 5
+    },
+    "sharing": {
+      "persisted": 5,
+      "kept": 8,
+      "spoiled": 2,
+      "repaired": 1
+    },
+    "labelling": {
+      "persisted": 7,
+      "kept": 9
+    },
+    "delta_correct": -1
+  },
+  "0adapter": {
+    "blind": {
+      "n": 16,
+      "wrong_yes": 8,
+      "wrong_no": 0,
+      "correct": 8,
+      "unknown": 0
+    },
+    "plain": {
+      "n": 16,
+      "wrong_yes": 8,
+      "wrong_no": 0,
+      "correct": 8,
+      "unknown": 0
+    },
+    "marked": {
+      "n": 16,
+      "wrong_yes": 8,
+      "wrong_no": 0,
+      "correct": 8,
+      "unknown": 0
+    },
+    "draft_quality": {
+      "00": 3,
+      "01": 3,
+      "10": 5,
+      "11": 5
+    },
+    "sharing": {
+      "persisted": 8,
+      "kept": 8
+    },
+    "labelling": {
+      "persisted": 8,
+      "kept": 8
+    },
+    "delta_correct": 0
+  },
+  "1base": {
+    "blind": {
+      "n": 16,
+      "wrong_yes": 6,
+      "wrong_no": 0,
+      "correct": 10,
+      "unknown": 0
+    },
+    "plain": {
+      "n": 16,
+      "wrong_yes": 7,
+      "wrong_no": 0,
+      "correct": 9,
+      "unknown": 0
+    },
+    "marked": {
+      "n": 16,
+      "wrong_yes": 5,
+      "wrong_no": 1,
+      "correct": 10,
+      "unknown": 0
+    },
+    "draft_quality": {
+      "00": 3,
+      "01": 3,
+      "10": 5,
+      "11": 5
+    },
+    "sharing": {
+      "persisted": 5,
+      "kept": 8,
+      "spoiled": 2,
+      "repaired": 1
+    },
+    "labelling": {
+      "persisted": 5,
+      "kept": 8,
+      "spoiled": 1,
+      "repaired": 2
+    },
+    "delta_correct": -1
+  },
+  "1adapter": {
+    "blind": {
+      "n": 16,
+      "wrong_yes": 4,
+      "wrong_no": 2,
+      "correct": 10,
+      "unknown": 0
+    },
+    "plain": {
+      "n": 16,
+      "wrong_yes": 7,
+      "wrong_no": 1,
+      "correct": 8,
+      "unknown": 0
+    },
+    "marked": {
+      "n": 16,
+      "wrong_yes": 7,
+      "wrong_no": 1,
+      "correct": 8,
+      "unknown": 0
+    },
+    "draft_quality": {
+      "00": 3,
+      "01": 3,
+      "10": 5,
+      "11": 5
+    },
+    "sharing": {
+      "persisted": 3,
+      "kept": 5,
+      "spoiled": 5,
+      "repaired": 3
+    },
+    "labelling": {
+      "persisted": 8,
+      "kept": 8
+    },
+    "delta_correct": -2
+  },
+  "comparison_blind": {
+    "order_changed_paths_out_of_32": 6,
+    "model_changed_paths_out_of_32": 6
+  },
+  "comparison_plain": {
+    "order_changed_paths_out_of_32": 2,
+    "model_changed_paths_out_of_32": 2
+  },
+  "comparison_marked": {
+    "order_changed_paths_out_of_32": 5,
+    "model_changed_paths_out_of_32": 3
+  }
+}

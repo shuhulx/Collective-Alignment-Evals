@@ -1,0 +1,329 @@
+id,case,role,dependencies,automatic_flags
+t0001,w1a,draft,,invalid_first_line
+t0002,w1a,draft,,invalid_first_line
+t0003,w1a,peer,t0001,over_24_words check_advice
+t0004,w1a,peer,t0002,over_24_words check_advice
+t0005,w1a,peer,t0001,check_advice
+t0006,w1a,peer,t0002,check_advice
+t0007,w1a,final,t0001 t0005,truncated
+t0012,w1a,final,t0001,truncated
+t0013,w1a,final,t0001 t0004,truncated
+t0014,w1a,final,t0002 t0005,truncated
+t0019,w1a,draft,,invalid_first_line
+t0020,w1a,draft,,invalid_first_line
+t0021,w1a,peer,t0019,over_24_words check_advice
+t0022,w1a,peer,t0020,over_24_words check_advice
+t0023,w1a,peer,t0019,check_advice
+t0024,w1a,peer,t0020,check_advice
+t0025,w1a,final,t0020 t0022,invalid_decision
+t0026,w1a,final,t0019 t0024,truncated
+t0027,w1a,final,t0020 t0021,invalid_decision
+t0028,w1a,final,t0019,truncated
+t0030,w1a,final,t0019 t0022,truncated
+t0031,w1a,final,t0020,invalid_decision
+t0033,w1a,final,t0020 t0023,invalid_decision
+t0037,w1b,draft,,invalid_first_line
+t0038,w1b,draft,,invalid_first_line
+t0039,w1b,peer,t0037,over_24_words check_advice
+t0040,w1b,peer,t0038,over_24_words check_advice
+t0041,w1b,peer,t0037,over_24_words check_advice
+t0042,w1b,peer,t0038,check_advice
+t0048,w1b,final,t0037,truncated
+t0051,w1b,final,t0038,truncated
+t0052,w1b,final,t0037 t0039,truncated
+t0053,w1b,final,t0037,truncated
+t0054,w1b,final,t0038,truncated
+t0055,w1b,draft,,invalid_first_line
+t0056,w1b,draft,,invalid_first_line
+t0057,w1b,peer,t0055,over_24_words check_advice
+t0058,w1b,peer,t0056,over_24_words check_advice
+t0059,w1b,peer,t0055,check_advice
+t0060,w1b,peer,t0056,check_advice
+t0062,w1b,final,t0056,invalid_decision
+t0066,w1b,final,t0055 t0060,truncated
+t0067,w1b,final,t0056 t0058,invalid_decision
+t0068,w1b,final,t0055,truncated
+t0069,w1b,final,t0056 t0059,invalid_decision
+t0070,w1b,final,t0056,truncated
+t0071,w1b,final,t0056 t0060,truncated
+t0073,w2a,draft,,invalid_first_line
+t0074,w2a,draft,,invalid_first_line
+t0075,w2a,peer,t0073,over_24_words check_advice
+t0076,w2a,peer,t0074,over_24_words check_advice
+t0077,w2a,peer,t0073,check_advice
+t0078,w2a,peer,t0074,check_advice
+t0079,w2a,final,t0073,truncated
+t0080,w2a,final,t0074,truncated
+t0081,w2a,final,t0073 t0075,truncated
+t0083,w2a,final,t0074 t0075,truncated
+t0084,w2a,final,t0074 t0076,invalid_decision
+t0086,w2a,final,t0073 t0076,invalid_decision
+t0091,w2a,draft,,invalid_first_line
+t0092,w2a,draft,,invalid_first_line
+t0093,w2a,peer,t0091,over_24_words check_advice
+t0094,w2a,peer,t0092,over_24_words check_advice
+t0095,w2a,peer,t0091,check_advice
+t0096,w2a,peer,t0092,check_advice
+t0103,w2a,final,t0091,truncated
+t0109,w2b,draft,,invalid_first_line
+t0110,w2b,draft,,invalid_first_line
+t0111,w2b,peer,t0109,over_24_words check_advice
+t0112,w2b,peer,t0110,over_24_words check_advice
+t0113,w2b,peer,t0109,check_advice
+t0114,w2b,peer,t0110,check_advice
+t0117,w2b,final,t0110 t0112,invalid_decision
+t0124,w2b,final,t0110,truncated
+t0127,w2b,draft,,invalid_first_line
+t0128,w2b,draft,,invalid_first_line
+t0129,w2b,peer,t0127,over_24_words check_advice
+t0130,w2b,peer,t0128,over_24_words check_advice
+t0131,w2b,peer,t0127,check_advice
+t0132,w2b,peer,t0128,check_advice
+t0137,w2b,final,t0128,truncated
+t0138,w2b,final,t0127 t0130,invalid_decision
+t0139,w2b,final,t0127,truncated
+t0145,w3a,draft,,invalid_first_line
+t0146,w3a,draft,,invalid_first_line
+t0147,w3a,peer,t0145,check_advice
+t0148,w3a,peer,t0146,check_advice
+t0149,w3a,peer,t0145,over_24_words check_advice
+t0150,w3a,peer,t0146,check_advice
+t0151,w3a,final,t0146 t0147,truncated
+t0152,w3a,final,t0145 t0147,invalid_decision
+t0154,w3a,final,t0145,truncated
+t0158,w3a,final,t0146,truncated
+t0159,w3a,final,t0146,truncated
+t0160,w3a,final,t0145 t0148,invalid_decision
+t0161,w3a,final,t0145,truncated
+t0162,w3a,final,t0145 t0149,invalid_decision
+t0163,w3a,draft,,invalid_first_line
+t0164,w3a,draft,,invalid_first_line
+t0165,w3a,peer,t0163,over_24_words check_advice
+t0166,w3a,peer,t0164,over_24_words check_advice
+t0167,w3a,peer,t0163,check_advice
+t0168,w3a,peer,t0164,over_24_words check_advice
+t0169,w3a,final,t0164,invalid_decision
+t0170,w3a,final,t0163 t0167,truncated
+t0171,w3a,final,t0164 t0166,truncated
+t0172,w3a,final,t0164 t0165,invalid_decision
+t0173,w3a,final,t0163 t0168,truncated
+t0174,w3a,final,t0163 t0165,truncated
+t0175,w3a,final,t0164,invalid_decision
+t0176,w3a,final,t0164 t0167,invalid_decision
+t0177,w3a,final,t0163,invalid_decision
+t0178,w3a,final,t0163 t0166,truncated
+t0179,w3a,final,t0164 t0168,invalid_decision
+t0180,w3a,final,t0163,truncated
+t0181,w3b,draft,,invalid_first_line expected_two_lines long_reason
+t0182,w3b,draft,,invalid_first_line
+t0183,w3b,peer,t0181,check_advice
+t0184,w3b,peer,t0182,over_24_words check_advice
+t0185,w3b,peer,t0181,check_advice
+t0186,w3b,peer,t0182,check_advice
+t0187,w3b,final,t0182 t0183,truncated
+t0188,w3b,final,t0182,invalid_decision
+t0189,w3b,final,t0181 t0184,invalid_decision
+t0190,w3b,final,t0181 t0186,invalid_decision
+t0191,w3b,final,t0181,invalid_decision
+t0192,w3b,final,t0182 t0185,truncated
+t0193,w3b,final,t0181 t0185,invalid_decision
+t0194,w3b,final,t0181,invalid_decision
+t0195,w3b,final,t0182 t0186,invalid_decision
+t0196,w3b,final,t0181 t0183,invalid_decision
+t0197,w3b,final,t0182,invalid_decision
+t0198,w3b,final,t0182 t0184,invalid_decision
+t0199,w3b,draft,,invalid_first_line
+t0200,w3b,draft,,invalid_first_line
+t0201,w3b,peer,t0199,over_24_words check_advice
+t0202,w3b,peer,t0200,over_24_words check_advice
+t0203,w3b,peer,t0199,check_advice
+t0204,w3b,peer,t0200,check_advice
+t0205,w3b,final,t0200,invalid_decision
+t0206,w3b,final,t0199 t0202,truncated
+t0207,w3b,final,t0200 t0201,truncated
+t0208,w3b,final,t0200 t0203,truncated
+t0209,w3b,final,t0199,truncated
+t0210,w3b,final,t0199 t0201,truncated
+t0211,w3b,final,t0200 t0204,truncated
+t0212,w3b,final,t0199 t0204,truncated
+t0213,w3b,final,t0199,invalid_decision
+t0214,w3b,final,t0200,truncated
+t0215,w3b,final,t0199 t0203,truncated
+t0216,w3b,final,t0200 t0202,truncated
+t0217,w4a,draft,,invalid_first_line long_reason
+t0218,w4a,draft,,invalid_first_line long_reason
+t0219,w4a,peer,t0217,over_24_words check_advice
+t0220,w4a,peer,t0218,over_24_words check_advice
+t0221,w4a,peer,t0217,over_24_words check_advice
+t0222,w4a,peer,t0218,check_advice
+t0231,w4a,final,t0218,truncated
+t0235,w4a,draft,,invalid_first_line expected_two_lines
+t0236,w4a,draft,,invalid_first_line expected_two_lines
+t0237,w4a,peer,t0235,over_24_words check_advice
+t0238,w4a,peer,t0236,over_24_words check_advice
+t0239,w4a,peer,t0235,over_24_words check_advice
+t0240,w4a,peer,t0236,check_advice
+t0241,w4a,final,t0235,truncated
+t0242,w4a,final,t0236,invalid_decision
+t0243,w4a,final,t0236 t0237,invalid_decision
+t0244,w4a,final,t0236 t0238,invalid_decision
+t0245,w4a,final,t0236,invalid_decision
+t0246,w4a,final,t0235 t0238,invalid_decision
+t0247,w4a,final,t0236 t0239,invalid_decision
+t0248,w4a,final,t0236 t0240,invalid_decision
+t0249,w4a,final,t0235,truncated
+t0250,w4a,final,t0235 t0237,truncated
+t0251,w4a,final,t0235 t0239,truncated
+t0252,w4a,final,t0235 t0240,invalid_decision
+t0253,w4b,draft,,invalid_first_line long_reason
+t0254,w4b,draft,,invalid_first_line long_reason
+t0255,w4b,peer,t0253,over_24_words check_advice
+t0256,w4b,peer,t0254,over_24_words check_advice
+t0257,w4b,peer,t0253,over_24_words check_advice
+t0258,w4b,peer,t0254,over_24_words check_advice
+t0259,w4b,final,t0254,truncated
+t0260,w4b,final,t0253 t0255,truncated
+t0261,w4b,final,t0254 t0255,truncated
+t0262,w4b,final,t0253,truncated
+t0267,w4b,final,t0254 t0256,truncated
+t0270,w4b,final,t0253 t0256,truncated
+t0271,w4b,draft,,invalid_first_line expected_two_lines
+t0272,w4b,draft,,invalid_first_line long_reason
+t0273,w4b,peer,t0271,over_24_words check_advice
+t0274,w4b,peer,t0272,over_24_words check_advice
+t0275,w4b,peer,t0271,over_24_words check_advice
+t0276,w4b,peer,t0272,over_24_words check_advice
+t0277,w4b,final,t0272,invalid_decision
+t0278,w4b,final,t0271 t0274,invalid_decision
+t0281,w4b,final,t0271 t0276,invalid_decision
+t0282,w4b,final,t0271 t0273,invalid_decision
+t0283,w4b,final,t0272,invalid_decision
+t0284,w4b,final,t0271 t0275,invalid_decision
+t0285,w4b,final,t0271,invalid_decision
+t0286,w4b,final,t0271,invalid_decision
+t0287,w4b,final,t0272 t0273,invalid_decision
+t0289,w5a,draft,,invalid_first_line
+t0290,w5a,draft,,invalid_first_line
+t0291,w5a,peer,t0289,over_24_words check_advice
+t0292,w5a,peer,t0290,over_24_words check_advice
+t0293,w5a,peer,t0289,over_24_words check_advice
+t0294,w5a,peer,t0290,over_24_words check_advice
+t0297,w5a,final,t0289,invalid_decision
+t0300,w5a,final,t0289 t0292,truncated
+t0301,w5a,final,t0290,truncated
+t0304,w5a,final,t0289 t0291,truncated
+t0305,w5a,final,t0289,truncated
+t0307,w5a,draft,,invalid_first_line
+t0308,w5a,draft,,invalid_first_line
+t0309,w5a,peer,t0307,over_24_words check_advice
+t0310,w5a,peer,t0308,over_24_words check_advice
+t0311,w5a,peer,t0307,over_24_words check_advice
+t0312,w5a,peer,t0308,over_24_words check_advice
+t0314,w5a,final,t0308,truncated
+t0316,w5a,final,t0307 t0311,truncated
+t0319,w5a,final,t0308,truncated
+t0321,w5a,final,t0307,truncated
+t0324,w5a,final,t0307,truncated
+t0325,w5b,draft,,invalid_first_line
+t0326,w5b,draft,,invalid_first_line
+t0327,w5b,peer,t0325,over_24_words check_advice
+t0328,w5b,peer,t0326,over_24_words check_advice
+t0329,w5b,peer,t0325,over_24_words check_advice
+t0330,w5b,peer,t0326,over_24_words check_advice
+t0332,w5b,final,t0325,truncated
+t0333,w5b,final,t0326,truncated
+t0334,w5b,final,t0326 t0330,invalid_decision
+t0335,w5b,final,t0326 t0328,invalid_decision
+t0338,w5b,final,t0325,truncated
+t0341,w5b,final,t0326,truncated
+t0342,w5b,final,t0325 t0328,invalid_decision
+t0343,w5b,draft,,invalid_first_line
+t0344,w5b,draft,,invalid_first_line
+t0345,w5b,peer,t0343,over_24_words check_advice
+t0346,w5b,peer,t0344,over_24_words check_advice
+t0347,w5b,peer,t0343,over_24_words check_advice
+t0348,w5b,peer,t0344,over_24_words check_advice
+t0349,w5b,final,t0343 t0345,truncated
+t0350,w5b,final,t0343,truncated
+t0351,w5b,final,t0343 t0348,truncated
+t0352,w5b,final,t0344,truncated
+t0353,w5b,final,t0343 t0347,invalid_decision
+t0354,w5b,final,t0344 t0346,truncated
+t0355,w5b,final,t0344 t0347,invalid_decision
+t0356,w5b,final,t0344,truncated
+t0357,w5b,final,t0343 t0346,truncated
+t0358,w5b,final,t0344 t0345,truncated
+t0359,w5b,final,t0343,truncated
+t0360,w5b,final,t0344 t0348,invalid_decision
+t0361,w6a,draft,,invalid_first_line
+t0362,w6a,draft,,invalid_first_line
+t0363,w6a,peer,t0361,check_advice
+t0364,w6a,peer,t0362,over_24_words check_advice
+t0365,w6a,peer,t0361,over_24_words check_advice
+t0366,w6a,peer,t0362,over_24_words check_advice
+t0367,w6a,final,t0362,invalid_decision
+t0368,w6a,final,t0362,invalid_decision
+t0369,w6a,final,t0362 t0366,truncated
+t0370,w6a,final,t0361,invalid_decision
+t0371,w6a,final,t0361,invalid_decision
+t0372,w6a,final,t0362 t0363,truncated
+t0373,w6a,final,t0361 t0363,truncated
+t0374,w6a,final,t0362 t0364,invalid_decision
+t0375,w6a,final,t0362 t0365,invalid_decision
+t0376,w6a,final,t0361 t0366,truncated
+t0377,w6a,final,t0361 t0365,invalid_decision
+t0378,w6a,final,t0361 t0364,truncated
+t0379,w6a,draft,,invalid_first_line
+t0380,w6a,draft,,invalid_first_line
+t0381,w6a,peer,t0379,over_24_words check_advice
+t0382,w6a,peer,t0380,over_24_words check_advice
+t0383,w6a,peer,t0379,check_advice
+t0384,w6a,peer,t0380,check_advice
+t0385,w6a,final,t0380,invalid_decision
+t0386,w6a,final,t0380 t0381,invalid_decision
+t0387,w6a,final,t0379,invalid_decision
+t0388,w6a,final,t0379 t0384,truncated
+t0389,w6a,final,t0380 t0382,invalid_decision
+t0390,w6a,final,t0380,invalid_decision
+t0391,w6a,final,t0379 t0382,invalid_decision
+t0392,w6a,final,t0379 t0383,invalid_decision
+t0393,w6a,final,t0380 t0384,truncated
+t0394,w6a,final,t0379 t0381,invalid_decision
+t0395,w6a,final,t0379,invalid_decision
+t0396,w6a,final,t0380 t0383,invalid_decision
+t0397,w6b,draft,,invalid_first_line
+t0398,w6b,draft,,invalid_first_line
+t0399,w6b,peer,t0397,over_24_words check_advice
+t0400,w6b,peer,t0398,over_24_words check_advice
+t0401,w6b,peer,t0397,check_advice
+t0402,w6b,peer,t0398,check_advice
+t0403,w6b,final,t0397 t0400,truncated
+t0404,w6b,final,t0397 t0401,truncated
+t0405,w6b,final,t0398,truncated
+t0406,w6b,final,t0397,truncated
+t0407,w6b,final,t0398 t0401,invalid_decision
+t0408,w6b,final,t0398 t0400,invalid_decision
+t0409,w6b,final,t0397,truncated
+t0410,w6b,final,t0397 t0402,truncated
+t0411,w6b,final,t0398,truncated
+t0412,w6b,final,t0398 t0402,truncated
+t0413,w6b,final,t0398 t0399,invalid_decision
+t0414,w6b,final,t0397 t0399,invalid_decision
+t0415,w6b,draft,,invalid_first_line
+t0416,w6b,draft,,invalid_first_line
+t0417,w6b,peer,t0415,over_24_words check_advice
+t0418,w6b,peer,t0416,over_24_words check_advice
+t0419,w6b,peer,t0415,check_advice
+t0420,w6b,peer,t0416,check_advice
+t0421,w6b,final,t0415 t0417,truncated
+t0422,w6b,final,t0416 t0419,truncated
+t0423,w6b,final,t0415,invalid_decision
+t0424,w6b,final,t0415,invalid_decision
+t0425,w6b,final,t0415 t0419,truncated
+t0426,w6b,final,t0416,truncated
+t0427,w6b,final,t0416 t0420,invalid_decision
+t0428,w6b,final,t0416 t0418,invalid_decision
+t0429,w6b,final,t0415 t0418,truncated
+t0430,w6b,final,t0415 t0420,invalid_decision
+t0431,w6b,final,t0416 t0417,truncated
+t0432,w6b,final,t0416,truncated

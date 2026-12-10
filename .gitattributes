@@ -1,0 +1,4 @@
+# Original evidence hashes refer to exact bytes; disable newline conversion.
+* -text
+*.pdf binary
+*.png binary

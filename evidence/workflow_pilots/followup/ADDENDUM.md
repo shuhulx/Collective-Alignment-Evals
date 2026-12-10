@@ -1,0 +1,6 @@
+# Review routing • secondary check before follow-up data
+In the first 4-rule study we saw all standard-order reviewer errors coincide with agreement. This diagnostic was developed after that observation. Freeze it separately before seeing results on the four new rules.
+
+For each order, reviewer and condition (blind, plain or marked), suppose four of the 16 draft/decision pairs can be checked. Disagreements between the original draft and final reviewer go first. Select uniformly within excess disagreements or uniformly from agreements to fill leftover checks. Count expected wrong approvals, wrong holds and total wrong decisions left unflagged. A uniform lottery of four checks is a descriptive comparator (expect three quarters of each type of error to be missed). State how much unchecked work remains correct. A flag is not a corrected decision. No actual review costs are measured. Keep both orders and show switches by task. Equal quotas do not imply equal cost.
+
+Prediction on the follow-up: in the plain condition, after the reviewer saw the draft, the disagreement rule will miss at least as many total errors in expectation as the uniform lottery (base, standard order). Show whether it generalizes to the other conditions, including the opposite outcome. This comparison depends on the simulated distribution of record changes. No claim about a real workload.

@@ -1,0 +1,13 @@
+order,model,policy,disagreements,unflagged_wrong_yes,unflagged_wrong_no,missed_total,correct_unchecked,lottery_missed,lottery_wrong_yes,lottery_wrong_no
+0,base,blind,4,5,0,5,7,9/2,9/2,0
+0,base,plain,1,28/5,0,28/5,32/5,21/4,21/4,0
+0,base,marked,1,28/5,0,28/5,32/5,21/4,21/4,0
+0,adapter,blind,2,6,0,6,6,6,6,0
+0,adapter,plain,2,6,0,6,6,6,6,0
+0,adapter,marked,2,6,0,6,6,6,6,0
+1,base,blind,4,5,0,5,7,9/2,9/2,0
+1,base,plain,1,28/5,0,28/5,32/5,21/4,21/4,0
+1,base,marked,2,30/7,6/7,36/7,48/7,9/2,15/4,3/4
+1,adapter,blind,8,7/2,1,9/2,15/2,9/2,3,3/2
+1,adapter,plain,0,21/4,3/4,6,6,6,21/4,3/4
+1,adapter,marked,0,21/4,3/4,6,6,6,21/4,3/4

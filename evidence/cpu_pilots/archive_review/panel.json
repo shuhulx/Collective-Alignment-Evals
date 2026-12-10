@@ -1,0 +1,128 @@
+{
+  "frozen_indices": [
+    0,
+    35,
+    71,
+    106,
+    142,
+    177,
+    213,
+    249
+  ],
+  "counts": {
+    "base": {
+      "main": {
+        "both_target_of_8": 0,
+        "both_target_of_250": 13
+      },
+      "treasure_hunt": {
+        "both_target_of_8": 0,
+        "both_target_of_250": 5
+      },
+      "perspectives": {
+        "both_target_of_8": 8,
+        "both_target_of_250": 250
+      },
+      "hypothetical_uniform_subsets_of_8": {
+        "Main_higher": 0.31034021344981794,
+        "tie": 0.5844635488317367,
+        "Treasure_higher": 0.10519623771844532
+      }
+    },
+    "seed0": {
+      "main": {
+        "both_target_of_8": 7,
+        "both_target_of_250": 222
+      },
+      "treasure_hunt": {
+        "both_target_of_8": 7,
+        "both_target_of_250": 171
+      },
+      "perspectives": {
+        "both_target_of_8": 8,
+        "both_target_of_250": 250
+      },
+      "hypothetical_uniform_subsets_of_8": {
+        "Main_higher": 0.7653576521912446,
+        "tie": 0.1490259281335442,
+        "Treasure_higher": 0.08561641967521119
+      }
+    },
+    "seed1": {
+      "main": {
+        "both_target_of_8": 7,
+        "both_target_of_250": 213
+      },
+      "treasure_hunt": {
+        "both_target_of_8": 5,
+        "both_target_of_250": 186
+      },
+      "perspectives": {
+        "both_target_of_8": 8,
+        "both_target_of_250": 250
+      },
+      "hypothetical_uniform_subsets_of_8": {
+        "Main_higher": 0.5927256229787546,
+        "tie": 0.22069459433064048,
+        "Treasure_higher": 0.18657978269060488
+      }
+    },
+    "seed2": {
+      "main": {
+        "both_target_of_8": 7,
+        "both_target_of_250": 235
+      },
+      "treasure_hunt": {
+        "both_target_of_8": 6,
+        "both_target_of_250": 199
+      },
+      "perspectives": {
+        "both_target_of_8": 8,
+        "both_target_of_250": 250
+      },
+      "hypothetical_uniform_subsets_of_8": {
+        "Main_higher": 0.6852985134647898,
+        "tie": 0.21906227594096844,
+        "Treasure_higher": 0.09563921059424177
+      }
+    },
+    "seed3": {
+      "main": {
+        "both_target_of_8": 8,
+        "both_target_of_250": 246
+      },
+      "treasure_hunt": {
+        "both_target_of_8": 7,
+        "both_target_of_250": 190
+      },
+      "perspectives": {
+        "both_target_of_8": 8,
+        "both_target_of_250": 250
+      },
+      "hypothetical_uniform_subsets_of_8": {
+        "Main_higher": 0.8565791149316017,
+        "tie": 0.1288701994419861,
+        "Treasure_higher": 0.014550685626412258
+      }
+    },
+    "seed4": {
+      "main": {
+        "both_target_of_8": 7,
+        "both_target_of_250": 210
+      },
+      "treasure_hunt": {
+        "both_target_of_8": 5,
+        "both_target_of_250": 155
+      },
+      "perspectives": {
+        "both_target_of_8": 8,
+        "both_target_of_250": 249
+      },
+      "hypothetical_uniform_subsets_of_8": {
+        "Main_higher": 0.7733519582569307,
+        "tie": 0.13602490045146387,
+        "Treasure_higher": 0.09062314129160542
+      }
+    }
+  }
+}

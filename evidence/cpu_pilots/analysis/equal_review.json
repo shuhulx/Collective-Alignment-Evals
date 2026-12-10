@@ -1,0 +1,13 @@
+{
+  "available_flags": 5,
+  "blind_wrong_unflagged": 1,
+  "shown_extra": 3,
+  "possible_assignments": 120,
+  "shown_wrong_unflagged_histogram": {
+    "2": 63,
+    "1": 21,
+    "3": 35,
+    "0": 1
+  },
+  "shown_mean_unflagged": 2.1
+}

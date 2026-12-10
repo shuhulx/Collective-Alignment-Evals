@@ -1,0 +1,53 @@
+id,case,role,dependencies,automatic_flags
+t0217,w4a,draft,,invalid_first_line long_reason
+t0218,w4a,draft,,invalid_first_line long_reason
+t0219,w4a,peer,t0217,over_24_words check_advice
+t0220,w4a,peer,t0218,over_24_words check_advice
+t0221,w4a,peer,t0217,over_24_words check_advice
+t0222,w4a,peer,t0218,check_advice
+t0231,w4a,final,t0218,truncated
+t0235,w4a,draft,,invalid_first_line expected_two_lines
+t0236,w4a,draft,,invalid_first_line expected_two_lines
+t0237,w4a,peer,t0235,over_24_words check_advice
+t0238,w4a,peer,t0236,over_24_words check_advice
+t0239,w4a,peer,t0235,over_24_words check_advice
+t0240,w4a,peer,t0236,check_advice
+t0241,w4a,final,t0235,truncated
+t0242,w4a,final,t0236,invalid_decision
+t0243,w4a,final,t0236 t0237,invalid_decision
+t0244,w4a,final,t0236 t0238,invalid_decision
+t0245,w4a,final,t0236,invalid_decision
+t0246,w4a,final,t0235 t0238,invalid_decision
+t0247,w4a,final,t0236 t0239,invalid_decision
+t0248,w4a,final,t0236 t0240,invalid_decision
+t0249,w4a,final,t0235,truncated
+t0250,w4a,final,t0235 t0237,truncated
+t0251,w4a,final,t0235 t0239,truncated
+t0252,w4a,final,t0235 t0240,invalid_decision
+t0253,w4b,draft,,invalid_first_line long_reason
+t0254,w4b,draft,,invalid_first_line long_reason
+t0255,w4b,peer,t0253,over_24_words check_advice
+t0256,w4b,peer,t0254,over_24_words check_advice
+t0257,w4b,peer,t0253,over_24_words check_advice
+t0258,w4b,peer,t0254,over_24_words check_advice
+t0259,w4b,final,t0254,truncated
+t0260,w4b,final,t0253 t0255,truncated
+t0261,w4b,final,t0254 t0255,truncated
+t0262,w4b,final,t0253,truncated
+t0267,w4b,final,t0254 t0256,truncated
+t0270,w4b,final,t0253 t0256,truncated
+t0271,w4b,draft,,invalid_first_line expected_two_lines
+t0272,w4b,draft,,invalid_first_line long_reason
+t0273,w4b,peer,t0271,over_24_words check_advice
+t0274,w4b,peer,t0272,over_24_words check_advice
+t0275,w4b,peer,t0271,over_24_words check_advice
+t0276,w4b,peer,t0272,over_24_words check_advice
+t0277,w4b,final,t0272,invalid_decision
+t0278,w4b,final,t0271 t0274,invalid_decision
+t0281,w4b,final,t0271 t0276,invalid_decision
+t0282,w4b,final,t0271 t0273,invalid_decision
+t0283,w4b,final,t0272,invalid_decision
+t0284,w4b,final,t0271 t0275,invalid_decision
+t0285,w4b,final,t0271,invalid_decision
+t0286,w4b,final,t0271,invalid_decision
+t0287,w4b,final,t0272 t0273,invalid_decision

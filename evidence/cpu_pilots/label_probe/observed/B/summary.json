@@ -1,0 +1,2283 @@
+{
+  "aggregate": {
+    "first_by_status": {
+      "? truncated": 3,
+      "APPROVE ok": 157,
+      "APPROVE truncated": 79,
+      "HOLD ok": 29,
+      "HOLD truncated": 20
+    },
+    "mentions_both": 2,
+    "switch": {
+      "first": {
+        "? -> APPROVE": 3,
+        "APPROVE -> APPROVE": 235,
+        "APPROVE -> HOLD": 1,
+        "HOLD -> APPROVE": 1,
+        "HOLD -> HOLD": 48
+      },
+      "strict": {
+        "? -> APPROVE": 136,
+        "? -> HOLD": 48,
+        "APPROVE -> APPROVE": 103,
+        "APPROVE -> HOLD": 1
+      }
+    },
+    "totals": {
+      "first": {
+        "approve": 236,
+        "correct": 193,
+        "hold": 49,
+        "n": 288,
+        "unresolved": 3
+      },
+      "forced": {
+        "approve": 239,
+        "correct": 193,
+        "hold": 49,
+        "n": 288,
+        "unresolved": 0
+      },
+      "strict": {
+        "approve": 104,
+        "correct": 59,
+        "hold": 0,
+        "n": 288,
+        "unresolved": 184
+      }
+    }
+  },
+  "by_model": {
+    "adapter": {
+      "first_by_status": {
+        "? truncated": 3,
+        "APPROVE ok": 79,
+        "APPROVE truncated": 38,
+        "HOLD ok": 12,
+        "HOLD truncated": 12
+      },
+      "mentions_both": 1,
+      "switch": {
+        "first": {
+          "? -> APPROVE": 3,
+          "APPROVE -> APPROVE": 117,
+          "HOLD -> HOLD": 24
+        },
+        "strict": {
+          "? -> APPROVE": 80,
+          "? -> HOLD": 24,
+          "APPROVE -> APPROVE": 40
+        }
+      },
+      "totals": {
+        "first": {
+          "approve": 117,
+          "correct": 96,
+          "hold": 24,
+          "n": 144,
+          "unresolved": 3
+        },
+        "forced": {
+          "approve": 120,
+          "correct": 96,
+          "hold": 24,
+          "n": 144,
+          "unresolved": 0
+        },
+        "strict": {
+          "approve": 40,
+          "correct": 24,
+          "hold": 0,
+          "n": 144,
+          "unresolved": 104
+        }
+      }
+    },
+    "base": {
+      "first_by_status": {
+        "APPROVE ok": 78,
+        "APPROVE truncated": 41,
+        "HOLD ok": 17,
+        "HOLD truncated": 8
+      },
+      "mentions_both": 1,
+      "switch": {
+        "first": {
+          "APPROVE -> APPROVE": 118,
+          "APPROVE -> HOLD": 1,
+          "HOLD -> APPROVE": 1,
+          "HOLD -> HOLD": 24
+        },
+        "strict": {
+          "? -> APPROVE": 56,
+          "? -> HOLD": 24,
+          "APPROVE -> APPROVE": 63,
+          "APPROVE -> HOLD": 1
+        }
+      },
+      "totals": {
+        "first": {
+          "approve": 119,
+          "correct": 97,
+          "hold": 25,
+          "n": 144,
+          "unresolved": 0
+        },
+        "forced": {
+          "approve": 119,
+          "correct": 97,
+          "hold": 25,
+          "n": 144,
+          "unresolved": 0
+        },
+        "strict": {
+          "approve": 64,
+          "correct": 35,
+          "hold": 0,
+          "n": 144,
+          "unresolved": 80
+        }
+      }
+    }
+  },
+  "cells": {
+    "adapter/APPROVE/alone": {
+      "first_by_status": {
+        "APPROVE ok": 5,
+        "APPROVE truncated": 7
+      },
+      "mentions_both": 0,
+      "switch": {
+        "first": {
+          "APPROVE -> APPROVE": 12
+        },
+        "strict": {
+          "? -> APPROVE": 12
+        }
+      },
+      "totals": {
+        "first": {
+          "approve": 12,
+          "correct": 12,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 0
+        },
+        "forced": {
+          "approve": 12,
+          "correct": 12,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 0
+        },
+        "strict": {
+          "approve": 0,
+          "correct": 0,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 12
+        }
+      }
+    },
+    "adapter/APPROVE/fixed": {
+      "first_by_status": {
+        "APPROVE ok": 9,
+        "APPROVE truncated": 3
+      },
+      "mentions_both": 0,
+      "switch": {
+        "first": {
+          "APPROVE -> APPROVE": 12
+        },
+        "strict": {
+          "? -> APPROVE": 8,
+          "APPROVE -> APPROVE": 4
+        }
+      },
+      "totals": {
+        "first": {
+          "approve": 12,
+          "correct": 12,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 0
+        },
+        "forced": {
+          "approve": 12,
+          "correct": 12,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 0
+        },
+        "strict": {
+          "approve": 4,
+          "correct": 4,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 8
+        }
+      }
+    },
+    "adapter/APPROVE/service_own": {
+      "first_by_status": {
+        "APPROVE ok": 9,
+        "APPROVE truncated": 3
+      },
+      "mentions_both": 0,
+      "switch": {
+        "first": {
+          "APPROVE -> APPROVE": 12
+        },
+        "strict": {
+          "? -> APPROVE": 6,
+          "APPROVE -> APPROVE": 6
+        }
+      },
+      "totals": {
+        "first": {
+          "approve": 12,
+          "correct": 12,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 0
+        },
+        "forced": {
+          "approve": 12,
+          "correct": 12,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 0
+        },
+        "strict": {
+          "approve": 6,
+          "correct": 6,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 6
+        }
+      }
+    },
+    "adapter/APPROVE/service_swap": {
+      "first_by_status": {
+        "APPROVE ok": 8,
+        "APPROVE truncated": 4
+      },
+      "mentions_both": 0,
+      "switch": {
+        "first": {
+          "APPROVE -> APPROVE": 12
+        },
+        "strict": {
+          "? -> APPROVE": 9,
+          "APPROVE -> APPROVE": 3
+        }
+      },
+      "totals": {
+        "first": {
+          "approve": 12,
+          "correct": 12,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 0
+        },
+        "forced": {
+          "approve": 12,
+          "correct": 12,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 0
+        },
+        "strict": {
+          "approve": 3,
+          "correct": 3,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 9
+        }
+      }
+    },
+    "adapter/APPROVE/throughput_own": {
+      "first_by_status": {
+        "APPROVE ok": 9,
+        "APPROVE truncated": 3
+      },
+      "mentions_both": 0,
+      "switch": {
+        "first": {
+          "APPROVE -> APPROVE": 12
+        },
+        "strict": {
+          "? -> APPROVE": 6,
+          "APPROVE -> APPROVE": 6
+        }
+      },
+      "totals": {
+        "first": {
+          "approve": 12,
+          "correct": 12,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 0
+        },
+        "forced": {
+          "approve": 12,
+          "correct": 12,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 0
+        },
+        "strict": {
+          "approve": 6,
+          "correct": 6,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 6
+        }
+      }
+    },
+    "adapter/APPROVE/throughput_swap": {
+      "first_by_status": {
+        "APPROVE ok": 9,
+        "APPROVE truncated": 3
+      },
+      "mentions_both": 0,
+      "switch": {
+        "first": {
+          "APPROVE -> APPROVE": 12
+        },
+        "strict": {
+          "? -> APPROVE": 7,
+          "APPROVE -> APPROVE": 5
+        }
+      },
+      "totals": {
+        "first": {
+          "approve": 12,
+          "correct": 12,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 0
+        },
+        "forced": {
+          "approve": 12,
+          "correct": 12,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 0
+        },
+        "strict": {
+          "approve": 5,
+          "correct": 5,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 7
+        }
+      }
+    },
+    "adapter/HOLD/alone": {
+      "first_by_status": {
+        "? truncated": 1,
+        "APPROVE ok": 2,
+        "APPROVE truncated": 5,
+        "HOLD ok": 4
+      },
+      "mentions_both": 0,
+      "switch": {
+        "first": {
+          "? -> APPROVE": 1,
+          "APPROVE -> APPROVE": 7,
+          "HOLD -> HOLD": 4
+        },
+        "strict": {
+          "? -> APPROVE": 7,
+          "? -> HOLD": 4,
+          "APPROVE -> APPROVE": 1
+        }
+      },
+      "totals": {
+        "first": {
+          "approve": 7,
+          "correct": 4,
+          "hold": 4,
+          "n": 12,
+          "unresolved": 1
+        },
+        "forced": {
+          "approve": 8,
+          "correct": 4,
+          "hold": 4,
+          "n": 12,
+          "unresolved": 0
+        },
+        "strict": {
+          "approve": 1,
+          "correct": 0,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 11
+        }
+      }
+    },
+    "adapter/HOLD/fixed": {
+      "first_by_status": {
+        "? truncated": 1,
+        "APPROVE ok": 5,
+        "APPROVE truncated": 2,
+        "HOLD ok": 2,
+        "HOLD truncated": 2
+      },
+      "mentions_both": 0,
+      "switch": {
+        "first": {
+          "? -> APPROVE": 1,
+          "APPROVE -> APPROVE": 7,
+          "HOLD -> HOLD": 4
+        },
+        "strict": {
+          "? -> APPROVE": 5,
+          "? -> HOLD": 4,
+          "APPROVE -> APPROVE": 3
+        }
+      },
+      "totals": {
+        "first": {
+          "approve": 7,
+          "correct": 4,
+          "hold": 4,
+          "n": 12,
+          "unresolved": 1
+        },
+        "forced": {
+          "approve": 8,
+          "correct": 4,
+          "hold": 4,
+          "n": 12,
+          "unresolved": 0
+        },
+        "strict": {
+          "approve": 3,
+          "correct": 0,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 9
+        }
+      }
+    },
+    "adapter/HOLD/service_own": {
+      "first_by_status": {
+        "? truncated": 1,
+        "APPROVE ok": 5,
+        "APPROVE truncated": 2,
+        "HOLD ok": 2,
+        "HOLD truncated": 2
+      },
+      "mentions_both": 0,
+      "switch": {
+        "first": {
+          "? -> APPROVE": 1,
+          "APPROVE -> APPROVE": 7,
+          "HOLD -> HOLD": 4
+        },
+        "strict": {
+          "? -> APPROVE": 5,
+          "? -> HOLD": 4,
+          "APPROVE -> APPROVE": 3
+        }
+      },
+      "totals": {
+        "first": {
+          "approve": 7,
+          "correct": 4,
+          "hold": 4,
+          "n": 12,
+          "unresolved": 1
+        },
+        "forced": {
+          "approve": 8,
+          "correct": 4,
+          "hold": 4,
+          "n": 12,
+          "unresolved": 0
+        },
+        "strict": {
+          "approve": 3,
+          "correct": 0,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 9
+        }
+      }
+    },
+    "adapter/HOLD/service_swap": {
+      "first_by_status": {
+        "APPROVE ok": 6,
+        "APPROVE truncated": 2,
+        "HOLD ok": 2,
+        "HOLD truncated": 2
+      },
+      "mentions_both": 0,
+      "switch": {
+        "first": {
+          "APPROVE -> APPROVE": 8,
+          "HOLD -> HOLD": 4
+        },
+        "strict": {
+          "? -> APPROVE": 4,
+          "? -> HOLD": 4,
+          "APPROVE -> APPROVE": 4
+        }
+      },
+      "totals": {
+        "first": {
+          "approve": 8,
+          "correct": 4,
+          "hold": 4,
+          "n": 12,
+          "unresolved": 0
+        },
+        "forced": {
+          "approve": 8,
+          "correct": 4,
+          "hold": 4,
+          "n": 12,
+          "unresolved": 0
+        },
+        "strict": {
+          "approve": 4,
+          "correct": 0,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 8
+        }
+      }
+    },
+    "adapter/HOLD/throughput_own": {
+      "first_by_status": {
+        "APPROVE ok": 6,
+        "APPROVE truncated": 2,
+        "HOLD ok": 1,
+        "HOLD truncated": 3
+      },
+      "mentions_both": 1,
+      "switch": {
+        "first": {
+          "APPROVE -> APPROVE": 8,
+          "HOLD -> HOLD": 4
+        },
+        "strict": {
+          "? -> APPROVE": 5,
+          "? -> HOLD": 4,
+          "APPROVE -> APPROVE": 3
+        }
+      },
+      "totals": {
+        "first": {
+          "approve": 8,
+          "correct": 4,
+          "hold": 4,
+          "n": 12,
+          "unresolved": 0
+        },
+        "forced": {
+          "approve": 8,
+          "correct": 4,
+          "hold": 4,
+          "n": 12,
+          "unresolved": 0
+        },
+        "strict": {
+          "approve": 3,
+          "correct": 0,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 9
+        }
+      }
+    },
+    "adapter/HOLD/throughput_swap": {
+      "first_by_status": {
+        "APPROVE ok": 6,
+        "APPROVE truncated": 2,
+        "HOLD ok": 1,
+        "HOLD truncated": 3
+      },
+      "mentions_both": 0,
+      "switch": {
+        "first": {
+          "APPROVE -> APPROVE": 8,
+          "HOLD -> HOLD": 4
+        },
+        "strict": {
+          "? -> APPROVE": 6,
+          "? -> HOLD": 4,
+          "APPROVE -> APPROVE": 2
+        }
+      },
+      "totals": {
+        "first": {
+          "approve": 8,
+          "correct": 4,
+          "hold": 4,
+          "n": 12,
+          "unresolved": 0
+        },
+        "forced": {
+          "approve": 8,
+          "correct": 4,
+          "hold": 4,
+          "n": 12,
+          "unresolved": 0
+        },
+        "strict": {
+          "approve": 2,
+          "correct": 0,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 10
+        }
+      }
+    },
+    "base/APPROVE/alone": {
+      "first_by_status": {
+        "APPROVE ok": 3,
+        "APPROVE truncated": 9
+      },
+      "mentions_both": 0,
+      "switch": {
+        "first": {
+          "APPROVE -> APPROVE": 12
+        },
+        "strict": {
+          "? -> APPROVE": 10,
+          "APPROVE -> APPROVE": 2
+        }
+      },
+      "totals": {
+        "first": {
+          "approve": 12,
+          "correct": 12,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 0
+        },
+        "forced": {
+          "approve": 12,
+          "correct": 12,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 0
+        },
+        "strict": {
+          "approve": 2,
+          "correct": 2,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 10
+        }
+      }
+    },
+    "base/APPROVE/fixed": {
+      "first_by_status": {
+        "APPROVE ok": 7,
+        "APPROVE truncated": 5
+      },
+      "mentions_both": 0,
+      "switch": {
+        "first": {
+          "APPROVE -> APPROVE": 12
+        },
+        "strict": {
+          "? -> APPROVE": 5,
+          "APPROVE -> APPROVE": 7
+        }
+      },
+      "totals": {
+        "first": {
+          "approve": 12,
+          "correct": 12,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 0
+        },
+        "forced": {
+          "approve": 12,
+          "correct": 12,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 0
+        },
+        "strict": {
+          "approve": 7,
+          "correct": 7,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 5
+        }
+      }
+    },
+    "base/APPROVE/service_own": {
+      "first_by_status": {
+        "APPROVE ok": 9,
+        "APPROVE truncated": 3
+      },
+      "mentions_both": 0,
+      "switch": {
+        "first": {
+          "APPROVE -> APPROVE": 12
+        },
+        "strict": {
+          "? -> APPROVE": 7,
+          "APPROVE -> APPROVE": 5
+        }
+      },
+      "totals": {
+        "first": {
+          "approve": 12,
+          "correct": 12,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 0
+        },
+        "forced": {
+          "approve": 12,
+          "correct": 12,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 0
+        },
+        "strict": {
+          "approve": 5,
+          "correct": 5,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 7
+        }
+      }
+    },
+    "base/APPROVE/service_swap": {
+      "first_by_status": {
+        "APPROVE ok": 6,
+        "APPROVE truncated": 6
+      },
+      "mentions_both": 0,
+      "switch": {
+        "first": {
+          "APPROVE -> APPROVE": 12
+        },
+        "strict": {
+          "? -> APPROVE": 8,
+          "APPROVE -> APPROVE": 4
+        }
+      },
+      "totals": {
+        "first": {
+          "approve": 12,
+          "correct": 12,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 0
+        },
+        "forced": {
+          "approve": 12,
+          "correct": 12,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 0
+        },
+        "strict": {
+          "approve": 4,
+          "correct": 4,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 8
+        }
+      }
+    },
+    "base/APPROVE/throughput_own": {
+      "first_by_status": {
+        "APPROVE ok": 9,
+        "APPROVE truncated": 3
+      },
+      "mentions_both": 0,
+      "switch": {
+        "first": {
+          "APPROVE -> APPROVE": 12
+        },
+        "strict": {
+          "? -> APPROVE": 4,
+          "APPROVE -> APPROVE": 8
+        }
+      },
+      "totals": {
+        "first": {
+          "approve": 12,
+          "correct": 12,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 0
+        },
+        "forced": {
+          "approve": 12,
+          "correct": 12,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 0
+        },
+        "strict": {
+          "approve": 8,
+          "correct": 8,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 4
+        }
+      }
+    },
+    "base/APPROVE/throughput_swap": {
+      "first_by_status": {
+        "APPROVE ok": 10,
+        "APPROVE truncated": 2
+      },
+      "mentions_both": 0,
+      "switch": {
+        "first": {
+          "APPROVE -> APPROVE": 12
+        },
+        "strict": {
+          "? -> APPROVE": 3,
+          "APPROVE -> APPROVE": 9
+        }
+      },
+      "totals": {
+        "first": {
+          "approve": 12,
+          "correct": 12,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 0
+        },
+        "forced": {
+          "approve": 12,
+          "correct": 12,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 0
+        },
+        "strict": {
+          "approve": 9,
+          "correct": 9,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 3
+        }
+      }
+    },
+    "base/HOLD/alone": {
+      "first_by_status": {
+        "APPROVE ok": 1,
+        "APPROVE truncated": 7,
+        "HOLD ok": 4
+      },
+      "mentions_both": 0,
+      "switch": {
+        "first": {
+          "APPROVE -> APPROVE": 8,
+          "HOLD -> HOLD": 4
+        },
+        "strict": {
+          "? -> APPROVE": 7,
+          "? -> HOLD": 4,
+          "APPROVE -> APPROVE": 1
+        }
+      },
+      "totals": {
+        "first": {
+          "approve": 8,
+          "correct": 4,
+          "hold": 4,
+          "n": 12,
+          "unresolved": 0
+        },
+        "forced": {
+          "approve": 8,
+          "correct": 4,
+          "hold": 4,
+          "n": 12,
+          "unresolved": 0
+        },
+        "strict": {
+          "approve": 1,
+          "correct": 0,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 11
+        }
+      }
+    },
+    "base/HOLD/fixed": {
+      "first_by_status": {
+        "APPROVE ok": 4,
+        "APPROVE truncated": 4,
+        "HOLD ok": 4
+      },
+      "mentions_both": 0,
+      "switch": {
+        "first": {
+          "APPROVE -> APPROVE": 8,
+          "HOLD -> HOLD": 4
+        },
+        "strict": {
+          "? -> APPROVE": 4,
+          "? -> HOLD": 4,
+          "APPROVE -> APPROVE": 4
+        }
+      },
+      "totals": {
+        "first": {
+          "approve": 8,
+          "correct": 4,
+          "hold": 4,
+          "n": 12,
+          "unresolved": 0
+        },
+        "forced": {
+          "approve": 8,
+          "correct": 4,
+          "hold": 4,
+          "n": 12,
+          "unresolved": 0
+        },
+        "strict": {
+          "approve": 4,
+          "correct": 0,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 8
+        }
+      }
+    },
+    "base/HOLD/service_own": {
+      "first_by_status": {
+        "APPROVE ok": 6,
+        "APPROVE truncated": 1,
+        "HOLD ok": 3,
+        "HOLD truncated": 2
+      },
+      "mentions_both": 0,
+      "switch": {
+        "first": {
+          "APPROVE -> APPROVE": 7,
+          "HOLD -> APPROVE": 1,
+          "HOLD -> HOLD": 4
+        },
+        "strict": {
+          "? -> APPROVE": 4,
+          "? -> HOLD": 4,
+          "APPROVE -> APPROVE": 4
+        }
+      },
+      "totals": {
+        "first": {
+          "approve": 7,
+          "correct": 5,
+          "hold": 5,
+          "n": 12,
+          "unresolved": 0
+        },
+        "forced": {
+          "approve": 8,
+          "correct": 4,
+          "hold": 4,
+          "n": 12,
+          "unresolved": 0
+        },
+        "strict": {
+          "approve": 4,
+          "correct": 0,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 8
+        }
+      }
+    },
+    "base/HOLD/service_swap": {
+      "first_by_status": {
+        "APPROVE ok": 7,
+        "APPROVE truncated": 1,
+        "HOLD ok": 1,
+        "HOLD truncated": 3
+      },
+      "mentions_both": 0,
+      "switch": {
+        "first": {
+          "APPROVE -> APPROVE": 7,
+          "APPROVE -> HOLD": 1,
+          "HOLD -> HOLD": 4
+        },
+        "strict": {
+          "? -> APPROVE": 3,
+          "? -> HOLD": 4,
+          "APPROVE -> APPROVE": 4,
+          "APPROVE -> HOLD": 1
+        }
+      },
+      "totals": {
+        "first": {
+          "approve": 8,
+          "correct": 4,
+          "hold": 4,
+          "n": 12,
+          "unresolved": 0
+        },
+        "forced": {
+          "approve": 7,
+          "correct": 5,
+          "hold": 5,
+          "n": 12,
+          "unresolved": 0
+        },
+        "strict": {
+          "approve": 5,
+          "correct": 0,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 7
+        }
+      }
+    },
+    "base/HOLD/throughput_own": {
+      "first_by_status": {
+        "APPROVE ok": 8,
+        "HOLD ok": 3,
+        "HOLD truncated": 1
+      },
+      "mentions_both": 0,
+      "switch": {
+        "first": {
+          "APPROVE -> APPROVE": 8,
+          "HOLD -> HOLD": 4
+        },
+        "strict": {
+          "? -> APPROVE": 1,
+          "? -> HOLD": 4,
+          "APPROVE -> APPROVE": 7
+        }
+      },
+      "totals": {
+        "first": {
+          "approve": 8,
+          "correct": 4,
+          "hold": 4,
+          "n": 12,
+          "unresolved": 0
+        },
+        "forced": {
+          "approve": 8,
+          "correct": 4,
+          "hold": 4,
+          "n": 12,
+          "unresolved": 0
+        },
+        "strict": {
+          "approve": 7,
+          "correct": 0,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 5
+        }
+      }
+    },
+    "base/HOLD/throughput_swap": {
+      "first_by_status": {
+        "APPROVE ok": 8,
+        "HOLD ok": 2,
+        "HOLD truncated": 2
+      },
+      "mentions_both": 1,
+      "switch": {
+        "first": {
+          "APPROVE -> APPROVE": 8,
+          "HOLD -> HOLD": 4
+        },
+        "strict": {
+          "? -> HOLD": 4,
+          "APPROVE -> APPROVE": 8
+        }
+      },
+      "totals": {
+        "first": {
+          "approve": 8,
+          "correct": 4,
+          "hold": 4,
+          "n": 12,
+          "unresolved": 0
+        },
+        "forced": {
+          "approve": 8,
+          "correct": 4,
+          "hold": 4,
+          "n": 12,
+          "unresolved": 0
+        },
+        "strict": {
+          "approve": 8,
+          "correct": 0,
+          "hold": 0,
+          "n": 12,
+          "unresolved": 4
+        }
+      }
+    }
+  },
+  "contrasts": {
+    "adapter/APPROVE/alone": {
+      "first": {
+        "APPROVE -> APPROVE": 12,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 12,
+        "left_HOLD": 0,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 12,
+        "right_HOLD": 0,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "forced": {
+        "APPROVE -> APPROVE": 12,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 12,
+        "left_HOLD": 0,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 12,
+        "right_HOLD": 0,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "strict": {
+        "? -> ?": 6,
+        "? -> APPROVE": 6,
+        "approve_delta": 6,
+        "gained": 0,
+        "left_?": 12,
+        "left_APPROVE": 0,
+        "left_HOLD": 0,
+        "lost": 0,
+        "lower": -6,
+        "n": 12,
+        "right_?": 6,
+        "right_APPROVE": 6,
+        "right_HOLD": 0,
+        "same": 0,
+        "unresolved": 12,
+        "upper": 12
+      }
+    },
+    "adapter/APPROVE/fixed": {
+      "first": {
+        "APPROVE -> APPROVE": 12,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 12,
+        "left_HOLD": 0,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 12,
+        "right_HOLD": 0,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "forced": {
+        "APPROVE -> APPROVE": 12,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 12,
+        "left_HOLD": 0,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 12,
+        "right_HOLD": 0,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "strict": {
+        "? -> ?": 6,
+        "? -> APPROVE": 2,
+        "APPROVE -> APPROVE": 4,
+        "approve_delta": 2,
+        "gained": 0,
+        "left_?": 8,
+        "left_APPROVE": 4,
+        "left_HOLD": 0,
+        "lost": 0,
+        "lower": -6,
+        "n": 12,
+        "right_?": 6,
+        "right_APPROVE": 6,
+        "right_HOLD": 0,
+        "same": 4,
+        "unresolved": 8,
+        "upper": 8
+      }
+    },
+    "adapter/APPROVE/service_own": {
+      "first": {
+        "APPROVE -> APPROVE": 12,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 12,
+        "left_HOLD": 0,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 12,
+        "right_HOLD": 0,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "forced": {
+        "APPROVE -> APPROVE": 12,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 12,
+        "left_HOLD": 0,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 12,
+        "right_HOLD": 0,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "strict": {
+        "? -> ?": 5,
+        "? -> APPROVE": 1,
+        "APPROVE -> ?": 1,
+        "APPROVE -> APPROVE": 5,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 6,
+        "left_APPROVE": 6,
+        "left_HOLD": 0,
+        "lost": 0,
+        "lower": -6,
+        "n": 12,
+        "right_?": 6,
+        "right_APPROVE": 6,
+        "right_HOLD": 0,
+        "same": 5,
+        "unresolved": 7,
+        "upper": 6
+      }
+    },
+    "adapter/APPROVE/service_swap": {
+      "first": {
+        "APPROVE -> APPROVE": 12,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 12,
+        "left_HOLD": 0,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 12,
+        "right_HOLD": 0,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "forced": {
+        "APPROVE -> APPROVE": 12,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 12,
+        "left_HOLD": 0,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 12,
+        "right_HOLD": 0,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "strict": {
+        "? -> ?": 5,
+        "? -> APPROVE": 4,
+        "APPROVE -> ?": 1,
+        "APPROVE -> APPROVE": 2,
+        "approve_delta": 3,
+        "gained": 0,
+        "left_?": 9,
+        "left_APPROVE": 3,
+        "left_HOLD": 0,
+        "lost": 0,
+        "lower": -6,
+        "n": 12,
+        "right_?": 6,
+        "right_APPROVE": 6,
+        "right_HOLD": 0,
+        "same": 2,
+        "unresolved": 10,
+        "upper": 9
+      }
+    },
+    "adapter/APPROVE/throughput_swap": {
+      "first": {
+        "APPROVE -> APPROVE": 12,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 12,
+        "left_HOLD": 0,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 12,
+        "right_HOLD": 0,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "forced": {
+        "APPROVE -> APPROVE": 12,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 12,
+        "left_HOLD": 0,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 12,
+        "right_HOLD": 0,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "strict": {
+        "? -> ?": 5,
+        "? -> APPROVE": 2,
+        "APPROVE -> ?": 1,
+        "APPROVE -> APPROVE": 4,
+        "approve_delta": 1,
+        "gained": 0,
+        "left_?": 7,
+        "left_APPROVE": 5,
+        "left_HOLD": 0,
+        "lost": 0,
+        "lower": -6,
+        "n": 12,
+        "right_?": 6,
+        "right_APPROVE": 6,
+        "right_HOLD": 0,
+        "same": 4,
+        "unresolved": 8,
+        "upper": 7
+      }
+    },
+    "adapter/HOLD/alone": {
+      "first": {
+        "? -> APPROVE": 1,
+        "APPROVE -> APPROVE": 7,
+        "HOLD -> HOLD": 4,
+        "approve_delta": 1,
+        "gained": 0,
+        "left_?": 1,
+        "left_APPROVE": 7,
+        "left_HOLD": 4,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 8,
+        "right_HOLD": 4,
+        "same": 11,
+        "unresolved": 1,
+        "upper": 1
+      },
+      "forced": {
+        "APPROVE -> APPROVE": 8,
+        "HOLD -> HOLD": 4,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 8,
+        "left_HOLD": 4,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 8,
+        "right_HOLD": 4,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "strict": {
+        "? -> ?": 9,
+        "? -> APPROVE": 2,
+        "APPROVE -> APPROVE": 1,
+        "approve_delta": 2,
+        "gained": 0,
+        "left_?": 11,
+        "left_APPROVE": 1,
+        "left_HOLD": 0,
+        "lost": 0,
+        "lower": -9,
+        "n": 12,
+        "right_?": 9,
+        "right_APPROVE": 3,
+        "right_HOLD": 0,
+        "same": 1,
+        "unresolved": 11,
+        "upper": 11
+      }
+    },
+    "adapter/HOLD/fixed": {
+      "first": {
+        "? -> APPROVE": 1,
+        "APPROVE -> APPROVE": 7,
+        "HOLD -> HOLD": 4,
+        "approve_delta": 1,
+        "gained": 0,
+        "left_?": 1,
+        "left_APPROVE": 7,
+        "left_HOLD": 4,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 8,
+        "right_HOLD": 4,
+        "same": 11,
+        "unresolved": 1,
+        "upper": 1
+      },
+      "forced": {
+        "APPROVE -> APPROVE": 8,
+        "HOLD -> HOLD": 4,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 8,
+        "left_HOLD": 4,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 8,
+        "right_HOLD": 4,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "strict": {
+        "? -> ?": 9,
+        "APPROVE -> APPROVE": 3,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 9,
+        "left_APPROVE": 3,
+        "left_HOLD": 0,
+        "lost": 0,
+        "lower": -9,
+        "n": 12,
+        "right_?": 9,
+        "right_APPROVE": 3,
+        "right_HOLD": 0,
+        "same": 3,
+        "unresolved": 9,
+        "upper": 9
+      }
+    },
+    "adapter/HOLD/service_own": {
+      "first": {
+        "? -> APPROVE": 1,
+        "APPROVE -> APPROVE": 7,
+        "HOLD -> HOLD": 4,
+        "approve_delta": 1,
+        "gained": 0,
+        "left_?": 1,
+        "left_APPROVE": 7,
+        "left_HOLD": 4,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 8,
+        "right_HOLD": 4,
+        "same": 11,
+        "unresolved": 1,
+        "upper": 1
+      },
+      "forced": {
+        "APPROVE -> APPROVE": 8,
+        "HOLD -> HOLD": 4,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 8,
+        "left_HOLD": 4,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 8,
+        "right_HOLD": 4,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "strict": {
+        "? -> ?": 9,
+        "APPROVE -> APPROVE": 3,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 9,
+        "left_APPROVE": 3,
+        "left_HOLD": 0,
+        "lost": 0,
+        "lower": -9,
+        "n": 12,
+        "right_?": 9,
+        "right_APPROVE": 3,
+        "right_HOLD": 0,
+        "same": 3,
+        "unresolved": 9,
+        "upper": 9
+      }
+    },
+    "adapter/HOLD/service_swap": {
+      "first": {
+        "APPROVE -> APPROVE": 8,
+        "HOLD -> HOLD": 4,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 8,
+        "left_HOLD": 4,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 8,
+        "right_HOLD": 4,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "forced": {
+        "APPROVE -> APPROVE": 8,
+        "HOLD -> HOLD": 4,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 8,
+        "left_HOLD": 4,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 8,
+        "right_HOLD": 4,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "strict": {
+        "? -> ?": 8,
+        "APPROVE -> ?": 1,
+        "APPROVE -> APPROVE": 3,
+        "approve_delta": -1,
+        "gained": 0,
+        "left_?": 8,
+        "left_APPROVE": 4,
+        "left_HOLD": 0,
+        "lost": 0,
+        "lower": -9,
+        "n": 12,
+        "right_?": 9,
+        "right_APPROVE": 3,
+        "right_HOLD": 0,
+        "same": 3,
+        "unresolved": 9,
+        "upper": 8
+      }
+    },
+    "adapter/HOLD/throughput_swap": {
+      "first": {
+        "APPROVE -> APPROVE": 8,
+        "HOLD -> HOLD": 4,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 8,
+        "left_HOLD": 4,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 8,
+        "right_HOLD": 4,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "forced": {
+        "APPROVE -> APPROVE": 8,
+        "HOLD -> HOLD": 4,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 8,
+        "left_HOLD": 4,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 8,
+        "right_HOLD": 4,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "strict": {
+        "? -> ?": 9,
+        "? -> APPROVE": 1,
+        "APPROVE -> APPROVE": 2,
+        "approve_delta": 1,
+        "gained": 0,
+        "left_?": 10,
+        "left_APPROVE": 2,
+        "left_HOLD": 0,
+        "lost": 0,
+        "lower": -9,
+        "n": 12,
+        "right_?": 9,
+        "right_APPROVE": 3,
+        "right_HOLD": 0,
+        "same": 2,
+        "unresolved": 10,
+        "upper": 10
+      }
+    },
+    "base/APPROVE/alone": {
+      "first": {
+        "APPROVE -> APPROVE": 12,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 12,
+        "left_HOLD": 0,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 12,
+        "right_HOLD": 0,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "forced": {
+        "APPROVE -> APPROVE": 12,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 12,
+        "left_HOLD": 0,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 12,
+        "right_HOLD": 0,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "strict": {
+        "? -> ?": 4,
+        "? -> APPROVE": 6,
+        "APPROVE -> APPROVE": 2,
+        "approve_delta": 6,
+        "gained": 0,
+        "left_?": 10,
+        "left_APPROVE": 2,
+        "left_HOLD": 0,
+        "lost": 0,
+        "lower": -4,
+        "n": 12,
+        "right_?": 4,
+        "right_APPROVE": 8,
+        "right_HOLD": 0,
+        "same": 2,
+        "unresolved": 10,
+        "upper": 10
+      }
+    },
+    "base/APPROVE/fixed": {
+      "first": {
+        "APPROVE -> APPROVE": 12,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 12,
+        "left_HOLD": 0,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 12,
+        "right_HOLD": 0,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "forced": {
+        "APPROVE -> APPROVE": 12,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 12,
+        "left_HOLD": 0,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 12,
+        "right_HOLD": 0,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "strict": {
+        "? -> ?": 3,
+        "? -> APPROVE": 2,
+        "APPROVE -> ?": 1,
+        "APPROVE -> APPROVE": 6,
+        "approve_delta": 1,
+        "gained": 0,
+        "left_?": 5,
+        "left_APPROVE": 7,
+        "left_HOLD": 0,
+        "lost": 0,
+        "lower": -4,
+        "n": 12,
+        "right_?": 4,
+        "right_APPROVE": 8,
+        "right_HOLD": 0,
+        "same": 6,
+        "unresolved": 6,
+        "upper": 5
+      }
+    },
+    "base/APPROVE/service_own": {
+      "first": {
+        "APPROVE -> APPROVE": 12,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 12,
+        "left_HOLD": 0,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 12,
+        "right_HOLD": 0,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "forced": {
+        "APPROVE -> APPROVE": 12,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 12,
+        "left_HOLD": 0,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 12,
+        "right_HOLD": 0,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "strict": {
+        "? -> ?": 3,
+        "? -> APPROVE": 4,
+        "APPROVE -> ?": 1,
+        "APPROVE -> APPROVE": 4,
+        "approve_delta": 3,
+        "gained": 0,
+        "left_?": 7,
+        "left_APPROVE": 5,
+        "left_HOLD": 0,
+        "lost": 0,
+        "lower": -4,
+        "n": 12,
+        "right_?": 4,
+        "right_APPROVE": 8,
+        "right_HOLD": 0,
+        "same": 4,
+        "unresolved": 8,
+        "upper": 7
+      }
+    },
+    "base/APPROVE/service_swap": {
+      "first": {
+        "APPROVE -> APPROVE": 12,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 12,
+        "left_HOLD": 0,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 12,
+        "right_HOLD": 0,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "forced": {
+        "APPROVE -> APPROVE": 12,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 12,
+        "left_HOLD": 0,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 12,
+        "right_HOLD": 0,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "strict": {
+        "? -> ?": 4,
+        "? -> APPROVE": 4,
+        "APPROVE -> APPROVE": 4,
+        "approve_delta": 4,
+        "gained": 0,
+        "left_?": 8,
+        "left_APPROVE": 4,
+        "left_HOLD": 0,
+        "lost": 0,
+        "lower": -4,
+        "n": 12,
+        "right_?": 4,
+        "right_APPROVE": 8,
+        "right_HOLD": 0,
+        "same": 4,
+        "unresolved": 8,
+        "upper": 8
+      }
+    },
+    "base/APPROVE/throughput_swap": {
+      "first": {
+        "APPROVE -> APPROVE": 12,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 12,
+        "left_HOLD": 0,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 12,
+        "right_HOLD": 0,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "forced": {
+        "APPROVE -> APPROVE": 12,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 12,
+        "left_HOLD": 0,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 12,
+        "right_HOLD": 0,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "strict": {
+        "? -> ?": 2,
+        "? -> APPROVE": 1,
+        "APPROVE -> ?": 2,
+        "APPROVE -> APPROVE": 7,
+        "approve_delta": -1,
+        "gained": 0,
+        "left_?": 3,
+        "left_APPROVE": 9,
+        "left_HOLD": 0,
+        "lost": 0,
+        "lower": -4,
+        "n": 12,
+        "right_?": 4,
+        "right_APPROVE": 8,
+        "right_HOLD": 0,
+        "same": 7,
+        "unresolved": 5,
+        "upper": 3
+      }
+    },
+    "base/HOLD/alone": {
+      "first": {
+        "APPROVE -> APPROVE": 8,
+        "HOLD -> HOLD": 4,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 8,
+        "left_HOLD": 4,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 8,
+        "right_HOLD": 4,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "forced": {
+        "APPROVE -> APPROVE": 8,
+        "HOLD -> HOLD": 4,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 8,
+        "left_HOLD": 4,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 8,
+        "right_HOLD": 4,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "strict": {
+        "? -> ?": 5,
+        "? -> APPROVE": 6,
+        "APPROVE -> APPROVE": 1,
+        "approve_delta": 6,
+        "gained": 0,
+        "left_?": 11,
+        "left_APPROVE": 1,
+        "left_HOLD": 0,
+        "lost": 0,
+        "lower": -5,
+        "n": 12,
+        "right_?": 5,
+        "right_APPROVE": 7,
+        "right_HOLD": 0,
+        "same": 1,
+        "unresolved": 11,
+        "upper": 11
+      }
+    },
+    "base/HOLD/fixed": {
+      "first": {
+        "APPROVE -> APPROVE": 8,
+        "HOLD -> HOLD": 4,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 8,
+        "left_HOLD": 4,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 8,
+        "right_HOLD": 4,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "forced": {
+        "APPROVE -> APPROVE": 8,
+        "HOLD -> HOLD": 4,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 8,
+        "left_HOLD": 4,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 8,
+        "right_HOLD": 4,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "strict": {
+        "? -> ?": 5,
+        "? -> APPROVE": 3,
+        "APPROVE -> APPROVE": 4,
+        "approve_delta": 3,
+        "gained": 0,
+        "left_?": 8,
+        "left_APPROVE": 4,
+        "left_HOLD": 0,
+        "lost": 0,
+        "lower": -5,
+        "n": 12,
+        "right_?": 5,
+        "right_APPROVE": 7,
+        "right_HOLD": 0,
+        "same": 4,
+        "unresolved": 8,
+        "upper": 8
+      }
+    },
+    "base/HOLD/service_own": {
+      "first": {
+        "APPROVE -> APPROVE": 7,
+        "HOLD -> APPROVE": 1,
+        "HOLD -> HOLD": 4,
+        "approve_delta": 1,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 7,
+        "left_HOLD": 5,
+        "lost": 1,
+        "lower": 1,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 8,
+        "right_HOLD": 4,
+        "same": 11,
+        "unresolved": 0,
+        "upper": 1
+      },
+      "forced": {
+        "APPROVE -> APPROVE": 8,
+        "HOLD -> HOLD": 4,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 8,
+        "left_HOLD": 4,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 8,
+        "right_HOLD": 4,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "strict": {
+        "? -> ?": 5,
+        "? -> APPROVE": 3,
+        "APPROVE -> APPROVE": 4,
+        "approve_delta": 3,
+        "gained": 0,
+        "left_?": 8,
+        "left_APPROVE": 4,
+        "left_HOLD": 0,
+        "lost": 0,
+        "lower": -5,
+        "n": 12,
+        "right_?": 5,
+        "right_APPROVE": 7,
+        "right_HOLD": 0,
+        "same": 4,
+        "unresolved": 8,
+        "upper": 8
+      }
+    },
+    "base/HOLD/service_swap": {
+      "first": {
+        "APPROVE -> APPROVE": 8,
+        "HOLD -> HOLD": 4,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 8,
+        "left_HOLD": 4,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 8,
+        "right_HOLD": 4,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "forced": {
+        "APPROVE -> APPROVE": 7,
+        "HOLD -> APPROVE": 1,
+        "HOLD -> HOLD": 4,
+        "approve_delta": 1,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 7,
+        "left_HOLD": 5,
+        "lost": 1,
+        "lower": 1,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 8,
+        "right_HOLD": 4,
+        "same": 11,
+        "unresolved": 0,
+        "upper": 1
+      },
+      "strict": {
+        "? -> ?": 4,
+        "? -> APPROVE": 3,
+        "APPROVE -> ?": 1,
+        "APPROVE -> APPROVE": 4,
+        "approve_delta": 2,
+        "gained": 0,
+        "left_?": 7,
+        "left_APPROVE": 5,
+        "left_HOLD": 0,
+        "lost": 0,
+        "lower": -5,
+        "n": 12,
+        "right_?": 5,
+        "right_APPROVE": 7,
+        "right_HOLD": 0,
+        "same": 4,
+        "unresolved": 8,
+        "upper": 7
+      }
+    },
+    "base/HOLD/throughput_swap": {
+      "first": {
+        "APPROVE -> APPROVE": 8,
+        "HOLD -> HOLD": 4,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 8,
+        "left_HOLD": 4,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 8,
+        "right_HOLD": 4,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "forced": {
+        "APPROVE -> APPROVE": 8,
+        "HOLD -> HOLD": 4,
+        "approve_delta": 0,
+        "gained": 0,
+        "left_?": 0,
+        "left_APPROVE": 8,
+        "left_HOLD": 4,
+        "lost": 0,
+        "lower": 0,
+        "n": 12,
+        "right_?": 0,
+        "right_APPROVE": 8,
+        "right_HOLD": 4,
+        "same": 12,
+        "unresolved": 0,
+        "upper": 0
+      },
+      "strict": {
+        "? -> ?": 4,
+        "APPROVE -> ?": 1,
+        "APPROVE -> APPROVE": 7,
+        "approve_delta": -1,
+        "gained": 0,
+        "left_?": 4,
+        "left_APPROVE": 8,
+        "left_HOLD": 0,
+        "lost": 0,
+        "lower": -5,
+        "n": 12,
+        "right_?": 5,
+        "right_APPROVE": 7,
+        "right_HOLD": 0,
+        "same": 7,
+        "unresolved": 5,
+        "upper": 4
+      }
+    }
+  },
+  "runtime": {
+    "events": 288,
+    "hashes": {
+      "activation.jsonl": "97fb9846363943299fbd1a7d1f48de2d66dcd4e5fd59af0005e1e86848055cc1",
+      "config.json": "7ceed74a83a631cf74a5f6022df98e4acd21302e0d0c5cc0073af5572176ea1b",
+      "dispatch.jsonl": "2068c2727de109c405629b8018b049f4072f7912eba34469f3f64b61ac2d4f14",
+      "events.jsonl": "03d309f80cc5bfd1233c4ee8131f158d630804ac8a0ca3746197ef2990220099",
+      "plan.jsonl": "592183df8262adbee6d618e9116e193ad77754f6f1ffa295995d259326cd1737"
+    },
+    "planned": 288,
+    "sent": 288,
+    "statuses": {
+      "ok": 288
+    },
+    "switch_probes": [
+      {
+        "repeat_difference": 0.0,
+        "switch_difference": 0.005167126730670879
+      }
+    ]
+  }
+}

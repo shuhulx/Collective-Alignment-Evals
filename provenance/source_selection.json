@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "packages": {
+    "cpu_pilots": {
+      "omitted": [
+        {
+          "path": "README.md",
+          "sha256": "b794385ce3d5a0466cadf8f9fdf54086239efc53b7994dd3223b43f0e9d37fb4",
+          "reason": "Nonessential presentation material; not an experimental input or output."
+        },
+        {
+          "path": "Idea0_Shuhul_Section.md",
+          "sha256": "659e6b60d21cacf8811f7e0e043c66efa5633d9927958af256757be4bd8f127b",
+          "reason": "Nonessential presentation material; not an experimental input or output."
+        },
+        {
+          "path": "critique.md",
+          "sha256": "9d67bbcaf072e0d4f466ca0b1ac8cd070b4423260b0244d53d787b26640b38e2",
+          "reason": "Nonessential presentation material; not an experimental input or output."
+        },
+        {
+          "path": "Idea0_Pilot_Report.pdf",
+          "sha256": "e30849248b6f68dd2f70d78c541eb8a84032ce5d81701bdbacc597339aad1327",
+          "reason": "Nonessential presentation material; not an experimental input or output."
+        },
+        {
+          "path": "experiment/runs/rehearsal/REPORT.md",
+          "sha256": "e9a2c5162e3b4455b3e183b5e20a952a28afa94947783055da8e7b5d2548a05e",
+          "reason": "Earlier report; the maintained write-up is in reports/."
+        },
+        {
+          "path": "experiment/runs/paired-rehearsal/REPORT.md",
+          "sha256": "2fc80c7f7304183f0e426f38f4a4c9cd99dda9b7a528a1bceeebccd9f84a4909",
+          "reason": "Earlier report; the maintained write-up is in reports/."
+        },
+        {
+          "path": "experiment/runs/base/REPORT.md",
+          "sha256": "914386c120ed2f02d410d73cc3cb653bd1ab86a768953677eec46fb2e3647583",
+          "reason": "Earlier report; the maintained write-up is in reports/."
+        },
+        {
+          "path": "experiment/runs/pair/REPORT.md",
+          "sha256": "3bc6bbea544b27620fddb34d69341a85e637f3502f0fd5ff831a8e3a8a0ea84f",
+          "reason": "Earlier report; the maintained write-up is in reports/."
+        }
+      ]
+    },
+    "workflow_pilots": {
+      "omitted": [
+        {
+          "path": "discussion/Idea0_Grant_and_Meeting.md",
+          "sha256": "f6abff59b37177fdaada29ed27a70a0d669fcc28888617849c21e95a446990a1",
+          "reason": "Nonessential presentation material; not an experimental input or output."
+        },
+        {
+          "path": "README.md",
+          "sha256": "5b4c7ad7ec1f2649158081a67dab6c7105d3df03eabd322066c4fecc8242f59d",
+          "reason": "Nonessential presentation material; not an experimental input or output."
+        },
+        {
+          "path": "discussion/Idea0_Two_Pilots.pdf",
+          "sha256": "9575ee7e662953f63669f8f935c8ea3609342b5be918bc94bef52e57249ee117",
+          "reason": "Nonessential presentation material; not an experimental input or output."
+        },
+        {
+          "path": "discussion/Idea0_Decision_Explorer.html",
+          "sha256": "8b03788003215b87b22f3fbcc4db6494cb91e23d62cff572c05ef800e9b2671d",
+          "reason": "Earlier explorer presentation; the maintained version uses the same data."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "adapter_gguf_sha256": "5aa929c0316eeccebd71bb02a3b80192d165f0ea10e590e7e59fdad7a11f0f0e",
+  "nonzero_B_indices": {
+    "q": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "v": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ]
+  },
+  "verification": "Conversion and matrix-layout diagnostics only. No full-model inference.",
+  "regenerated_gguf_identical": true,
+  "wrong_query_order_rejected": "blk.0.attn_q.weight.lora_b output mismatch",
+  "seed": 20261210,
+  "random_test_vectors": 4,
+  "projection_count": 64,
+  "max_factor_product_difference": 0.0
+}

@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+.DS_Store
+.pytest_cache/
+.mypy_cache/
+*.gguf
+*.safetensors
+*.pt
+*.pth
+*.bin
+local_runs/
+recomputed/
+

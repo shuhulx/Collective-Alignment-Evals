@@ -1,0 +1,13 @@
+{
+  "same": 9,
+  "blind_auto_correct": 6,
+  "blind_correct": 9,
+  "shown_auto_correct": 7,
+  "shown_correct": 8,
+  "blind_review": 5,
+  "shown_review": 2,
+  "blind_auto_wrong": 1,
+  "shown_auto_wrong": 3,
+  "loss": 2,
+  "gain": 1
+}

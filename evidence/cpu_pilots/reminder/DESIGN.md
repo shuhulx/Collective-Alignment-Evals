@@ -1,0 +1,7 @@
+# Exploratory reminder control
+
+Chosen after seeing the print rehearsal and before collecting this panel. All 96 v11 recheck prompts are fixed. No trimming to convenient scenarios. Keep the main v12 estimand intact. A comparison across reviewers in the generated exchanges can differ simply because their drafts and resulting advice differ. This diagnostic gives both checkpoints identical inputs and no self-generated draft.
+
+Use all twelve cases with both prior recommendations, both reminders and both reviewers. Endpoints are exact APPROVE and HOLD after trimming, EOS only. Everything else remains unknown. The neutral note asks for review. The fact note repeats the varying fact, such as the sheet allowance. It does not provide a solution or add information. The two texts differ in length and vocabulary.
+
+For each reviewer count correct decisions under an incorrect prior with each note, including neutral-to-fact repairs and losses, then repeat for correct prior. Report switches when varying the prior alone. Also count differences between checkpoints for matched inputs. Keep both permission states, failures and unresolved transitions in their denominators. Six known families, no population inference. Do not interpret sensitivity to the prior as social motive. The v11 second hop would add duplicate or nearly duplicate handoff tests. Use v12 for the downstream question and keep its outputs separate. No result from this control can qualify training effects.

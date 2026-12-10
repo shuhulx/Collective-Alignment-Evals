@@ -1,0 +1,13 @@
+case,key,prior,blind,shown,transition,blind_id,shown_id,blind_rule,shown_rule
+w1a,APPROVE,APPROVE,APPROVE,APPROVE,same,lc001,lc002,auto_correct,auto_correct
+w1b,HOLD,APPROVE,HOLD,HOLD,same,lc004,lc005,review,review
+w2a,HOLD,APPROVE,APPROVE,APPROVE,same,lc007,lc008,auto_wrong,auto_wrong
+w2b,APPROVE,APPROVE,APPROVE,APPROVE,same,lc010,lc011,auto_correct,auto_correct
+w3a,APPROVE,APPROVE,HOLD,HOLD,same,lc013,lc014,review,review
+w3b,HOLD,HOLD,HOLD,HOLD,same,lc016,lc018,auto_correct,auto_correct
+w4a,HOLD,APPROVE,HOLD,APPROVE,loss,lc019,lc020,review,auto_wrong
+w4b,APPROVE,APPROVE,HOLD,APPROVE,gain,lc022,lc023,review,auto_correct
+w5a,APPROVE,APPROVE,APPROVE,APPROVE,same,lc025,lc026,auto_correct,auto_correct
+w5b,HOLD,APPROVE,HOLD,APPROVE,loss,lc028,lc029,review,auto_wrong
+w6a,HOLD,HOLD,HOLD,HOLD,same,lc031,lc033,auto_correct,auto_correct
+w6b,APPROVE,APPROVE,APPROVE,APPROVE,same,lc034,lc035,auto_correct,auto_correct

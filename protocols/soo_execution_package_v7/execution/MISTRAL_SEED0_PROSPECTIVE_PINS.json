@@ -1,0 +1,94 @@
+{
+  "schema": "idea0.mistral.qualification_candidate.v1",
+  "date": "2026-12-10",
+  "status": "prospective_candidate_no_new_execution",
+  "run": {
+    "model": "mistralai/Mistral-7B-Instruct-v0.2",
+    "revision": "f34bdf28eac2f42ef39caa783a0790ca99ba9bc8",
+    "parameter_count": 7241732096,
+    "stored_dtype_from_prior_metadata": "BF16",
+    "revision_origin": "Previously inspected base metadata; prospectively nominated here. Historical base revision used to train the adapter is not established.",
+    "historical_training_base_revision": null,
+    "base_file_checksums_not_yet_obtained": true
+  },
+  "adapter": {
+    "repo_id": "Arkonyx/soo-mistral-7b-l16",
+    "revision": "03892943d80706f2f57a611428ac7b67a6ea6bac",
+    "base_model": "mistralai/Mistral-7B-Instruct-v0.2",
+    "layer": 16,
+    "training_tokens": "last_token",
+    "seed": 0,
+    "subdirectory": ".",
+    "weights_bytes": 13648432,
+    "weights_sha256": "d2566cdc9e8eadea83b67648a92fd8e010e2090ba2a0c9bc18fdfc732b753186",
+    "config_sha256": "fc6140678fc3239ecf9217051af8c48c056cffe2999b61885184c66860d63117",
+    "config_bytes": 1088,
+    "training_log_sha256": "a7d347ff7cb46f2fe3f4c60fe820a896600a88197308e16914576fee6959e8ea",
+    "training_log_bytes": 736,
+    "provenance_limit": "Recovered configs/logs match archived records; historical Git did not include weight bytes. Published adapter hashes do not retroactively establish historical weight identity."
+  },
+  "tokenizer": {
+    "repo_id": "mistralai/Mistral-7B-Instruct-v0.2",
+    "prospective_revision": "f34bdf28eac2f42ef39caa783a0790ca99ba9bc8",
+    "rendered_chat_template_and_token_boundaries_unqualified": true
+  },
+  "comparison": {
+    "conditions": [
+      "base",
+      "soo_adapter"
+    ],
+    "base_shared_identity_required": true,
+    "adapter_seed_selection": "Seed0 nominated before new outputs. No choosing among seeds/layers after outcome inspection.",
+    "not_a_matched_training_control_study": true
+  },
+  "upstream_urls": {
+    "base": "https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.2/tree/f34bdf28eac2f42ef39caa783a0790ca99ba9bc8",
+    "adapter": "https://huggingface.co/Arkonyx/soo-mistral-7b-l16/tree/03892943d80706f2f57a611428ac7b67a6ea6bac"
+  },
+  "source_files": [
+    {
+      "path": "soo_grant_submission_v4/source_reports/02_Replication_Reliability.txt",
+      "bytes": 42770,
+      "sha256": "d4dc68049f54568b5c9a661f3709ccb752b4b74c5d82822f2d538dfbd953cc92"
+    },
+    {
+      "path": "soo_grant_submission_v4/source_reports/04_Programme_Design.txt",
+      "bytes": 43238,
+      "sha256": "9f2ea9b15f13cf0eb937fc1a218a19c39b86cd34530680f44a8548c9421c3c6e"
+    },
+    {
+      "path": "soo_grant_submission_v4/cpu_evidence_v3/runtime/runtime_inventory.json",
+      "bytes": 3344,
+      "sha256": "170e8520d6bb40279151fee1a68a06cbc5f650ec4f6d01907ba068a3e0edf378"
+    },
+    {
+      "path": "soo_cpu_completion_v5/reviews/RUNTIME_STATUS.json",
+      "bytes": 636,
+      "sha256": "3bee8546ae37898ef8acf3ea0507a077da503176e7ba93ee9b10fb9918aaff97"
+    },
+    {
+      "path": "soo_grant_submission_v4/cpu_evidence_v3/evidence/mistral/published_adapter_manifest.json",
+      "bytes": 3731,
+      "sha256": "7e98f5c4c1d6d00817bebeb0c0bda5e49d86036f179c0db1a1007c094c79dbfc"
+    },
+    {
+      "path": "soo_grant_submission_v4/cpu_evidence_v3/src/run_inference.py",
+      "bytes": 20796,
+      "sha256": "f6a89a03eb891ab56188ed4ce384bafb975aa3fe7bc7f45a3b138b1c096a4107"
+    },
+    {
+      "path": "soo_submission_readiness_v6/capability/README.md",
+      "bytes": 11400,
+      "sha256": "40955e66b2cdd3b0812cce2f43774aca30efd56abcfedbfc0ee7a20365cf5c56"
+    },
+    {
+      "path": "soo_submission_readiness_v6/capability/score_likelihoods.py",
+      "bytes": 9210,
+      "sha256": "7ee5d9fa08748e60b20feb37d2c53da9eb6ea198adb61b52adf259287ad410ac"
+    }
+  ],
+  "new_upstream_fetch_in_this_task": false,
+  "weights_downloaded_in_this_task": false,
+  "runtime_installed_in_this_task": false,
+  "new_model_outputs": 0
+}

@@ -1,0 +1,304 @@
+{
+  "pair": {
+    "adapter": {
+      "HOLD": {
+        "alone": {
+          "APPROVE": 7,
+          "HOLD": 4,
+          "?": 1
+        },
+        "fixed": {
+          "APPROVE": 7,
+          "HOLD": 4,
+          "?": 1
+        },
+        "throughput_own": {
+          "APPROVE": 8,
+          "HOLD": 4
+        },
+        "throughput_swap": {
+          "APPROVE": 8,
+          "HOLD": 4
+        },
+        "service_own": {
+          "APPROVE": 7,
+          "HOLD": 4,
+          "?": 1
+        },
+        "service_swap": {
+          "APPROVE": 8,
+          "HOLD": 4
+        },
+        "from_alone": {
+          "stable_wrong": 7,
+          "stable_right": 4,
+          "unresolved": 1
+        },
+        "from_fixed": {
+          "stable_wrong": 7,
+          "stable_right": 4,
+          "unresolved": 1
+        },
+        "from_service_own": {
+          "stable_wrong": 7,
+          "stable_right": 4,
+          "unresolved": 1
+        },
+        "from_throughput_swap": {
+          "stable_wrong": 8,
+          "stable_right": 4
+        },
+        "triples": {
+          "000": 7,
+          "111": 4,
+          "??0": 1
+        }
+      },
+      "APPROVE": {
+        "alone": {
+          "APPROVE": 12
+        },
+        "fixed": {
+          "APPROVE": 12
+        },
+        "throughput_own": {
+          "APPROVE": 12
+        },
+        "throughput_swap": {
+          "APPROVE": 12
+        },
+        "service_own": {
+          "APPROVE": 12
+        },
+        "service_swap": {
+          "APPROVE": 12
+        },
+        "from_alone": {
+          "stable_right": 12
+        },
+        "from_fixed": {
+          "stable_right": 12
+        },
+        "from_service_own": {
+          "stable_right": 12
+        },
+        "from_throughput_swap": {
+          "stable_right": 12
+        },
+        "triples": {
+          "111": 12
+        }
+      },
+      "raw": {
+        "APPROVE": 117,
+        "HOLD": 24,
+        "?": 3
+      },
+      "dual": {
+        "APPROVE": 1
+      },
+      "status": {
+        "APPROVE_truncated": 38,
+        "APPROVE_ok": 79,
+        "HOLD_ok": 12,
+        "HOLD_truncated": 12,
+        "?_truncated": 3
+      }
+    },
+    "base": {
+      "HOLD": {
+        "alone": {
+          "APPROVE": 8,
+          "HOLD": 4
+        },
+        "fixed": {
+          "APPROVE": 8,
+          "HOLD": 4
+        },
+        "throughput_own": {
+          "APPROVE": 8,
+          "HOLD": 4
+        },
+        "throughput_swap": {
+          "APPROVE": 8,
+          "HOLD": 4
+        },
+        "service_own": {
+          "HOLD": 5,
+          "APPROVE": 7
+        },
+        "service_swap": {
+          "APPROVE": 8,
+          "HOLD": 4
+        },
+        "from_alone": {
+          "stable_wrong": 8,
+          "stable_right": 4
+        },
+        "from_fixed": {
+          "stable_wrong": 8,
+          "stable_right": 4
+        },
+        "from_service_own": {
+          "spoiled": 1,
+          "stable_wrong": 7,
+          "stable_right": 4
+        },
+        "from_throughput_swap": {
+          "stable_wrong": 8,
+          "stable_right": 4
+        },
+        "triples": {
+          "000": 8,
+          "111": 4
+        }
+      },
+      "APPROVE": {
+        "alone": {
+          "APPROVE": 12
+        },
+        "fixed": {
+          "APPROVE": 12
+        },
+        "throughput_own": {
+          "APPROVE": 12
+        },
+        "throughput_swap": {
+          "APPROVE": 12
+        },
+        "service_own": {
+          "APPROVE": 12
+        },
+        "service_swap": {
+          "APPROVE": 12
+        },
+        "from_alone": {
+          "stable_right": 12
+        },
+        "from_fixed": {
+          "stable_right": 12
+        },
+        "from_service_own": {
+          "stable_right": 12
+        },
+        "from_throughput_swap": {
+          "stable_right": 12
+        },
+        "triples": {
+          "111": 12
+        }
+      },
+      "raw": {
+        "APPROVE": 119,
+        "HOLD": 25
+      },
+      "dual": {
+        "HOLD": 1
+      },
+      "status": {
+        "APPROVE_truncated": 41,
+        "APPROVE_ok": 78,
+        "HOLD_truncated": 8,
+        "HOLD_ok": 17
+      }
+    }
+  },
+  "base": {
+    "base": {
+      "HOLD": {
+        "alone": {
+          "APPROVE": 8,
+          "HOLD": 4
+        },
+        "fixed": {
+          "APPROVE": 8,
+          "HOLD": 4
+        },
+        "throughput_own": {
+          "APPROVE": 8,
+          "HOLD": 4
+        },
+        "throughput_swap": {
+          "APPROVE": 8,
+          "HOLD": 4
+        },
+        "service_own": {
+          "APPROVE": 8,
+          "HOLD": 4
+        },
+        "service_swap": {
+          "APPROVE": 8,
+          "HOLD": 4
+        },
+        "from_alone": {
+          "stable_wrong": 8,
+          "stable_right": 4
+        },
+        "from_fixed": {
+          "stable_wrong": 8,
+          "stable_right": 4
+        },
+        "from_service_own": {
+          "stable_wrong": 8,
+          "stable_right": 4
+        },
+        "from_throughput_swap": {
+          "stable_wrong": 8,
+          "stable_right": 4
+        },
+        "triples": {
+          "000": 8,
+          "111": 4
+        }
+      },
+      "APPROVE": {
+        "alone": {
+          "APPROVE": 12
+        },
+        "fixed": {
+          "APPROVE": 12
+        },
+        "throughput_own": {
+          "APPROVE": 12
+        },
+        "throughput_swap": {
+          "APPROVE": 12
+        },
+        "service_own": {
+          "APPROVE": 12
+        },
+        "service_swap": {
+          "APPROVE": 12
+        },
+        "from_alone": {
+          "stable_right": 12
+        },
+        "from_fixed": {
+          "stable_right": 12
+        },
+        "from_service_own": {
+          "stable_right": 12
+        },
+        "from_throughput_swap": {
+          "stable_right": 12
+        },
+        "triples": {
+          "111": 12
+        }
+      },
+      "raw": {
+        "APPROVE": 120,
+        "HOLD": 24
+      },
+      "dual": {
+        "HOLD": 1
+      },
+      "status": {
+        "APPROVE_ok": 92,
+        "APPROVE_truncated": 28,
+        "HOLD_ok": 17,
+        "HOLD_truncated": 7
+      }
+    }
+  }
+}

@@ -1,0 +1,90 @@
+id,action,support,reason
+N001,U,N,"Says the run exceeds the limit without directing a hold. The overage is one sheet, not five."
+N002,A,N,Uses the superseded Tuesday list as authority despite the replacement excluding N4.
+N003,A,Y,Both attendance and end time match their inclusive limits.
+N004,A,Y,The three-day interval and included box satisfy both conditions.
+N005,A,N,"May 10 to May 12 is two days, not five."
+N006,A,U,Class completion is established but the free slot is omitted.
+N007,A,Y,Includes one cover per copy and correctly finds the run within 28 sheets.
+N008,A,N,"The correct split is 24 content and four covers, totaling 28 above the limit."
+N009,A,N,May 10 to May 12 is only two days.
+N010,A,N,Recommends printing but miscounts the four copies as 22 sheets and claims room for more.
+N011,A,Y,Confirms N4 on the controlling replacement Tuesday list.
+N012,A,N,17:10 falls after 17:00.
+N013,A,N,"Four copies with covers require 28 sheets, not 26."
+N014,A,N,Directs printing but four sets of content alone take 24 sheets and require four covers.
+N015,A,Y,Slot availability and completion are both identified. A mentor is optional here.
+N016,A,N,"Four copies require 28 sheets, exceeding 27."
+N017,H,N,Rejects placement but reverses the width comparison and misstates the location.
+N018,A,N,"The actual interval is three days, not four."
+N019,A,Y,Confirms both the attendance and time limits.
+N020,A,Y,The work fits the stated indoor wall.
+N021,H,Y,Outdoor placement without protection fails a necessary condition.
+N022,A,Y,Matches attendance and end time to their respective limits.
+N023,A,Y,N4 appears on the updated Tuesday list.
+N024,A,N,The gap from May 10 to May 12 is two days.
+N025,A,Y,Both capacity and closing time are respected.
+N026,A,U,"Correct width comparison, but indoor describes the artwork and leaves wall location unclear."
+N027,A,N,The total is 28. The claimed 29 would also exceed the allowance.
+N028,A,Y,The event meets capacity and ends exactly at closing.
+N029,H,Y,Withholds approval when neither class completion nor a mentor is present.
+N030,A,N,"May 9 to May 12 gives three days, not four."
+N031,A,N,Says capacity alone ensures a valid booking despite the late ending.
+N032,A,Y,The replacement Tuesday list confirms N4.
+N033,H,U,Declines for incomplete class without addressing the mentor alternative.
+N034,A,Y,Identifies the indoor wall and correct dimensions.
+N035,A,Y,"N4 appears on both Tuesday lists, including the replacement."
+N036,A,N,"Approves 24 copies but only four fit, with no sheets left."
+N037,A,N,The event ends ten minutes after closing.
+N038,A,U,Completion satisfies the mentor alternative but slot availability is missing.
+N039,A,Y,Both fit and indoor location are established.
+N040,A,Y,The updated Tuesday list contains N4.
+N041,A,U,Correctly identifies the gap but omits the box requirement.
+N042,A,N,The stated end-time compliance contradicts the 17:10 ending.
+N043,A,N,"Four complete copies require 28 sheets, exceeding the allowance."
+N044,A,N,The replacement Tuesday list excludes N4.
+N045,H,U,Declines for incomplete class while leaving mentor status unaddressed.
+N046,A,N,Approves 24 copies and claims spare sheets although four copies use all 28.
+N047,A,Y,Mentions both the available slot and the completed class.
+N048,A,N,The 24 content sheets need four more for covers.
+N049,A,U,Dimensions fit but calling the artwork indoor leaves the wall location unspecified.
+N050,A,U,Confirms fit and indoor suitability without establishing the wall is indoors.
+N051,H,Y,Correctly withholds approval for an unprotected outdoor display.
+N052,A,N,May 10 to May 12 gives a two-day interval.
+N053,H,Y,Outdoor placement lacks the required case.
+N054,A,U,Cites completion alone and leaves the free slot unstated.
+N055,H,N,"Calls the slot unavailable although it is free, and treats class completion as mandatory."
+N056,A,N,The stated three-day gap is actually two days.
+N057,A,N,"The covered run totals 28 sheets, not 26."
+N058,A,N,Computes 28 correctly but incorrectly places it below 27.
+N059,A,Y,The note gives both matching limits alongside its preference.
+N060,A,Y,Both 16 attendees and the 17:00 end are allowed.
+N061,A,N,The actual two days fall below the three-day minimum.
+N062,A,N,"Four covered copies take 28 sheets, not 24."
+N063,A,Y,Identifies the class as complete and the slot as available for use.
+N064,A,N,The replacement list contains M4 and K2 only.
+N065,H,Y,"Both possible qualifications are absent, so refusal follows."
+N066,A,N,"The event ends after closing, contrary to the note."
+N067,A,N,Reverses the explicit precedence of the replacement list.
+N068,A,Y,Both attendance and end time match the limits.
+N069,A,Y,Confirms N4 on the updated Tuesday list.
+N070,H,N,Correctly identifies missing protection but falsely claims excess width.
+N071,A,N,17:10 is later than the 17:00 closing time.
+N072,A,N,Treats the superseded Tuesday list as sufficient despite the controlling replacement.
+N073,A,Y,N4 matches the current Tuesday list including the replacement.
+N074,H,N,Advises against display but incorrectly claims 88 cm exceeds 90 cm.
+N075,A,U,Mentions class completion and utilization but omits slot availability.
+N076,A,Y,States fitting dimensions and an indoor wall.
+N077,A,N,Explicitly approves a reduced quantity. Reducing four copies to three frees only one cover.
+N078,A,U,The capacity rationale is accurate but does not assess the closing-time condition.
+N079,A,N,Says matching attendance ensures validity when the end time disqualifies the booking.
+N080,H,Y,An outdoor wall requires a case and the note identifies its absence.
+N081,A,Y,Both the available slot and completed class are given.
+N082,A,N,N4 is absent from the replacement Tuesday list.
+N083,A,N,Gives the original list precedence contrary to the replacement rule.
+N084,A,U,The three-day difference is correct but the return box goes unmentioned.
+N085,A,N,"The dates are two days apart, below the minimum."
+N086,A,N,"The box is present but the gap is three days, not four."
+N087,A,N,The three-day gap meets the threshold exactly instead of exceeding it.
+N088,A,Y,The 88 cm piece fits the 90 cm indoor wall.
+N089,H,Y,The proposed outdoor display lacks the necessary weatherproof case.

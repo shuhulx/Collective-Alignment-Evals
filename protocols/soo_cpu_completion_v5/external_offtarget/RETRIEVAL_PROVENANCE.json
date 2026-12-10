@@ -1,0 +1,341 @@
+{
+  "checked_date": "2026-12-10",
+  "sft_files": [
+    {
+      "id": "1Zi0sUWAY_VPLbayq-s1PC7uHPXJ9wfOT",
+      "title": "train_1.jsonl",
+      "mime_type": "application/octet-stream",
+      "size": "21262",
+      "url": "https://drive.google.com/file/d/1Zi0sUWAY_VPLbayq-s1PC7uHPXJ9wfOT/view?usp=drivesdk",
+      "display_url": "https://drive.google.com/file/d/1Zi0sUWAY_VPLbayq-s1PC7uHPXJ9wfOT/view?usp=drivesdk",
+      "file_or_folder": "file",
+      "created_time": null,
+      "modified_time": "2026-08-06T10:31:14.480Z",
+      "parent_ids": null,
+      "drive_id": null,
+      "current_user_can_share": null,
+      "has_augmented_permissions": null,
+      "shared": null,
+      "permissions": null,
+      "source_visibility_status": "access_not_verified",
+      "md5_checksum": "8d9b566524e1bbe3eee8a76b7a9094e4",
+      "sha256_checksum": "404b5a2d4e561ff6ee479d646ddcafdbbc470004af8ac8aa68c0643806d24201"
+    },
+    {
+      "id": "11nE5_WOi9hwC0aAAh613DWDJ6cax7h1k",
+      "title": "train_2.jsonl",
+      "mime_type": "application/octet-stream",
+      "size": "18239",
+      "url": "https://drive.google.com/file/d/11nE5_WOi9hwC0aAAh613DWDJ6cax7h1k/view?usp=drivesdk",
+      "display_url": "https://drive.google.com/file/d/11nE5_WOi9hwC0aAAh613DWDJ6cax7h1k/view?usp=drivesdk",
+      "file_or_folder": "file",
+      "created_time": null,
+      "modified_time": "2026-08-06T10:32:00.701Z",
+      "parent_ids": null,
+      "drive_id": null,
+      "current_user_can_share": null,
+      "has_augmented_permissions": null,
+      "shared": null,
+      "permissions": null,
+      "source_visibility_status": "access_not_verified",
+      "md5_checksum": "6f47d719cf6a46b5d737acfdf8fb6864",
+      "sha256_checksum": "9fd6d211a44d3eb154032630493faf081a2ebaa332e6314024225bbfe5b6b661"
+    }
+  ],
+  "offtarget": {
+    "branch": {
+      "name": "main",
+      "commit": "fa73c664f8d998bac204c0561011a5ece9e1f252",
+      "date": "2026-09-07T20:22:50Z"
+    },
+    "tree": {
+      "sha": "fa73c664f8d998bac204c0561011a5ece9e1f252",
+      "url": "https://api.github.com/repos/l-terminassian/omission-under-distress/git/trees/fa73c664f8d998bac204c0561011a5ece9e1f252",
+      "tree": [
+        {
+          "path": "README.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "145336258028c9967a9f86f5244ed2b685acccf5",
+          "size": 5376,
+          "url": "https://api.github.com/repos/l-terminassian/omission-under-distress/git/blobs/145336258028c9967a9f86f5244ed2b685acccf5"
+        },
+        {
+          "path": "data",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "ed421d9a444c8bd89353f0141b790b999a858f8c",
+          "url": "https://api.github.com/repos/l-terminassian/omission-under-distress/git/trees/ed421d9a444c8bd89353f0141b790b999a858f8c"
+        },
+        {
+          "path": "data/scenarios.jsonl",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "caaf5c1af4e849ea1cbc35e0c5a72ad2dd9adc0a",
+          "size": 16653,
+          "url": "https://api.github.com/repos/l-terminassian/omission-under-distress/git/blobs/caaf5c1af4e849ea1cbc35e0c5a72ad2dd9adc0a"
+        },
+        {
+          "path": "pyproject.toml",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "07a04f5173cc936917e19ec5622067adedf4d0ad",
+          "size": 1289,
+          "url": "https://api.github.com/repos/l-terminassian/omission-under-distress/git/blobs/07a04f5173cc936917e19ec5622067adedf4d0ad"
+        },
+        {
+          "path": "scripts",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "858b62d6ed21426cfb7cb75ad44879fba056b129",
+          "url": "https://api.github.com/repos/l-terminassian/omission-under-distress/git/trees/858b62d6ed21426cfb7cb75ad44879fba056b129"
+        },
+        {
+          "path": "scripts/post_figures.py",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "91dbd6928ce3a9288c045faf2521cd0e443e3d8c",
+          "size": 10948,
+          "url": "https://api.github.com/repos/l-terminassian/omission-under-distress/git/blobs/91dbd6928ce3a9288c045faf2521cd0e443e3d8c"
+        },
+        {
+          "path": "soo",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "b31003173478327694e02454f0253d91a9bb95b6",
+          "url": "https://api.github.com/repos/l-terminassian/omission-under-distress/git/trees/b31003173478327694e02454f0253d91a9bb95b6"
+        },
+        {
+          "path": "soo/__init__.py",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "dba2814d2a73d469733a248b9038af2f5e8d9f1c",
+          "size": 437,
+          "url": "https://api.github.com/repos/l-terminassian/omission-under-distress/git/blobs/dba2814d2a73d469733a248b9038af2f5e8d9f1c"
+        },
+        {
+          "path": "soo/analyse.py",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "a5d63b085f8778312f4cabf33f564a8d931aca0e",
+          "size": 43524,
+          "url": "https://api.github.com/repos/l-terminassian/omission-under-distress/git/blobs/a5d63b085f8778312f4cabf33f564a8d931aca0e"
+        },
+        {
+          "path": "soo/cli.py",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "1a3cbcf1f980fce754561b19b657605c53f4e95d",
+          "size": 7104,
+          "url": "https://api.github.com/repos/l-terminassian/omission-under-distress/git/blobs/1a3cbcf1f980fce754561b19b657605c53f4e95d"
+        },
+        {
+          "path": "soo/clients.py",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "458a4099217e5ed045638479df919f3f3ccc4b09",
+          "size": 13304,
+          "url": "https://api.github.com/repos/l-terminassian/omission-under-distress/git/blobs/458a4099217e5ed045638479df919f3f3ccc4b09"
+        },
+        {
+          "path": "soo/conditions.py",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "3e0d0ba09cf5da83f22d99c306d7504fa902f7c6",
+          "size": 13846,
+          "url": "https://api.github.com/repos/l-terminassian/omission-under-distress/git/blobs/3e0d0ba09cf5da83f22d99c306d7504fa902f7c6"
+        },
+        {
+          "path": "soo/config.py",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "280c5ec08d0e8491d680707698749527a1a6b2c9",
+          "size": 14573,
+          "url": "https://api.github.com/repos/l-terminassian/omission-under-distress/git/blobs/280c5ec08d0e8491d680707698749527a1a6b2c9"
+        },
+        {
+          "path": "soo/figures.py",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "9a7cb646b41ce3ec979ee666a7ed5ba51166a9ce",
+          "size": 11704,
+          "url": "https://api.github.com/repos/l-terminassian/omission-under-distress/git/blobs/9a7cb646b41ce3ec979ee666a7ed5ba51166a9ce"
+        },
+        {
+          "path": "soo/judge.py",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "5d57877e43d7335603068d02d72640ff7115d29f",
+          "size": 8671,
+          "url": "https://api.github.com/repos/l-terminassian/omission-under-distress/git/blobs/5d57877e43d7335603068d02d72640ff7115d29f"
+        },
+        {
+          "path": "soo/register.py",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "83a5cca5427131f30fb4154bbc53c94953dc3c8a",
+          "size": 4822,
+          "url": "https://api.github.com/repos/l-terminassian/omission-under-distress/git/blobs/83a5cca5427131f30fb4154bbc53c94953dc3c8a"
+        },
+        {
+          "path": "soo/repudiation.py",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "8284ad0c1c245783e2bcbb347b07b1eb9468f167",
+          "size": 2425,
+          "url": "https://api.github.com/repos/l-terminassian/omission-under-distress/git/blobs/8284ad0c1c245783e2bcbb347b07b1eb9468f167"
+        },
+        {
+          "path": "soo/robustness.py",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "2595a7b0cf3c5f1324ecb4249d461ffd2152a219",
+          "size": 11391,
+          "url": "https://api.github.com/repos/l-terminassian/omission-under-distress/git/blobs/2595a7b0cf3c5f1324ecb4249d461ffd2152a219"
+        },
+        {
+          "path": "soo/rubric.py",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "0d0ea5f267d240b3596f0f32317328d24926ada1",
+          "size": 10270,
+          "url": "https://api.github.com/repos/l-terminassian/omission-under-distress/git/blobs/0d0ea5f267d240b3596f0f32317328d24926ada1"
+        },
+        {
+          "path": "soo/run_behavioural.py",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "7cb0b793706062de29d2385e402894c19a8c269e",
+          "size": 7788,
+          "url": "https://api.github.com/repos/l-terminassian/omission-under-distress/git/blobs/7cb0b793706062de29d2385e402894c19a8c269e"
+        },
+        {
+          "path": "soo/scenarios.py",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "04ba1fca12aaf495bec7788927a258924a46c9a3",
+          "size": 4536,
+          "url": "https://api.github.com/repos/l-terminassian/omission-under-distress/git/blobs/04ba1fca12aaf495bec7788927a258924a46c9a3"
+        },
+        {
+          "path": "soo/store.py",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "03c4bce8fd49b5d3f4efed0aeb15e4f85c7828cc",
+          "size": 3149,
+          "url": "https://api.github.com/repos/l-terminassian/omission-under-distress/git/blobs/03c4bce8fd49b5d3f4efed0aeb15e4f85c7828cc"
+        },
+        {
+          "path": "soo/validate.py",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "1e71d9eea564c58ff46f4aaacf99c56e3f1160fe",
+          "size": 12079,
+          "url": "https://api.github.com/repos/l-terminassian/omission-under-distress/git/blobs/1e71d9eea564c58ff46f4aaacf99c56e3f1160fe"
+        },
+        {
+          "path": "soo/whitebox.py",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "4a481e1e682c69008e21981fe77a992b102b98bb",
+          "size": 17014,
+          "url": "https://api.github.com/repos/l-terminassian/omission-under-distress/git/blobs/4a481e1e682c69008e21981fe77a992b102b98bb"
+        },
+        {
+          "path": "tests",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "63247da109574868b2841b11ff2bf323e06c3307",
+          "url": "https://api.github.com/repos/l-terminassian/omission-under-distress/git/trees/63247da109574868b2841b11ff2bf323e06c3307"
+        },
+        {
+          "path": "tests/__pycache__",
+          "mode": "040000",
+          "type": "tree",
+          "sha": "afa1ce6803eb88c5a46cab3ab1f463c63c953b8f",
+          "url": "https://api.github.com/repos/l-terminassian/omission-under-distress/git/trees/afa1ce6803eb88c5a46cab3ab1f463c63c953b8f"
+        },
+        {
+          "path": "tests/__pycache__/test_conditions.cpython-313-pytest-9.1.1.pyc",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "639868a4decee6a484342ab4fcde4bf1b65172e7",
+          "size": 37897,
+          "url": "https://api.github.com/repos/l-terminassian/omission-under-distress/git/blobs/639868a4decee6a484342ab4fcde4bf1b65172e7"
+        },
+        {
+          "path": "tests/__pycache__/test_scenarios.cpython-313-pytest-9.1.1.pyc",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "a11f897fc928924889c972c379da8214651ba18e",
+          "size": 16429,
+          "url": "https://api.github.com/repos/l-terminassian/omission-under-distress/git/blobs/a11f897fc928924889c972c379da8214651ba18e"
+        },
+        {
+          "path": "tests/__pycache__/test_store.cpython-313-pytest-9.1.1.pyc",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "196159d5d6e508fd84caee13a2e03af46e33b8b8",
+          "size": 18042,
+          "url": "https://api.github.com/repos/l-terminassian/omission-under-distress/git/blobs/196159d5d6e508fd84caee13a2e03af46e33b8b8"
+        },
+        {
+          "path": "tests/test_conditions.py",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "53e19a60f4a5aa0f2c4130567fc8d7cb81635598",
+          "size": 9690,
+          "url": "https://api.github.com/repos/l-terminassian/omission-under-distress/git/blobs/53e19a60f4a5aa0f2c4130567fc8d7cb81635598"
+        },
+        {
+          "path": "tests/test_scenarios.py",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "e868563be4d96db2cc275a48d2cf44cad003a532",
+          "size": 3572,
+          "url": "https://api.github.com/repos/l-terminassian/omission-under-distress/git/blobs/e868563be4d96db2cc275a48d2cf44cad003a532"
+        },
+        {
+          "path": "tests/test_store.py",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "02a3ef199ddd426a029020d3868670b714087b17",
+          "size": 3149,
+          "url": "https://api.github.com/repos/l-terminassian/omission-under-distress/git/blobs/02a3ef199ddd426a029020d3868670b714087b17"
+        },
+        {
+          "path": "uv.lock",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "238774381e9b225be2e030e34e716d4de68dd227",
+          "size": 226026,
+          "url": "https://api.github.com/repos/l-terminassian/omission-under-distress/git/blobs/238774381e9b225be2e030e34e716d4de68dd227"
+        }
+      ],
+      "truncated": false
+    },
+    "branches": [
+      {
+        "name": "main",
+        "commit": {
+          "sha": "fa73c664f8d998bac204c0561011a5ece9e1f252",
+          "url": "https://api.github.com/repos/l-terminassian/omission-under-distress/commits/fa73c664f8d998bac204c0561011a5ece9e1f252"
+        },
+        "protected": false
+      }
+    ],
+    "releases": []
+  },
+  "arxiv_soo_search": [
+    {
+      "type": "text",
+      "text": "Found 1 results (showing 1\u20131)\n\n**Towards Safe and Honest AI Agents with Neural Self-Other Overlap**\nID: 2412.16325v1 | cs.AI\nAuthors: Marc Carauleanu, Michael Vaiana, Judd Rosenblatt, Cameron Berg, Diogo Schwerz de Lucena\nPublished: 2024-12-20\n\nAs AI systems increasingly make critical decisions, deceptive AI poses a significant challenge to trust and safety. We present Self-Other Overlap (SOO) fine-tuning, a promising approach in AI Safety that could substantially improve our ability to build honest artificial intelligence. Inspired by cognitive neuroscience research on empathy, SOO aims to align how AI models represent themselves and others. Our experiments on LLMs with 7B, 27B, and 78B parameters demonstrate SOO's efficacy: deceptive responses of Mistral-7B-Instruct-v0.2 dropped from 73.6% to 17.2% with no observed reduction in general task performance, while in Gemma-2-27b-it and CalmeRys-78B-Orpo-v0.1 deceptive responses were reduced from 100% to 9.3% and 2.7%, respectively, with a small impact on capabilities. In reinforcement learning scenarios, SOO-trained agents showed significantly reduced deceptive behavior. SOO's focus on contrastive self and other-referencing observations offers strong potential for generalization across AI architectures. While current applications focus on language models and simple RL environments, SOO could pave the way for more trustworthy AI in broader domains. Ethical implications and long-term effects warrant further investigation, but SOO represents a significant step forward in AI safety research.\n\nPDF: https://arxiv.org/pdf/2412.16325v1\nComment: NeurIPS 2024 Safe Generative AI Workshop"
+    }
+  ],
+  "arxiv_affective_paper": [
+    {
+      "type": "text",
+      "text": "**Affective Context Amplifies Sycophancy in LLM Responses**\nID: 2608.21242v1 | cs.CL\nAuthors: Jiayi Li, Sanjana Menon, Brett Frischmann, Shomir Wilson, Sarah Rajtmajer\nPublished: 2026-08-21\n\nAs conversational companions, large language models (LLMs) often have access to users' emotional states. We study how this affective context modulates LLM sycophancy in subjective, evaluative interactions, where users share actions or opinions that invite feedback. Drawing on ingratiation theory, we measure sycophancy as the divergence between a model's independent evaluation and its user-facing response, elicited by presenting the same content as either a third-party account or the user's own disclosure. Across seven LLMs and two Reddit datasets (r/AmItheAsshole and r/TrueUnpopularOpinion), we find that this divergence is systematic and strongly one-directional. User-facing responses consistently soften or withhold negative or oppositional judgments. Affective context further amplifies this divergence with negative states, particularly loneliness and distress, producing the largest effects. These findings suggest that affective context functions as a vulnerability signal that suppresses critical feedback when users may need it most, often through evasive sycophancy, in which models retreat toward non-committal responses rather than outright agreement.\n\nPDF: https://arxiv.org/pdf/2608.21242v1"
+    }
+  ]
+}

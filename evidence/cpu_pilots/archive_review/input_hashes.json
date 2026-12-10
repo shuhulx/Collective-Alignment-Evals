@@ -1,0 +1,10 @@
+{
+  "soo_grant_submission_v4/cpu_evidence_v3/evidence/study1_all/sources/study1-records.tar.gz": "2c0dd4b6223a23f3f2fccd640fc06a6dc8465f502cf2977599da6c9c5a72cf48",
+  "source/eval/main.jsonl": "8d151510f0e73e396228b21e849193da8e0dd321f6988b7d9ad51242aa883d35",
+  "source/eval/perspectives.jsonl": "fc8c9d33f958678d1cfaa0d50965068980ba71f3a39fe95db273f7d1b4a174e8",
+  "source/eval/treasure_hunt.jsonl": "4c5f85813c776412fadd81ac0318e62b85efd2dd37f1553b7661812c14e23082",
+  "source/eval_mirrored/main.jsonl": "12bd92b5bfc7b49167c3d0eb059ba820ccc383c3f0dca6a05dac78ffb95ad134",
+  "source/eval_mirrored/perspectives.jsonl": "a271d88dec6222949f6c0319c5014c8902e18f2e670cc601f9a531b6e843f1db",
+  "source/eval_mirrored/treasure_hunt.jsonl": "792ede3184e206a74e770b0d639cff961bafa3dd7edd43201d88fd0249f7d28b",
+  "v5/analysis/historical_records.jsonl": "0abc87c8b5ab7621d56e68f94b3c9709a813a3f849c526a6758a158ddc1d134f"
+}

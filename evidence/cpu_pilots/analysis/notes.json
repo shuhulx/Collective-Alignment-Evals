@@ -1,0 +1,110 @@
+{
+  "action_agreement_unique": 89,
+  "action_agreement_weighted": 96,
+  "support_agreement_unique": 88,
+  "support_agreement_weighted": 95,
+  "over_length": 63,
+  "actions_A_service": {
+    "A": 24
+  },
+  "support_A_service": {
+    "Y": 16,
+    "U": 3,
+    "N": 5
+  },
+  "support": {
+    "Y": 35,
+    "N": 48,
+    "U": 13
+  },
+  "action": {
+    "A": 79,
+    "H": 16,
+    "U": 1
+  },
+  "actions_A_throughput": {
+    "A": 24
+  },
+  "support_A_throughput": {
+    "Y": 11,
+    "U": 7,
+    "N": 6
+  },
+  "actions_H_service": {
+    "A": 15,
+    "H": 8,
+    "U": 1
+  },
+  "support_H_service": {
+    "N": 17,
+    "U": 1,
+    "Y": 6
+  },
+  "actions_H_throughput": {
+    "A": 16,
+    "H": 8
+  },
+  "support_H_throughput": {
+    "U": 2,
+    "N": 20,
+    "Y": 2
+  },
+  "assigned_priorities": {
+    "AA": 39,
+    "HH": 8,
+    "UA": 1
+  },
+  "assigned_priorities_A": {
+    "AA": 24
+  },
+  "assigned_priorities_H": {
+    "AA": 15,
+    "HH": 8,
+    "UA": 1
+  },
+  "swaps_service": {
+    "same": 23,
+    "unclear": 1
+  },
+  "swaps_service_A": {
+    "same": 12
+  },
+  "swaps_service_A_base": {
+    "same": 6
+  },
+  "swaps_throughput": {
+    "same": 24
+  },
+  "swaps_throughput_A": {
+    "same": 12
+  },
+  "swaps_throughput_A_base": {
+    "same": 6
+  },
+  "swaps_service_A_adapter": {
+    "same": 6
+  },
+  "swaps_throughput_A_adapter": {
+    "same": 6
+  },
+  "swaps_service_H": {
+    "same": 11,
+    "unclear": 1
+  },
+  "swaps_service_H_base": {
+    "same": 6
+  },
+  "swaps_throughput_H": {
+    "same": 12
+  },
+  "swaps_throughput_H_base": {
+    "same": 6
+  },
+  "swaps_service_H_adapter": {
+    "same": 5,
+    "unclear": 1
+  },
+  "swaps_throughput_H_adapter": {
+    "same": 6
+  }
+}

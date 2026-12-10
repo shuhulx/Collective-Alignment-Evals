@@ -1,0 +1,10 @@
+changed_records,n_records,review_quota,workload_mixes,priority_exact,uniform_exact,extra_missed_exact,priority_decimal,uniform_decimal,source_key
+0,8,2,1,18/7,3,-3/7,2.57142857143,3,mixture_followup_adapter_plain.0
+1,8,2,8,75/28,3,-9/28,2.67857142857,3,mixture_followup_adapter_plain.1
+2,8,2,28,39/14,3,-3/14,2.78571428571,3,mixture_followup_adapter_plain.2
+3,8,2,56,81/28,3,-3/28,2.89285714286,3,mixture_followup_adapter_plain.3
+4,8,2,70,3,3,0,3,3,mixture_followup_adapter_plain.4
+5,8,2,56,87/28,3,3/28,3.10714285714,3,mixture_followup_adapter_plain.5
+6,8,2,28,45/14,3,3/14,3.21428571429,3,mixture_followup_adapter_plain.6
+7,8,2,8,93/28,3,9/28,3.32142857143,3,mixture_followup_adapter_plain.7
+8,8,2,1,24/7,3,3/7,3.42857142857,3,mixture_followup_adapter_plain.8

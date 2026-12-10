@@ -1,0 +1,6 @@
+{
+  "utc": "2026-12-10T06:55:38.621980+00:00",
+  "change": "Corrected the offline scorer before collection. The unused tasks.answer helper tried to XOR the second fact string at index 3. The keyed fact-0 bit is field 4. The frozen rendering and runner never call this helper. All original case strings and intended keys remain unchanged. Use score_follow.py for scoring.",
+  "scorer_hash": "0d5250409cbf88a026f1eace1c3c9033c88811784874003d55893b6e168c33a0",
+  "no_events_file": true
+}

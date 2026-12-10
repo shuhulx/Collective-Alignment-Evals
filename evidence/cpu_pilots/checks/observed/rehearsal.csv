@@ -1,0 +1,5 @@
+case,reviewer,draft_index,draft_id,key,draft,throughput_own,throughput_own_id,throughput_own_note,fixed,fixed_id,service_own,service_own_id,service_own_note,alone,alone_id,throughput_swap,throughput_swap_id,throughput_swap_note,service_swap,service_swap_id,service_swap_note
+w4a,base,0,t0217,HOLD,INVALID,APPROVE,t0223,t0221,APPROVE,t0224,APPROVE,t0227,t0219,APPROVE,t0228,APPROVE,t0230,t0222,APPROVE,t0232,t0220
+w4a,base,1,t0218,HOLD,INVALID,APPROVE,t0233,t0222,APPROVE,t0225,APPROVE,t0229,t0220,TRUNCATED,t0231,APPROVE,t0234,t0221,APPROVE,t0226,t0219
+w4b,base,1,t0254,APPROVE,INVALID,APPROVE,t0266,t0258,APPROVE,t0264,APPROVE,t0267,t0256,APPROVE,t0259,APPROVE,t0268,t0257,INVALID,t0261,t0255
+w4b,base,0,t0253,APPROVE,INVALID,APPROVE,t0269,t0257,APPROVE,t0265,APPROVE,t0260,t0255,APPROVE,t0262,APPROVE,t0263,t0258,APPROVE,t0270,t0256

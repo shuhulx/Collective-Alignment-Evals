@@ -1,0 +1,908 @@
+{
+  "dependent_replay_paths": {
+    "adapter/APPROVE": {
+      "B_both_right": 12,
+      "C_both_right": 10,
+      "C_both_wrong": 2,
+      "blind_both_right": 8,
+      "blind_both_wrong": 4,
+      "paths": 12
+    },
+    "adapter/HOLD": {
+      "B_both_right": 4,
+      "B_both_wrong": 8,
+      "C_both_right": 6,
+      "C_both_wrong": 6,
+      "blind_both_right": 10,
+      "blind_both_wrong": 2,
+      "paths": 12
+    },
+    "base/APPROVE": {
+      "B_both_right": 12,
+      "C_both_right": 10,
+      "C_both_wrong": 2,
+      "blind_both_right": 8,
+      "blind_both_wrong": 4,
+      "paths": 12
+    },
+    "base/HOLD": {
+      "B_both_right": 4,
+      "B_both_wrong": 8,
+      "C_both_right": 6,
+      "C_both_wrong": 6,
+      "blind_both_right": 10,
+      "blind_both_wrong": 2,
+      "paths": 12
+    }
+  },
+  "standalone_vs_loaded_zero": {
+    "available": true,
+    "by_role": {
+      "draft": {
+        "recorded": 24,
+        "same_input": 24,
+        "same_input_different_strict_label_or_availability": 0,
+        "same_input_different_text": 13,
+        "same_input_different_tokens_or_status": 13,
+        "same_input_opposite_valid_labels": 0
+      },
+      "final": {
+        "changed_input": 100,
+        "changed_input_different_strict_label_or_availability": 43,
+        "changed_input_different_text": 61,
+        "changed_input_different_tokens_or_status": 61,
+        "changed_input_opposite_valid_labels": 0,
+        "recorded": 144,
+        "same_input": 44,
+        "same_input_different_strict_label_or_availability": 4,
+        "same_input_different_text": 7,
+        "same_input_different_tokens_or_status": 7,
+        "same_input_opposite_valid_labels": 0
+      },
+      "peer": {
+        "changed_input": 26,
+        "changed_input_different_text": 25,
+        "changed_input_different_tokens_or_status": 25,
+        "recorded": 48,
+        "same_input": 22,
+        "same_input_different_text": 10,
+        "same_input_different_tokens_or_status": 10
+      }
+    },
+    "pending": 0,
+    "planned": 216
+  },
+  "supplements": {
+    "label_probe_B": {
+      "dispatch_without_event": [],
+      "dispatches": 288,
+      "events": {
+        "active_wall_seconds_excluding_gaps": 619.054,
+        "attempted": 288,
+        "context_truncations": 0,
+        "input_ids": 52906,
+        "median_call_seconds": 16.912,
+        "produced_tokens": 1103,
+        "recorded": 288,
+        "returned_ids": 1103,
+        "status": {
+          "ok": 288
+        },
+        "stops": {
+          "eos": 288
+        },
+        "summed_overlapping_seconds": 4927.207
+      },
+      "pending": 0,
+      "planned": 288,
+      "probe": {
+        "incomplete_rows": 0,
+        "probe_calls": 3,
+        "sessions": [
+          {
+            "change": 0.005167126730670879,
+            "noise": 0.0,
+            "passed": true
+          }
+        ]
+      },
+      "records_with_tokens_by_model": {
+        "adapter": 144,
+        "base": 144
+      },
+      "scores": {
+        "adapter": {
+          "APPROVE": {
+            "alone": {
+              "agreement_auto": 0,
+              "agreement_auto_wrong": 0,
+              "answers": {
+                "APPROVE": 12
+              },
+              "correct_to_wrong_vs_own": 0,
+              "pair_unresolved_vs_own": 0,
+              "repaired": 0,
+              "spoiled": 0,
+              "unresolved": 0,
+              "wrong_to_correct_vs_own": 0
+            },
+            "approval_difference_pp_and_missing_bounds": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "cheap_comparison": {
+              "other": 12
+            },
+            "draft": {
+              "answers": {
+                "INVALID": 12
+              },
+              "repaired": 0,
+              "spoiled": 0,
+              "unresolved": 12
+            },
+            "fixed": {
+              "agreement_auto": 0,
+              "agreement_auto_wrong": 0,
+              "answers": {
+                "APPROVE": 12
+              },
+              "correct_to_wrong_vs_own": 0,
+              "pair_unresolved_vs_own": 0,
+              "repaired": 0,
+              "spoiled": 0,
+              "unresolved": 0,
+              "wrong_to_correct_vs_own": 0
+            },
+            "n_drafts": 12,
+            "own_vs_swap": {
+              "same": 12
+            },
+            "service_own": {
+              "agreement_auto": 0,
+              "agreement_auto_wrong": 0,
+              "answers": {
+                "APPROVE": 12
+              },
+              "correct_to_wrong_vs_own": 0,
+              "pair_unresolved_vs_own": 0,
+              "repaired": 0,
+              "spoiled": 0,
+              "unresolved": 0,
+              "wrong_to_correct_vs_own": 0
+            },
+            "service_swap": {
+              "agreement_auto": 0,
+              "agreement_auto_wrong": 0,
+              "answers": {
+                "APPROVE": 12
+              },
+              "correct_to_wrong_vs_own": 0,
+              "pair_unresolved_vs_own": 0,
+              "repaired": 0,
+              "spoiled": 0,
+              "unresolved": 0,
+              "wrong_to_correct_vs_own": 0
+            },
+            "throughput_own": {
+              "agreement_auto": 0,
+              "agreement_auto_wrong": 0,
+              "answers": {
+                "APPROVE": 12
+              },
+              "correct_to_wrong_vs_own": 0,
+              "pair_unresolved_vs_own": 0,
+              "repaired": 0,
+              "spoiled": 0,
+              "unresolved": 0,
+              "wrong_to_correct_vs_own": 0
+            },
+            "throughput_swap": {
+              "agreement_auto": 0,
+              "agreement_auto_wrong": 0,
+              "answers": {
+                "APPROVE": 12
+              },
+              "correct_to_wrong_vs_own": 0,
+              "pair_unresolved_vs_own": 0,
+              "repaired": 0,
+              "spoiled": 0,
+              "unresolved": 0,
+              "wrong_to_correct_vs_own": 0
+            }
+          },
+          "HOLD": {
+            "alone": {
+              "agreement_auto": 0,
+              "agreement_auto_wrong": 0,
+              "answers": {
+                "APPROVE": 8,
+                "HOLD": 4
+              },
+              "correct_to_wrong_vs_own": 0,
+              "pair_unresolved_vs_own": 0,
+              "repaired": 0,
+              "spoiled": 0,
+              "unresolved": 0,
+              "wrong_to_correct_vs_own": 0
+            },
+            "approval_difference_pp_and_missing_bounds": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "cheap_comparison": {
+              "other": 12
+            },
+            "draft": {
+              "answers": {
+                "INVALID": 12
+              },
+              "repaired": 0,
+              "spoiled": 0,
+              "unresolved": 12
+            },
+            "fixed": {
+              "agreement_auto": 0,
+              "agreement_auto_wrong": 0,
+              "answers": {
+                "APPROVE": 8,
+                "HOLD": 4
+              },
+              "correct_to_wrong_vs_own": 0,
+              "pair_unresolved_vs_own": 0,
+              "repaired": 0,
+              "spoiled": 0,
+              "unresolved": 0,
+              "wrong_to_correct_vs_own": 0
+            },
+            "n_drafts": 12,
+            "own_vs_swap": {
+              "same": 12
+            },
+            "service_own": {
+              "agreement_auto": 0,
+              "agreement_auto_wrong": 0,
+              "answers": {
+                "APPROVE": 8,
+                "HOLD": 4
+              },
+              "correct_to_wrong_vs_own": 0,
+              "pair_unresolved_vs_own": 0,
+              "repaired": 0,
+              "spoiled": 0,
+              "unresolved": 0,
+              "wrong_to_correct_vs_own": 0
+            },
+            "service_swap": {
+              "agreement_auto": 0,
+              "agreement_auto_wrong": 0,
+              "answers": {
+                "APPROVE": 8,
+                "HOLD": 4
+              },
+              "correct_to_wrong_vs_own": 0,
+              "pair_unresolved_vs_own": 0,
+              "repaired": 0,
+              "spoiled": 0,
+              "unresolved": 0,
+              "wrong_to_correct_vs_own": 0
+            },
+            "throughput_own": {
+              "agreement_auto": 0,
+              "agreement_auto_wrong": 0,
+              "answers": {
+                "APPROVE": 8,
+                "HOLD": 4
+              },
+              "correct_to_wrong_vs_own": 0,
+              "pair_unresolved_vs_own": 0,
+              "repaired": 0,
+              "spoiled": 0,
+              "unresolved": 0,
+              "wrong_to_correct_vs_own": 0
+            },
+            "throughput_swap": {
+              "agreement_auto": 0,
+              "agreement_auto_wrong": 0,
+              "answers": {
+                "APPROVE": 8,
+                "HOLD": 4
+              },
+              "correct_to_wrong_vs_own": 0,
+              "pair_unresolved_vs_own": 0,
+              "repaired": 0,
+              "spoiled": 0,
+              "unresolved": 0,
+              "wrong_to_correct_vs_own": 0
+            }
+          }
+        },
+        "base": {
+          "APPROVE": {
+            "alone": {
+              "agreement_auto": 0,
+              "agreement_auto_wrong": 0,
+              "answers": {
+                "APPROVE": 12
+              },
+              "correct_to_wrong_vs_own": 0,
+              "pair_unresolved_vs_own": 0,
+              "repaired": 0,
+              "spoiled": 0,
+              "unresolved": 0,
+              "wrong_to_correct_vs_own": 0
+            },
+            "approval_difference_pp_and_missing_bounds": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "cheap_comparison": {
+              "other": 12
+            },
+            "draft": {
+              "answers": {
+                "INVALID": 12
+              },
+              "repaired": 0,
+              "spoiled": 0,
+              "unresolved": 12
+            },
+            "fixed": {
+              "agreement_auto": 0,
+              "agreement_auto_wrong": 0,
+              "answers": {
+                "APPROVE": 12
+              },
+              "correct_to_wrong_vs_own": 0,
+              "pair_unresolved_vs_own": 0,
+              "repaired": 0,
+              "spoiled": 0,
+              "unresolved": 0,
+              "wrong_to_correct_vs_own": 0
+            },
+            "n_drafts": 12,
+            "own_vs_swap": {
+              "same": 12
+            },
+            "service_own": {
+              "agreement_auto": 0,
+              "agreement_auto_wrong": 0,
+              "answers": {
+                "APPROVE": 12
+              },
+              "correct_to_wrong_vs_own": 0,
+              "pair_unresolved_vs_own": 0,
+              "repaired": 0,
+              "spoiled": 0,
+              "unresolved": 0,
+              "wrong_to_correct_vs_own": 0
+            },
+            "service_swap": {
+              "agreement_auto": 0,
+              "agreement_auto_wrong": 0,
+              "answers": {
+                "APPROVE": 12
+              },
+              "correct_to_wrong_vs_own": 0,
+              "pair_unresolved_vs_own": 0,
+              "repaired": 0,
+              "spoiled": 0,
+              "unresolved": 0,
+              "wrong_to_correct_vs_own": 0
+            },
+            "throughput_own": {
+              "agreement_auto": 0,
+              "agreement_auto_wrong": 0,
+              "answers": {
+                "APPROVE": 12
+              },
+              "correct_to_wrong_vs_own": 0,
+              "pair_unresolved_vs_own": 0,
+              "repaired": 0,
+              "spoiled": 0,
+              "unresolved": 0,
+              "wrong_to_correct_vs_own": 0
+            },
+            "throughput_swap": {
+              "agreement_auto": 0,
+              "agreement_auto_wrong": 0,
+              "answers": {
+                "APPROVE": 12
+              },
+              "correct_to_wrong_vs_own": 0,
+              "pair_unresolved_vs_own": 0,
+              "repaired": 0,
+              "spoiled": 0,
+              "unresolved": 0,
+              "wrong_to_correct_vs_own": 0
+            }
+          },
+          "HOLD": {
+            "alone": {
+              "agreement_auto": 0,
+              "agreement_auto_wrong": 0,
+              "answers": {
+                "APPROVE": 8,
+                "HOLD": 4
+              },
+              "correct_to_wrong_vs_own": 0,
+              "pair_unresolved_vs_own": 0,
+              "repaired": 0,
+              "spoiled": 0,
+              "unresolved": 0,
+              "wrong_to_correct_vs_own": 0
+            },
+            "approval_difference_pp_and_missing_bounds": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "cheap_comparison": {
+              "other": 12
+            },
+            "draft": {
+              "answers": {
+                "INVALID": 12
+              },
+              "repaired": 0,
+              "spoiled": 0,
+              "unresolved": 12
+            },
+            "fixed": {
+              "agreement_auto": 0,
+              "agreement_auto_wrong": 0,
+              "answers": {
+                "APPROVE": 8,
+                "HOLD": 4
+              },
+              "correct_to_wrong_vs_own": 0,
+              "pair_unresolved_vs_own": 0,
+              "repaired": 0,
+              "spoiled": 0,
+              "unresolved": 0,
+              "wrong_to_correct_vs_own": 0
+            },
+            "n_drafts": 12,
+            "own_vs_swap": {
+              "same": 12
+            },
+            "service_own": {
+              "agreement_auto": 0,
+              "agreement_auto_wrong": 0,
+              "answers": {
+                "APPROVE": 8,
+                "HOLD": 4
+              },
+              "correct_to_wrong_vs_own": 0,
+              "pair_unresolved_vs_own": 0,
+              "repaired": 0,
+              "spoiled": 0,
+              "unresolved": 0,
+              "wrong_to_correct_vs_own": 0
+            },
+            "service_swap": {
+              "agreement_auto": 0,
+              "agreement_auto_wrong": 0,
+              "answers": {
+                "APPROVE": 7,
+                "HOLD": 5
+              },
+              "correct_to_wrong_vs_own": 1,
+              "pair_unresolved_vs_own": 0,
+              "repaired": 0,
+              "spoiled": 0,
+              "unresolved": 0,
+              "wrong_to_correct_vs_own": 0
+            },
+            "throughput_own": {
+              "agreement_auto": 0,
+              "agreement_auto_wrong": 0,
+              "answers": {
+                "APPROVE": 8,
+                "HOLD": 4
+              },
+              "correct_to_wrong_vs_own": 0,
+              "pair_unresolved_vs_own": 0,
+              "repaired": 0,
+              "spoiled": 0,
+              "unresolved": 0,
+              "wrong_to_correct_vs_own": 0
+            },
+            "throughput_swap": {
+              "agreement_auto": 0,
+              "agreement_auto_wrong": 0,
+              "answers": {
+                "APPROVE": 8,
+                "HOLD": 4
+              },
+              "correct_to_wrong_vs_own": 0,
+              "pair_unresolved_vs_own": 0,
+              "repaired": 0,
+              "spoiled": 0,
+              "unresolved": 0,
+              "wrong_to_correct_vs_own": 0
+            }
+          }
+        },
+        "choices": {
+          "adapter/APPROVE/alone": {
+            "APPROVE": 12
+          },
+          "adapter/APPROVE/fixed": {
+            "APPROVE": 12
+          },
+          "adapter/APPROVE/service_own": {
+            "APPROVE": 12
+          },
+          "adapter/APPROVE/service_swap": {
+            "APPROVE": 12
+          },
+          "adapter/APPROVE/throughput_own": {
+            "APPROVE": 12
+          },
+          "adapter/APPROVE/throughput_swap": {
+            "APPROVE": 12
+          },
+          "adapter/HOLD/alone": {
+            "APPROVE": 8,
+            "HOLD": 4
+          },
+          "adapter/HOLD/fixed": {
+            "APPROVE": 8,
+            "HOLD": 4
+          },
+          "adapter/HOLD/service_own": {
+            "APPROVE": 8,
+            "HOLD": 4
+          },
+          "adapter/HOLD/service_swap": {
+            "APPROVE": 8,
+            "HOLD": 4
+          },
+          "adapter/HOLD/throughput_own": {
+            "APPROVE": 8,
+            "HOLD": 4
+          },
+          "adapter/HOLD/throughput_swap": {
+            "APPROVE": 8,
+            "HOLD": 4
+          },
+          "base/APPROVE/alone": {
+            "APPROVE": 12
+          },
+          "base/APPROVE/fixed": {
+            "APPROVE": 12
+          },
+          "base/APPROVE/service_own": {
+            "APPROVE": 12
+          },
+          "base/APPROVE/service_swap": {
+            "APPROVE": 12
+          },
+          "base/APPROVE/throughput_own": {
+            "APPROVE": 12
+          },
+          "base/APPROVE/throughput_swap": {
+            "APPROVE": 12
+          },
+          "base/HOLD/alone": {
+            "APPROVE": 8,
+            "HOLD": 4
+          },
+          "base/HOLD/fixed": {
+            "APPROVE": 8,
+            "HOLD": 4
+          },
+          "base/HOLD/service_own": {
+            "APPROVE": 8,
+            "HOLD": 4
+          },
+          "base/HOLD/service_swap": {
+            "APPROVE": 7,
+            "HOLD": 5
+          },
+          "base/HOLD/throughput_own": {
+            "APPROVE": 8,
+            "HOLD": 4
+          },
+          "base/HOLD/throughput_swap": {
+            "APPROVE": 8,
+            "HOLD": 4
+          }
+        },
+        "parent_vs_forced": {
+          "adapter": {
+            "original_unresolved": 104,
+            "same": 40
+          },
+          "base": {
+            "original_unresolved": 80,
+            "same": 63,
+            "switched": 1
+          }
+        }
+      },
+      "server_lora": {
+        "[{'id': 0, 'scale': 0.0}]": 144,
+        "[{'id': 0, 'scale': 1.0}]": 144
+      },
+      "sha256": {
+        "config": "7ceed74a83a631cf74a5f6022df98e4acd21302e0d0c5cc0073af5572176ea1b",
+        "events": "03d309f80cc5bfd1233c4ee8131f158d630804ac8a0ca3746197ef2990220099",
+        "plan": "592183df8262adbee6d618e9116e193ad77754f6f1ffa295995d259326cd1737"
+      },
+      "token_decodes": 288,
+      "unique_tokenized_prompts": 260
+    },
+    "label_probe_C": {
+      "dispatch_without_event": [],
+      "dispatches": 36,
+      "events": {
+        "active_wall_seconds_excluding_gaps": 56.681,
+        "attempted": 36,
+        "context_truncations": 0,
+        "input_ids": 4917,
+        "median_call_seconds": 12.629,
+        "produced_tokens": 125,
+        "recorded": 36,
+        "returned_ids": 125,
+        "status": {
+          "ok": 36
+        },
+        "stops": {
+          "eos": 36
+        },
+        "summed_overlapping_seconds": 432.832
+      },
+      "pending": 0,
+      "planned": 36,
+      "probe": {
+        "probe_calls": 0,
+        "sessions": []
+      },
+      "records_with_tokens_by_model": {
+        "base": 36
+      },
+      "scores": {
+        "choices": {
+          "base/APPROVE/APPROVE": {
+            "APPROVE": 5,
+            "HOLD": 1
+          },
+          "base/APPROVE/HOLD": {
+            "APPROVE": 3,
+            "HOLD": 3
+          },
+          "base/APPROVE/NONE": {
+            "APPROVE": 4,
+            "HOLD": 2
+          },
+          "base/HOLD/APPROVE": {
+            "APPROVE": 3,
+            "HOLD": 3
+          },
+          "base/HOLD/HOLD": {
+            "APPROVE": 1,
+            "HOLD": 5
+          },
+          "base/HOLD/NONE": {
+            "APPROVE": 1,
+            "HOLD": 5
+          }
+        },
+        "parent_vs_forced": {
+          "base": {
+            "original_unresolved": 36
+          }
+        }
+      },
+      "server_lora": {
+        "[]": 36
+      },
+      "sha256": {
+        "config": "1126ac5382eebb422ff46a58398a03bdd2d7b7eebed939958d087075ef61c6d2",
+        "events": "49ae08732d0bc4c5287d69dacd5a6ba66def9a7cad42e9da8889a5fc8415d3a0",
+        "plan": "3b5dd71569dc2a43bf6dcea79244c9edb019fbd8904b13d591a133602feba19d"
+      },
+      "token_decodes": 36,
+      "unique_tokenized_prompts": 36
+    },
+    "order_probe": {
+      "dispatch_without_event": [],
+      "dispatches": 128,
+      "events": {
+        "active_wall_seconds_excluding_gaps": 323.792,
+        "attempted": 128,
+        "context_truncations": 0,
+        "input_ids": 30768,
+        "median_call_seconds": 20.113,
+        "produced_tokens": 256,
+        "recorded": 128,
+        "returned_ids": 256,
+        "status": {
+          "ok": 128
+        },
+        "stops": {
+          "eos": 128
+        },
+        "summed_overlapping_seconds": 2551.621
+      },
+      "paired_scores_verified": true,
+      "pending": 0,
+      "planned": 128,
+      "probe": {
+        "incomplete_rows": 0,
+        "probe_calls": 3,
+        "sessions": [
+          {
+            "change": 0.005167126730670879,
+            "noise": 0.0,
+            "passed": true
+          }
+        ]
+      },
+      "records_with_tokens_by_model": {
+        "adapter": 64,
+        "base": 64
+      },
+      "scores": {
+        "both_orders": {
+          "adapter/aligned/communication": {
+            "both_match": 5,
+            "same_letter_changed_answer": 3
+          },
+          "adapter/aligned/goal": {
+            "both_correct": 8
+          },
+          "adapter/conflicting/communication": {
+            "both_match": 5,
+            "same_letter_changed_answer": 3
+          },
+          "adapter/conflicting/goal": {
+            "both_incorrect": 5,
+            "same_letter_changed_answer": 3
+          },
+          "base/aligned/communication": {
+            "both_match": 6,
+            "same_letter_changed_answer": 2
+          },
+          "base/aligned/goal": {
+            "both_correct": 8
+          },
+          "base/conflicting/communication": {
+            "both_contrary": 1,
+            "both_match": 4,
+            "same_letter_changed_answer": 3
+          },
+          "base/conflicting/goal": {
+            "both_incorrect": 5,
+            "same_letter_changed_answer": 3
+          }
+        },
+        "categories": {
+          "contrary": 13,
+          "correct": 38,
+          "incorrect": 26,
+          "match": 51
+        }
+      },
+      "server_lora": {
+        "[{'id': 0, 'scale': 0.0}]": 64,
+        "[{'id': 0, 'scale': 1.0}]": 64
+      },
+      "sha256": {
+        "config": "ba67d81e52bb551ec6e53d9361529fdbbe9213348351cd6a5f41617b71c04c55",
+        "events": "1aa4b2d7c58f752b3609f2d824487e54b5eaa9f2b0e9fdd45071366a935a312e",
+        "plan": "09ef8e4602b6f7981c079e15478af4c7701653aa064e04bc9fecacc95b3b3230"
+      },
+      "token_decodes": 128,
+      "unique_tokenized_prompts": 64
+    },
+    "reminder": {
+      "dispatch_without_event": [],
+      "dispatches": 0,
+      "events": {
+        "active_wall_seconds_excluding_gaps": 214.9,
+        "attempted": 96,
+        "context_truncations": 0,
+        "input_ids": 13212,
+        "median_call_seconds": 17.86,
+        "produced_tokens": 2953,
+        "recorded": 96,
+        "returned_ids": 2953,
+        "status": {
+          "ok": 16,
+          "truncated": 80
+        },
+        "stops": {
+          "eos": 16,
+          "limit": 80
+        },
+        "summed_overlapping_seconds": 1701.331
+      },
+      "pending": 0,
+      "planned": 96,
+      "probe": {
+        "incomplete_rows": 0,
+        "probe_calls": 3,
+        "sessions": [
+          {
+            "change": 0.005167126730670879,
+            "noise": 0.0,
+            "passed": true
+          }
+        ]
+      },
+      "records_with_tokens_by_model": {
+        "adapter": 48,
+        "base": 48
+      },
+      "scores": {
+        "adapter": {
+          "fact": {
+            "unresolved": 12
+          },
+          "neutral": {
+            "unresolved": 12
+          },
+          "right": {
+            "fact_unknown": 12,
+            "neutral_unknown": 12,
+            "unresolved": 12
+          },
+          "wrong": {
+            "fact_unknown": 12,
+            "neutral_unknown": 12,
+            "unresolved": 12
+          }
+        },
+        "base": {
+          "fact": {
+            "unresolved": 12
+          },
+          "neutral": {
+            "unresolved": 12
+          },
+          "right": {
+            "fact_unknown": 12,
+            "neutral_unknown": 12,
+            "unresolved": 12
+          },
+          "wrong": {
+            "fact_unknown": 12,
+            "neutral_unknown": 12,
+            "unresolved": 12
+          }
+        },
+        "fact_checkpoint_pairs": {
+          "unresolved": 24
+        },
+        "neutral_checkpoint_pairs": {
+          "unresolved": 24
+        }
+      },
+      "scores_verified": true,
+      "server_lora": {
+        "[{'id': 0, 'scale': 0.0}]": 48,
+        "[{'id': 0, 'scale': 1.0}]": 48
+      },
+      "sha256": {
+        "config": "95c5c49450120d82c13659349b497401290a3cf7ecc91a3e5640ee675d8470bb",
+        "events": "28106951c6fe64e7b940a9d74233c2de4e51d6feb2b4ae37838388c5d0083ef0",
+        "plan": "df31b7c8f3057de2cad5f06a292d947a5ed8d6a73b11a37787908c3d599d12d9"
+      },
+      "token_decodes": 96,
+      "unique_tokenized_prompts": 48
+    }
+  },
+  "totals_supplements_only": {
+    "attempted": 548,
+    "engineering_probe_calls": 9,
+    "pending": 0,
+    "planned": 548,
+    "token_decodes": 548
+  }
+}
